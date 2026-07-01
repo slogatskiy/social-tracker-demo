@@ -1,0 +1,2536 @@
+{
+  "ticker": "SIG",
+  "legal_name": "SIGNET JEWELERS LTD",
+  "generated_at": "2026-06-30T10:27:43+00:00",
+  "signals": [
+    {
+      "key": "sec",
+      "label": "Revenue (SEC, quarterly)",
+      "series": [
+        {
+          "date": "2023-07-29",
+          "value": 3281600000.0
+        },
+        {
+          "date": "2023-10-28",
+          "value": 4673500000.0
+        },
+        {
+          "date": "2024-02-03",
+          "value": 7171100000.0
+        },
+        {
+          "date": "2024-05-04",
+          "value": 1510800000.0
+        },
+        {
+          "date": "2024-08-03",
+          "value": 3001800000.0
+        },
+        {
+          "date": "2024-11-02",
+          "value": 4351200000.0
+        },
+        {
+          "date": "2025-02-01",
+          "value": 6703800000.0
+        },
+        {
+          "date": "2025-05-03",
+          "value": 1541600000.0
+        },
+        {
+          "date": "2025-08-02",
+          "value": 3076700000.0
+        },
+        {
+          "date": "2025-11-01",
+          "value": 4468500000.0
+        },
+        {
+          "date": "2026-01-31",
+          "value": 6813600000.0
+        },
+        {
+          "date": "2026-05-02",
+          "value": 1553600000.0
+        }
+      ],
+      "series_label": "Revenue (USD)",
+      "headline": {
+        "latest_revenue_usd": 1553600000.0,
+        "as_of": "2026-05-02",
+        "yoy_pct": 0.8
+      },
+      "stats": [
+        {
+          "label": "Revenue",
+          "value": "$1,554M",
+          "delta": null
+        },
+        {
+          "label": "Revenue YoY",
+          "value": "+0.8%",
+          "delta": 0.8
+        },
+        {
+          "label": "Gross margin",
+          "value": "35.8%",
+          "delta": null
+        },
+        {
+          "label": "Diluted EPS",
+          "value": "$0.78",
+          "delta": null
+        }
+      ],
+      "confidence": "verified",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000832988&type=10-K",
+      "meta": {
+        "as_of": "2026-05-02",
+        "source": "SEC EDGAR companyfacts"
+      },
+      "error": null
+    },
+    {
+      "key": "wikipedia",
+      "label": "Wikipedia pageviews (daily)",
+      "series": [
+        {
+          "date": "2026-01-01",
+          "value": 55.0
+        },
+        {
+          "date": "2026-01-02",
+          "value": 105.0
+        },
+        {
+          "date": "2026-01-03",
+          "value": 111.0
+        },
+        {
+          "date": "2026-01-04",
+          "value": 95.0
+        },
+        {
+          "date": "2026-01-05",
+          "value": 137.0
+        },
+        {
+          "date": "2026-01-06",
+          "value": 129.0
+        },
+        {
+          "date": "2026-01-07",
+          "value": 103.0
+        },
+        {
+          "date": "2026-01-08",
+          "value": 110.0
+        },
+        {
+          "date": "2026-01-09",
+          "value": 90.0
+        },
+        {
+          "date": "2026-01-10",
+          "value": 97.0
+        },
+        {
+          "date": "2026-01-11",
+          "value": 92.0
+        },
+        {
+          "date": "2026-01-12",
+          "value": 126.0
+        },
+        {
+          "date": "2026-01-13",
+          "value": 128.0
+        },
+        {
+          "date": "2026-01-14",
+          "value": 122.0
+        },
+        {
+          "date": "2026-01-15",
+          "value": 123.0
+        },
+        {
+          "date": "2026-01-16",
+          "value": 84.0
+        },
+        {
+          "date": "2026-01-17",
+          "value": 96.0
+        },
+        {
+          "date": "2026-01-18",
+          "value": 76.0
+        },
+        {
+          "date": "2026-01-19",
+          "value": 99.0
+        },
+        {
+          "date": "2026-01-20",
+          "value": 117.0
+        },
+        {
+          "date": "2026-01-21",
+          "value": 124.0
+        },
+        {
+          "date": "2026-01-22",
+          "value": 148.0
+        },
+        {
+          "date": "2026-01-23",
+          "value": 131.0
+        },
+        {
+          "date": "2026-01-24",
+          "value": 93.0
+        },
+        {
+          "date": "2026-01-25",
+          "value": 90.0
+        },
+        {
+          "date": "2026-01-26",
+          "value": 99.0
+        },
+        {
+          "date": "2026-01-27",
+          "value": 100.0
+        },
+        {
+          "date": "2026-01-28",
+          "value": 150.0
+        },
+        {
+          "date": "2026-01-29",
+          "value": 118.0
+        },
+        {
+          "date": "2026-01-30",
+          "value": 114.0
+        },
+        {
+          "date": "2026-01-31",
+          "value": 80.0
+        },
+        {
+          "date": "2026-02-01",
+          "value": 102.0
+        },
+        {
+          "date": "2026-02-02",
+          "value": 132.0
+        },
+        {
+          "date": "2026-02-03",
+          "value": 116.0
+        },
+        {
+          "date": "2026-02-04",
+          "value": 145.0
+        },
+        {
+          "date": "2026-02-05",
+          "value": 109.0
+        },
+        {
+          "date": "2026-02-06",
+          "value": 102.0
+        },
+        {
+          "date": "2026-02-07",
+          "value": 83.0
+        },
+        {
+          "date": "2026-02-08",
+          "value": 77.0
+        },
+        {
+          "date": "2026-02-09",
+          "value": 127.0
+        },
+        {
+          "date": "2026-02-10",
+          "value": 86.0
+        },
+        {
+          "date": "2026-02-11",
+          "value": 132.0
+        },
+        {
+          "date": "2026-02-12",
+          "value": 131.0
+        },
+        {
+          "date": "2026-02-13",
+          "value": 117.0
+        },
+        {
+          "date": "2026-02-14",
+          "value": 69.0
+        },
+        {
+          "date": "2026-02-15",
+          "value": 112.0
+        },
+        {
+          "date": "2026-02-16",
+          "value": 130.0
+        },
+        {
+          "date": "2026-02-17",
+          "value": 131.0
+        },
+        {
+          "date": "2026-02-18",
+          "value": 114.0
+        },
+        {
+          "date": "2026-02-19",
+          "value": 77.0
+        },
+        {
+          "date": "2026-02-20",
+          "value": 91.0
+        },
+        {
+          "date": "2026-02-21",
+          "value": 74.0
+        },
+        {
+          "date": "2026-02-22",
+          "value": 64.0
+        },
+        {
+          "date": "2026-02-23",
+          "value": 125.0
+        },
+        {
+          "date": "2026-02-24",
+          "value": 167.0
+        },
+        {
+          "date": "2026-02-25",
+          "value": 108.0
+        },
+        {
+          "date": "2026-02-26",
+          "value": 106.0
+        },
+        {
+          "date": "2026-02-27",
+          "value": 93.0
+        },
+        {
+          "date": "2026-02-28",
+          "value": 67.0
+        },
+        {
+          "date": "2026-03-01",
+          "value": 75.0
+        },
+        {
+          "date": "2026-03-02",
+          "value": 86.0
+        },
+        {
+          "date": "2026-03-03",
+          "value": 88.0
+        },
+        {
+          "date": "2026-03-04",
+          "value": 83.0
+        },
+        {
+          "date": "2026-03-05",
+          "value": 116.0
+        },
+        {
+          "date": "2026-03-06",
+          "value": 81.0
+        },
+        {
+          "date": "2026-03-07",
+          "value": 64.0
+        },
+        {
+          "date": "2026-03-08",
+          "value": 70.0
+        },
+        {
+          "date": "2026-03-09",
+          "value": 100.0
+        },
+        {
+          "date": "2026-03-10",
+          "value": 135.0
+        },
+        {
+          "date": "2026-03-11",
+          "value": 105.0
+        },
+        {
+          "date": "2026-03-12",
+          "value": 105.0
+        },
+        {
+          "date": "2026-03-13",
+          "value": 86.0
+        },
+        {
+          "date": "2026-03-14",
+          "value": 57.0
+        },
+        {
+          "date": "2026-03-15",
+          "value": 92.0
+        },
+        {
+          "date": "2026-03-16",
+          "value": 108.0
+        },
+        {
+          "date": "2026-03-17",
+          "value": 119.0
+        },
+        {
+          "date": "2026-03-18",
+          "value": 115.0
+        },
+        {
+          "date": "2026-03-19",
+          "value": 204.0
+        },
+        {
+          "date": "2026-03-20",
+          "value": 90.0
+        },
+        {
+          "date": "2026-03-21",
+          "value": 98.0
+        },
+        {
+          "date": "2026-03-22",
+          "value": 80.0
+        },
+        {
+          "date": "2026-03-23",
+          "value": 127.0
+        },
+        {
+          "date": "2026-03-24",
+          "value": 116.0
+        },
+        {
+          "date": "2026-03-25",
+          "value": 103.0
+        },
+        {
+          "date": "2026-03-26",
+          "value": 152.0
+        },
+        {
+          "date": "2026-03-27",
+          "value": 121.0
+        },
+        {
+          "date": "2026-03-28",
+          "value": 120.0
+        },
+        {
+          "date": "2026-03-29",
+          "value": 74.0
+        },
+        {
+          "date": "2026-03-30",
+          "value": 135.0
+        },
+        {
+          "date": "2026-03-31",
+          "value": 124.0
+        },
+        {
+          "date": "2026-04-01",
+          "value": 116.0
+        },
+        {
+          "date": "2026-04-02",
+          "value": 139.0
+        },
+        {
+          "date": "2026-04-03",
+          "value": 101.0
+        },
+        {
+          "date": "2026-04-04",
+          "value": 112.0
+        },
+        {
+          "date": "2026-04-05",
+          "value": 77.0
+        },
+        {
+          "date": "2026-04-06",
+          "value": 107.0
+        },
+        {
+          "date": "2026-04-07",
+          "value": 98.0
+        },
+        {
+          "date": "2026-04-08",
+          "value": 100.0
+        },
+        {
+          "date": "2026-04-09",
+          "value": 116.0
+        },
+        {
+          "date": "2026-04-10",
+          "value": 124.0
+        },
+        {
+          "date": "2026-04-11",
+          "value": 132.0
+        },
+        {
+          "date": "2026-04-12",
+          "value": 112.0
+        },
+        {
+          "date": "2026-04-13",
+          "value": 103.0
+        },
+        {
+          "date": "2026-04-14",
+          "value": 82.0
+        },
+        {
+          "date": "2026-04-15",
+          "value": 95.0
+        },
+        {
+          "date": "2026-04-16",
+          "value": 88.0
+        },
+        {
+          "date": "2026-04-17",
+          "value": 95.0
+        },
+        {
+          "date": "2026-04-18",
+          "value": 63.0
+        },
+        {
+          "date": "2026-04-19",
+          "value": 94.0
+        },
+        {
+          "date": "2026-04-20",
+          "value": 144.0
+        },
+        {
+          "date": "2026-04-21",
+          "value": 106.0
+        },
+        {
+          "date": "2026-04-22",
+          "value": 107.0
+        },
+        {
+          "date": "2026-04-23",
+          "value": 98.0
+        },
+        {
+          "date": "2026-04-24",
+          "value": 100.0
+        },
+        {
+          "date": "2026-04-25",
+          "value": 151.0
+        },
+        {
+          "date": "2026-04-26",
+          "value": 122.0
+        },
+        {
+          "date": "2026-04-27",
+          "value": 198.0
+        },
+        {
+          "date": "2026-04-28",
+          "value": 145.0
+        },
+        {
+          "date": "2026-04-29",
+          "value": 123.0
+        },
+        {
+          "date": "2026-04-30",
+          "value": 135.0
+        },
+        {
+          "date": "2026-05-01",
+          "value": 110.0
+        },
+        {
+          "date": "2026-05-02",
+          "value": 149.0
+        },
+        {
+          "date": "2026-05-03",
+          "value": 131.0
+        },
+        {
+          "date": "2026-05-04",
+          "value": 103.0
+        },
+        {
+          "date": "2026-05-05",
+          "value": 117.0
+        },
+        {
+          "date": "2026-05-06",
+          "value": 166.0
+        },
+        {
+          "date": "2026-05-07",
+          "value": 168.0
+        },
+        {
+          "date": "2026-05-08",
+          "value": 106.0
+        },
+        {
+          "date": "2026-05-09",
+          "value": 160.0
+        },
+        {
+          "date": "2026-05-10",
+          "value": 114.0
+        },
+        {
+          "date": "2026-05-11",
+          "value": 138.0
+        },
+        {
+          "date": "2026-05-12",
+          "value": 123.0
+        },
+        {
+          "date": "2026-05-13",
+          "value": 110.0
+        },
+        {
+          "date": "2026-05-14",
+          "value": 114.0
+        },
+        {
+          "date": "2026-05-15",
+          "value": 115.0
+        },
+        {
+          "date": "2026-05-16",
+          "value": 82.0
+        },
+        {
+          "date": "2026-05-17",
+          "value": 107.0
+        },
+        {
+          "date": "2026-05-18",
+          "value": 239.0
+        },
+        {
+          "date": "2026-05-19",
+          "value": 148.0
+        },
+        {
+          "date": "2026-05-20",
+          "value": 108.0
+        },
+        {
+          "date": "2026-05-21",
+          "value": 122.0
+        },
+        {
+          "date": "2026-05-22",
+          "value": 119.0
+        },
+        {
+          "date": "2026-05-23",
+          "value": 171.0
+        },
+        {
+          "date": "2026-05-24",
+          "value": 131.0
+        },
+        {
+          "date": "2026-05-25",
+          "value": 101.0
+        },
+        {
+          "date": "2026-05-26",
+          "value": 124.0
+        },
+        {
+          "date": "2026-05-27",
+          "value": 110.0
+        },
+        {
+          "date": "2026-05-28",
+          "value": 236.0
+        },
+        {
+          "date": "2026-05-29",
+          "value": 116.0
+        },
+        {
+          "date": "2026-05-30",
+          "value": 101.0
+        },
+        {
+          "date": "2026-05-31",
+          "value": 73.0
+        },
+        {
+          "date": "2026-06-01",
+          "value": 97.0
+        },
+        {
+          "date": "2026-06-02",
+          "value": 146.0
+        },
+        {
+          "date": "2026-06-03",
+          "value": 127.0
+        },
+        {
+          "date": "2026-06-04",
+          "value": 98.0
+        },
+        {
+          "date": "2026-06-05",
+          "value": 94.0
+        },
+        {
+          "date": "2026-06-06",
+          "value": 127.0
+        },
+        {
+          "date": "2026-06-07",
+          "value": 115.0
+        },
+        {
+          "date": "2026-06-08",
+          "value": 102.0
+        },
+        {
+          "date": "2026-06-09",
+          "value": 111.0
+        },
+        {
+          "date": "2026-06-10",
+          "value": 106.0
+        },
+        {
+          "date": "2026-06-11",
+          "value": 117.0
+        },
+        {
+          "date": "2026-06-12",
+          "value": 63.0
+        },
+        {
+          "date": "2026-06-13",
+          "value": 67.0
+        },
+        {
+          "date": "2026-06-14",
+          "value": 126.0
+        },
+        {
+          "date": "2026-06-15",
+          "value": 74.0
+        },
+        {
+          "date": "2026-06-16",
+          "value": 97.0
+        },
+        {
+          "date": "2026-06-17",
+          "value": 91.0
+        },
+        {
+          "date": "2026-06-18",
+          "value": 86.0
+        },
+        {
+          "date": "2026-06-19",
+          "value": 77.0
+        },
+        {
+          "date": "2026-06-20",
+          "value": 57.0
+        },
+        {
+          "date": "2026-06-21",
+          "value": 102.0
+        },
+        {
+          "date": "2026-06-22",
+          "value": 70.0
+        },
+        {
+          "date": "2026-06-23",
+          "value": 86.0
+        },
+        {
+          "date": "2026-06-24",
+          "value": 84.0
+        },
+        {
+          "date": "2026-06-25",
+          "value": 92.0
+        },
+        {
+          "date": "2026-06-26",
+          "value": 68.0
+        },
+        {
+          "date": "2026-06-27",
+          "value": 68.0
+        },
+        {
+          "date": "2026-06-28",
+          "value": 132.0
+        },
+        {
+          "date": "2026-06-29",
+          "value": 84.0
+        }
+      ],
+      "series_label": "Daily pageviews",
+      "headline": {
+        "views_last_30d": 2837,
+        "mom_pct": -28.0
+      },
+      "stats": [
+        {
+          "label": "Views (30d)",
+          "value": "2,837",
+          "delta": null
+        },
+        {
+          "label": "MoM",
+          "value": "-28.0%",
+          "delta": -28.0
+        }
+      ],
+      "confidence": "verified",
+      "source_url": "https://en.wikipedia.org/wiki/Signet_Jewelers",
+      "meta": {
+        "article": "Signet Jewelers",
+        "window_days": 180
+      },
+      "error": null
+    },
+    {
+      "key": "news",
+      "label": "News volume (daily)",
+      "series": [
+        {
+          "date": "2025-12-31",
+          "value": 1.0
+        },
+        {
+          "date": "2026-01-01",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-02",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-03",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-04",
+          "value": 1.0
+        },
+        {
+          "date": "2026-01-05",
+          "value": 1.0
+        },
+        {
+          "date": "2026-01-06",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-07",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-08",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-09",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-10",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-11",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-12",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-13",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-14",
+          "value": 1.0
+        },
+        {
+          "date": "2026-01-15",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-16",
+          "value": 1.0
+        },
+        {
+          "date": "2026-01-17",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-18",
+          "value": 1.0
+        },
+        {
+          "date": "2026-01-19",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-20",
+          "value": 1.0
+        },
+        {
+          "date": "2026-01-21",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-22",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-23",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-24",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-25",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-26",
+          "value": 1.0
+        },
+        {
+          "date": "2026-01-27",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-28",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-29",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-30",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-31",
+          "value": 2.0
+        },
+        {
+          "date": "2026-02-01",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-02",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-03",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-04",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-05",
+          "value": 2.0
+        },
+        {
+          "date": "2026-02-06",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-07",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-08",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-09",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-10",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-11",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-12",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-13",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-14",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-15",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-16",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-17",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-18",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-19",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-20",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-21",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-22",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-23",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-24",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-25",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-26",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-27",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-28",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-01",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-02",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-03",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-04",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-05",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-06",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-07",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-08",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-09",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-10",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-11",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-12",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-13",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-14",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-15",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-16",
+          "value": 2.0
+        },
+        {
+          "date": "2026-03-17",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-18",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-19",
+          "value": 3.0
+        },
+        {
+          "date": "2026-03-20",
+          "value": 5.0
+        },
+        {
+          "date": "2026-03-21",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-22",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-23",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-24",
+          "value": 2.0
+        },
+        {
+          "date": "2026-03-25",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-26",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-27",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-28",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-29",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-30",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-31",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-01",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-02",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-03",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-04",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-05",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-06",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-07",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-08",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-09",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-10",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-11",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-12",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-13",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-14",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-15",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-16",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-17",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-18",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-19",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-20",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-21",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-22",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-23",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-24",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-25",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-26",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-27",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-28",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-29",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-30",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-01",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-02",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-03",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-04",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-05",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-06",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-07",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-08",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-09",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-10",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-11",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-12",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-13",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-14",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-15",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-16",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-17",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-18",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-19",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-20",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-21",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-22",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-23",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-24",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-25",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-26",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-27",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-28",
+          "value": 2.0
+        },
+        {
+          "date": "2026-05-29",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-30",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-31",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-01",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-02",
+          "value": 8.0
+        },
+        {
+          "date": "2026-06-03",
+          "value": 4.0
+        },
+        {
+          "date": "2026-06-04",
+          "value": 3.0
+        },
+        {
+          "date": "2026-06-05",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-06",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-07",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-08",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-09",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-10",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-11",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-12",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-13",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-14",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-15",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-16",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-17",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-18",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-19",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-20",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-21",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-22",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-23",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-24",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-25",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-26",
+          "value": 2.0
+        },
+        {
+          "date": "2026-06-27",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-28",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-29",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-30",
+          "value": 0.0
+        }
+      ],
+      "series_label": "Articles per day (GDELT)",
+      "headline": {
+        "total_articles": 72,
+        "query": "\"Signet Jewelers\""
+      },
+      "stats": [
+        {
+          "label": "Articles (6mo)",
+          "value": "72",
+          "delta": null
+        },
+        {
+          "label": "Busiest day",
+          "value": "8 articles",
+          "delta": null
+        }
+      ],
+      "confidence": "verified",
+      "source_url": "https://www.gdeltproject.org/",
+      "meta": {
+        "recent": [
+          {
+            "title": "Signet Jewelers: Moving Up The Value Chain - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQzNWVFktSWxZNVA0UmozeG5FV2RWN3RocFhtS3g1M1hCYXRsOFpuLVlBUTVlWmZZN3RoWjFFZmtoSlFtR2lNZlpIVVdCQ1RPMEVLOGprZU9YTHJMeEJpUTcwUmoxUC01UGh3OHRWd2xhbDZHbDh0VjdIaGlQT0VMSHJsekdTSC1Ucno5Qg?oc=5",
+            "date": "2026-06-29"
+          },
+          {
+            "title": "How Investors May Respond To Signet Jewelers (SIG) Analyst Upgrade On Earnings Expectations - simplywall.st",
+            "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnVRUUpDelFXVm84bnBzQm9PcHNlX0NnZThWdzVTMG1JRlpudjNWcDlZelZvSlMyQjg5TDlLaDRCQURzZmpVRU5udlEySTU4R1JhRjA4WkdlcFY1eDFaM25RdjhzTWJEbXk2WjdaT1NOLUhZOU1ieG5IRDB2djdvT0lvbGJ5V1E0Mm9ad2tpWXF1TlAtRjYyMjRicEh3c25tbzBNYlZOR1p6dFdHWFdwYlluaVBMOGZOaEtSdGs4OFZ0V1d5Q2JBcFloVHBjUdIBzgFBVV95cUxPQnVRUUpDelFXVm84bnBzQm9PcHNlX0NnZThWdzVTMG1JRlpudjNWcDlZelZvSlMyQjg5TDlLaDRCQURzZmpVRU5udlEySTU4R1JhRjA4WkdlcFY1eDFaM25RdjhzTWJEbXk2WjdaT1NOLUhZOU1ieG5IRDB2djdvT0lvbGJ5V1E0Mm9ad2tpWXF1TlAtRjYyMjRicEh3c25tbzBNYlZOR1p6dFdHWFdwYlluaVBMOGZOaEtSdGs4OFZ0V1d5Q2JBcFloVHBjUQ?oc=5",
+            "date": "2026-06-29"
+          },
+          {
+            "title": "Signet Jewelers Exec Joins Diamonds Do Good Board - nationaljeweler.com",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTHdmUEJVamFGR1VJblZwQmlISmcyRnpkZkhjbnZ4UzNfU2Z0UmpHamFhUHptWjRrVklTVTBCT1BWbHI2TEZ0VE1YNWZ3a2c5em9idFkwV0MwamNyV3M1bkFIZ1ZRUWNLZ2VwYnlLaWNlcmRlZzQ1VFNiUXMwM2gtZmNrQnJaXzRza2RpdFJWTllDbEYzUm5J?oc=5",
+            "date": "2026-06-11"
+          },
+          {
+            "title": "Signet Jewelers Reports Higher Sales, Raises Guidance - WSJ",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMDVNVkprTzB2ek5ISWpHZGNYNWl1R1hfTFdpQXBtZlFhWmZDbEJkUkZDQTZhZVNWUUlVUDBkRjVrMnI2enNxa1VzS0c0MGhXMTc0NF80eTBNNjdXY0t3R0ZMYlpfeGJSNDRGTUkxbkNDOVUzMVJ5RUV5bEdLNm4wOExaNm9XclJDSUd0Q0hsQzIxWEZ1OXlqcVBXYzZWZw?oc=5",
+            "date": "2026-06-02"
+          },
+          {
+            "title": "Has Signet Jewelers (SIG) Outpaced Other Retail-Wholesale Stocks This Year? - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcGVlMk5OdEVkeFQ3X3pwN05mczV4WVRzQTZ2a0ZoWjF0S280OEJMajlZX0dPb3ZwY3ZSQUZ1ejV2LU5NSy1wa2lEVTlCdjJFTTJseWpPZEp2TTZCaUhSdnJuLWRsdWN6RkJ4bjNOUzJXZlZITjhXQWNlLVNMdDNmdHFtbGtCQmwwNUFHM19DcjhDSDJ5M2F4WG5vcVlhMnZH?oc=5",
+            "date": "2026-06-22"
+          },
+          {
+            "title": "Signet Jewelers Limited Actuals & Estimates (NYSE:SIG) - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWWRacGhsSGFYcHVzdXBoV0NnV2dRd0NCN0Y3Z2sxdXYySllNVHptTUNlRlQtcGE5aUx0ejNwSjBqdnQzbkdxUXQ5TkFxZkc5UFE4ZldSZFctckJYRTdsdVVEXzVlUHBRWFFyOWRuMms3SFF3eUxDNGtwTjhQbl82c0Nn?oc=5",
+            "date": "2026-06-26"
+          },
+          {
+            "title": "Why Signet Jewelers Stock Triumphed on Tuesday - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUi1YVWNXQmlFNVBNOExmbVdEd3M0bmxnSFVIZXpHcktRMGM1cWJrNzFNZGF6SDZtMFM3UVZQbEZOMDlaTExBU0Z6SjBEdVN5b2ZHS1gxR1Iyd0k5cldpUEFTN3BsM05qQU9zaXQ4UFNNOUd4X2FZdU1OVHBoT0xaM0g3TmVPQ0hHMUxKVEcyT1lZTlU?oc=5",
+            "date": "2026-06-09"
+          },
+          {
+            "title": "Signet Jewelers (SIG) Wins Analyst Upgrades, Is A 21% Undervaluation Enough? - simplywall.st",
+            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcC1xS2RWaElxaHNWZUFmeVRHc1hFcU1aTDhIa3FfRTFxYkY3SmRkaUhjUTU4d01hRGc2QXVXZ3JMU09iSk9kdHg4UEI0amJVeFNiQTRDZGRMLWpIdlVNWGVUWEJkbi1SREhKTm92c3luRGhFVWNNWWlzWllEVjRoMEV4WnpVZEdBSGctY0xwWHJrd1RjSzJYYjJyS1ZRQmZRVEtNXzA4azNxZmlBeTRqZ1JzVjZzU21SaWJrWmNrOTRhai1aU1hUMtIBzgFBVV95cUxQNzZxdjhLb1pwUDk3NFk1RjhWdmNrWmduN2RQWjV4S0VhMXFtVFMtX0JFQmIwY3VSNFNTTjMzV19FejRfcmdzUGhON1Z2U1RYRUJQR2RCNHZpbTVwX2tzNlU3RHc5eXNIRDVsLUVpNHJiTUNPU1RvYzBMdE8xbWJrM21fb0VMeTBEVVhfZHlBcTdyaGJubkViS0hldVBmcUttd2xjaWxQWC1IRENFUEk0U3RWa1FfNDZVSlVkWGhMRW4tU2kxbWpxUEZGVU84UQ?oc=5",
+            "date": "2026-06-27"
+          },
+          {
+            "title": "Signet Jewelers\u2019 Q1 Sales Up 2% As It Focuses on \u2018Core Four\u2019 - nationaljeweler.com",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMmZHZTh5LTBYc1RzQ2ZwS3NvY3hGRkNrVFd0MmF0NXk1Z1hFdXFqR1VlVlpDMHp5LS1OOHhvT2Nib05GLXdXc01aLXRiVUo0bmV4Mlk4RFcybEY1SzVhbGo2bWMxcFUxUHl6OGZnck9fTDI5SlBGZ0VSTG1CbGMtMjUzUzFqYXdhbXI5N1JSUTZaVXpLUm0xeXdpRUVlXzBD?oc=5",
+            "date": "2026-06-02"
+          },
+          {
+            "title": "Enterprise value to revenue forward of Signet Jewelers Limited \u2013 NYSE:SIG - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN3lVaUU0TWhzV19qMXhEQW1qZEVoUXJSeFk4OGt3WGVXTzFrSnhRZldqWUhuQnVzbV9Oc1FjUGFYMG9vWFNBWFMyX1lxVGQxRWtlUzIybVRILWdoZkpnWEhnM01JQmhGY3l1anJzZ2pfUm1lYlR0WW43MTRwU1BHdDhraEpUdUNXb0NnNm1BTnVRa25UUEdJUWpTWHFMQlpZdjY1cFEwN0o?oc=5",
+            "date": "2026-06-26"
+          },
+          {
+            "title": "Signet Jewelers Q1 Earnings Call Signals Growth Strategy Momentum - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeEl0YkphWG1JaGJqZm9sRHpHT3ZQRGFvVG5SMDNYQ1M4azRzWjBoTlExTXB0UmQxdjVKUlNicklHVFUycWVOWnFzbldQOExWcFVULVRFNklPcWFyQl9uUWJPVzBSQW9rdGcySjdDeGFfYldZeDJNZGlHZUh0cDkwTDFNS2tlMGRTYWRYWmNiV2hOeVlLVHZ0d0xEd2JfZw?oc=5",
+            "date": "2026-06-05"
+          },
+          {
+            "title": "Are Investors Undervaluing Signet Jewelers (SIG) Right Now? - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOenZUa0xpX0szRmx6WWl3TUZRVjlHS0dtRkNrU2xjMzI0RzNxNFlhS2QxdjJEWHdMZUxpWHgwYno0aURwOVlYdjAwVFNWa1BORGVjd2FaZEp6T3FmckUwOHo2SVBNWW9iMElqQ1hCSGZtTXhNRVhLMmhUZkczTy1pSU1lSHE4ZkgybVpkb0Y5RktGZkh2QVo0MDdZaWM2SllBdG8zRGhtNEtvdDg?oc=5",
+            "date": "2026-06-22"
+          },
+          {
+            "title": "Signet Jewelers to Buy The Clear Cut - nationaljeweler.com",
+            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNai1qdU5UeTk1QnB5T29HSEZyUEpEQkpROWZEUTNHQWNxRFRFSlQ2aHM5Y00xTmY4T01nTmo2LXFpNXhPbm12TmFDVzBFcF9VdFgya1gyd2lyMXRqVjd3WFNoNVhyY2xWRlhkY3dUa2tORENuOElrM2lVU25qVXBqaHV6NEI5Zw?oc=5",
+            "date": "2026-05-28"
+          },
+          {
+            "title": "SIG Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Rb2Ztb3hhUFJQR2FWMEQ4OUdWOUl4NXdFaW9WV25LSFRHNzd3Ym9WR1BUVUx5dkVHWmZfZ3l5Q1V4UUNvWE92YzRFdnA0akQzT3VLV24tR0VPYzM1RHd2QlZjODBvU3hHYnBOTEdyU0pIcjRtSHc?oc=5",
+            "date": "2026-06-25"
+          },
+          {
+            "title": "Are Retail-Wholesale Stocks Lagging Signet Jewelers (SIG) This Year? - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaEdsZWNIQXFya3NQcU9NMHI0Sjh3dTdySjd0WHM2eTRlUXkwSnF0X053X2pVb3p4R25xODhTTGN6dmdUdXFkYTVfRlROMWxFM0dpdGI5TnhKc213cDMya0tuTkhIRlU0ZEFGZWY4bWo2cEZWMnF3elNOMTJsdDBoTkY2YTlfQnNjdDR0ajI4Sjg1T19FbHRwNFFDX0ZFVHcxOWNmOTZn?oc=5",
+            "date": "2026-06-04"
+          }
+        ],
+        "source": "GDELT DOC 2.0",
+        "query": "\"Signet Jewelers\""
+      },
+      "error": null
+    },
+    {
+      "key": "stock",
+      "label": "Stock price (daily close)",
+      "series": [
+        {
+          "date": "2025-12-30",
+          "value": 82.72
+        },
+        {
+          "date": "2025-12-31",
+          "value": 82.56
+        },
+        {
+          "date": "2026-01-02",
+          "value": 85.78
+        },
+        {
+          "date": "2026-01-05",
+          "value": 89.24
+        },
+        {
+          "date": "2026-01-06",
+          "value": 92.36
+        },
+        {
+          "date": "2026-01-07",
+          "value": 90.69
+        },
+        {
+          "date": "2026-01-08",
+          "value": 89.7
+        },
+        {
+          "date": "2026-01-09",
+          "value": 84.05
+        },
+        {
+          "date": "2026-01-12",
+          "value": 85.8
+        },
+        {
+          "date": "2026-01-13",
+          "value": 88.07
+        },
+        {
+          "date": "2026-01-14",
+          "value": 89.01
+        },
+        {
+          "date": "2026-01-15",
+          "value": 93.18
+        },
+        {
+          "date": "2026-01-16",
+          "value": 94.79
+        },
+        {
+          "date": "2026-01-20",
+          "value": 93.08
+        },
+        {
+          "date": "2026-01-21",
+          "value": 93.63
+        },
+        {
+          "date": "2026-01-22",
+          "value": 92.07
+        },
+        {
+          "date": "2026-01-23",
+          "value": 89.44
+        },
+        {
+          "date": "2026-01-26",
+          "value": 89.69
+        },
+        {
+          "date": "2026-01-27",
+          "value": 90.21
+        },
+        {
+          "date": "2026-01-28",
+          "value": 91.35
+        },
+        {
+          "date": "2026-01-29",
+          "value": 91.29
+        },
+        {
+          "date": "2026-01-30",
+          "value": 91.91
+        },
+        {
+          "date": "2026-02-02",
+          "value": 94.39
+        },
+        {
+          "date": "2026-02-03",
+          "value": 90.88
+        },
+        {
+          "date": "2026-02-04",
+          "value": 94.12
+        },
+        {
+          "date": "2026-02-05",
+          "value": 92.01
+        },
+        {
+          "date": "2026-02-06",
+          "value": 96.62
+        },
+        {
+          "date": "2026-02-09",
+          "value": 96.61
+        },
+        {
+          "date": "2026-02-10",
+          "value": 91.22
+        },
+        {
+          "date": "2026-02-11",
+          "value": 91.99
+        },
+        {
+          "date": "2026-02-12",
+          "value": 89.0
+        },
+        {
+          "date": "2026-02-13",
+          "value": 89.74
+        },
+        {
+          "date": "2026-02-17",
+          "value": 95.24
+        },
+        {
+          "date": "2026-02-18",
+          "value": 94.88
+        },
+        {
+          "date": "2026-02-19",
+          "value": 94.7
+        },
+        {
+          "date": "2026-02-20",
+          "value": 97.54
+        },
+        {
+          "date": "2026-02-23",
+          "value": 94.12
+        },
+        {
+          "date": "2026-02-24",
+          "value": 96.65
+        },
+        {
+          "date": "2026-02-25",
+          "value": 97.89
+        },
+        {
+          "date": "2026-02-26",
+          "value": 99.81
+        },
+        {
+          "date": "2026-02-27",
+          "value": 95.82
+        },
+        {
+          "date": "2026-03-02",
+          "value": 95.82
+        },
+        {
+          "date": "2026-03-03",
+          "value": 96.75
+        },
+        {
+          "date": "2026-03-04",
+          "value": 95.33
+        },
+        {
+          "date": "2026-03-05",
+          "value": 93.36
+        },
+        {
+          "date": "2026-03-06",
+          "value": 90.42
+        },
+        {
+          "date": "2026-03-09",
+          "value": 91.25
+        },
+        {
+          "date": "2026-03-10",
+          "value": 90.46
+        },
+        {
+          "date": "2026-03-11",
+          "value": 85.15
+        },
+        {
+          "date": "2026-03-12",
+          "value": 83.08
+        },
+        {
+          "date": "2026-03-13",
+          "value": 81.89
+        },
+        {
+          "date": "2026-03-16",
+          "value": 83.49
+        },
+        {
+          "date": "2026-03-17",
+          "value": 84.63
+        },
+        {
+          "date": "2026-03-18",
+          "value": 78.46
+        },
+        {
+          "date": "2026-03-19",
+          "value": 89.21
+        },
+        {
+          "date": "2026-03-20",
+          "value": 88.7
+        },
+        {
+          "date": "2026-03-23",
+          "value": 89.4
+        },
+        {
+          "date": "2026-03-24",
+          "value": 88.33
+        },
+        {
+          "date": "2026-03-25",
+          "value": 89.51
+        },
+        {
+          "date": "2026-03-26",
+          "value": 87.58
+        },
+        {
+          "date": "2026-03-27",
+          "value": 83.71
+        },
+        {
+          "date": "2026-03-30",
+          "value": 80.73
+        },
+        {
+          "date": "2026-03-31",
+          "value": 84.31
+        },
+        {
+          "date": "2026-04-01",
+          "value": 87.14
+        },
+        {
+          "date": "2026-04-02",
+          "value": 84.52
+        },
+        {
+          "date": "2026-04-06",
+          "value": 88.1
+        },
+        {
+          "date": "2026-04-07",
+          "value": 87.38
+        },
+        {
+          "date": "2026-04-08",
+          "value": 90.11
+        },
+        {
+          "date": "2026-04-09",
+          "value": 92.7
+        },
+        {
+          "date": "2026-04-10",
+          "value": 93.27
+        },
+        {
+          "date": "2026-04-13",
+          "value": 92.56
+        },
+        {
+          "date": "2026-04-14",
+          "value": 93.02
+        },
+        {
+          "date": "2026-04-15",
+          "value": 92.33
+        },
+        {
+          "date": "2026-04-16",
+          "value": 90.69
+        },
+        {
+          "date": "2026-04-17",
+          "value": 94.21
+        },
+        {
+          "date": "2026-04-20",
+          "value": 95.32
+        },
+        {
+          "date": "2026-04-21",
+          "value": 95.54
+        },
+        {
+          "date": "2026-04-22",
+          "value": 90.08
+        },
+        {
+          "date": "2026-04-23",
+          "value": 89.67
+        },
+        {
+          "date": "2026-04-24",
+          "value": 88.67
+        },
+        {
+          "date": "2026-04-27",
+          "value": 87.77
+        },
+        {
+          "date": "2026-04-28",
+          "value": 87.09
+        },
+        {
+          "date": "2026-04-29",
+          "value": 85.0
+        },
+        {
+          "date": "2026-04-30",
+          "value": 89.03
+        },
+        {
+          "date": "2026-05-01",
+          "value": 85.7
+        },
+        {
+          "date": "2026-05-04",
+          "value": 81.0
+        },
+        {
+          "date": "2026-05-05",
+          "value": 81.99
+        },
+        {
+          "date": "2026-05-06",
+          "value": 87.53
+        },
+        {
+          "date": "2026-05-07",
+          "value": 87.99
+        },
+        {
+          "date": "2026-05-08",
+          "value": 87.3
+        },
+        {
+          "date": "2026-05-11",
+          "value": 83.13
+        },
+        {
+          "date": "2026-05-12",
+          "value": 80.35
+        },
+        {
+          "date": "2026-05-13",
+          "value": 78.02
+        },
+        {
+          "date": "2026-05-14",
+          "value": 78.55
+        },
+        {
+          "date": "2026-05-15",
+          "value": 75.99
+        },
+        {
+          "date": "2026-05-18",
+          "value": 73.94
+        },
+        {
+          "date": "2026-05-19",
+          "value": 74.13
+        },
+        {
+          "date": "2026-05-20",
+          "value": 78.52
+        },
+        {
+          "date": "2026-05-21",
+          "value": 81.4
+        },
+        {
+          "date": "2026-05-22",
+          "value": 81.61
+        },
+        {
+          "date": "2026-05-26",
+          "value": 84.05
+        },
+        {
+          "date": "2026-05-27",
+          "value": 83.16
+        },
+        {
+          "date": "2026-05-28",
+          "value": 86.99
+        },
+        {
+          "date": "2026-05-29",
+          "value": 87.39
+        },
+        {
+          "date": "2026-06-01",
+          "value": 84.82
+        },
+        {
+          "date": "2026-06-02",
+          "value": 88.0
+        },
+        {
+          "date": "2026-06-03",
+          "value": 85.35
+        },
+        {
+          "date": "2026-06-04",
+          "value": 86.81
+        },
+        {
+          "date": "2026-06-05",
+          "value": 83.29
+        },
+        {
+          "date": "2026-06-08",
+          "value": 84.56
+        },
+        {
+          "date": "2026-06-09",
+          "value": 86.75
+        },
+        {
+          "date": "2026-06-10",
+          "value": 85.92
+        },
+        {
+          "date": "2026-06-11",
+          "value": 91.75
+        },
+        {
+          "date": "2026-06-12",
+          "value": 90.25
+        },
+        {
+          "date": "2026-06-15",
+          "value": 88.72
+        },
+        {
+          "date": "2026-06-16",
+          "value": 88.03
+        },
+        {
+          "date": "2026-06-17",
+          "value": 86.48
+        },
+        {
+          "date": "2026-06-18",
+          "value": 88.23
+        },
+        {
+          "date": "2026-06-22",
+          "value": 86.73
+        },
+        {
+          "date": "2026-06-23",
+          "value": 84.92
+        },
+        {
+          "date": "2026-06-24",
+          "value": 85.09
+        },
+        {
+          "date": "2026-06-25",
+          "value": 83.63
+        },
+        {
+          "date": "2026-06-26",
+          "value": 87.54
+        },
+        {
+          "date": "2026-06-29",
+          "value": 86.88
+        }
+      ],
+      "series_label": "Close",
+      "headline": {
+        "last_close": 86.88,
+        "as_of": "2026-06-29",
+        "ret_1m_pct": -0.1
+      },
+      "stats": [
+        {
+          "label": "Last close",
+          "value": "$86.88",
+          "delta": null
+        },
+        {
+          "label": "1-month",
+          "value": "-0.1%",
+          "delta": -0.1
+        },
+        {
+          "label": "6-month range",
+          "value": "$73.94\u2013$99.81",
+          "delta": null
+        }
+      ],
+      "confidence": "verified",
+      "source_url": "https://finance.yahoo.com/quote/SIG",
+      "meta": {
+        "symbol": "SIG",
+        "source": "yfinance"
+      },
+      "error": null
+    },
+    {
+      "key": "google_trends",
+      "label": "Google Trends (search interest)",
+      "series": [
+        {
+          "date": "2025-06-29",
+          "value": 35.0
+        },
+        {
+          "date": "2025-07-06",
+          "value": 49.0
+        },
+        {
+          "date": "2025-07-13",
+          "value": 55.0
+        },
+        {
+          "date": "2025-07-20",
+          "value": 42.0
+        },
+        {
+          "date": "2025-07-27",
+          "value": 63.0
+        },
+        {
+          "date": "2025-08-03",
+          "value": 66.0
+        },
+        {
+          "date": "2025-08-10",
+          "value": 45.0
+        },
+        {
+          "date": "2025-08-17",
+          "value": 48.0
+        },
+        {
+          "date": "2025-08-24",
+          "value": 69.0
+        },
+        {
+          "date": "2025-08-31",
+          "value": 56.0
+        },
+        {
+          "date": "2025-09-07",
+          "value": 42.0
+        },
+        {
+          "date": "2025-09-14",
+          "value": 53.0
+        },
+        {
+          "date": "2025-09-21",
+          "value": 38.0
+        },
+        {
+          "date": "2025-09-28",
+          "value": 34.0
+        },
+        {
+          "date": "2025-10-05",
+          "value": 42.0
+        },
+        {
+          "date": "2025-10-12",
+          "value": 42.0
+        },
+        {
+          "date": "2025-10-19",
+          "value": 40.0
+        },
+        {
+          "date": "2025-10-26",
+          "value": 47.0
+        },
+        {
+          "date": "2025-11-02",
+          "value": 63.0
+        },
+        {
+          "date": "2025-11-09",
+          "value": 49.0
+        },
+        {
+          "date": "2025-11-16",
+          "value": 53.0
+        },
+        {
+          "date": "2025-11-23",
+          "value": 43.0
+        },
+        {
+          "date": "2025-11-30",
+          "value": 65.0
+        },
+        {
+          "date": "2025-12-07",
+          "value": 62.0
+        },
+        {
+          "date": "2025-12-14",
+          "value": 50.0
+        },
+        {
+          "date": "2025-12-21",
+          "value": 41.0
+        },
+        {
+          "date": "2025-12-28",
+          "value": 54.0
+        },
+        {
+          "date": "2026-01-04",
+          "value": 56.0
+        },
+        {
+          "date": "2026-01-11",
+          "value": 52.0
+        },
+        {
+          "date": "2026-01-18",
+          "value": 62.0
+        },
+        {
+          "date": "2026-01-25",
+          "value": 61.0
+        },
+        {
+          "date": "2026-02-01",
+          "value": 59.0
+        },
+        {
+          "date": "2026-02-08",
+          "value": 51.0
+        },
+        {
+          "date": "2026-02-15",
+          "value": 57.0
+        },
+        {
+          "date": "2026-02-22",
+          "value": 62.0
+        },
+        {
+          "date": "2026-03-01",
+          "value": 72.0
+        },
+        {
+          "date": "2026-03-08",
+          "value": 49.0
+        },
+        {
+          "date": "2026-03-15",
+          "value": 100.0
+        },
+        {
+          "date": "2026-03-22",
+          "value": 73.0
+        },
+        {
+          "date": "2026-03-29",
+          "value": 62.0
+        },
+        {
+          "date": "2026-04-05",
+          "value": 65.0
+        },
+        {
+          "date": "2026-04-12",
+          "value": 58.0
+        },
+        {
+          "date": "2026-04-19",
+          "value": 69.0
+        },
+        {
+          "date": "2026-04-26",
+          "value": 60.0
+        },
+        {
+          "date": "2026-05-03",
+          "value": 80.0
+        },
+        {
+          "date": "2026-05-10",
+          "value": 54.0
+        },
+        {
+          "date": "2026-05-17",
+          "value": 55.0
+        },
+        {
+          "date": "2026-05-24",
+          "value": 44.0
+        },
+        {
+          "date": "2026-05-31",
+          "value": 78.0
+        },
+        {
+          "date": "2026-06-07",
+          "value": 67.0
+        },
+        {
+          "date": "2026-06-14",
+          "value": 51.0
+        },
+        {
+          "date": "2026-06-21",
+          "value": 60.0
+        }
+      ],
+      "series_label": "Search interest (0-100)",
+      "headline": {
+        "latest_interest": 60.0,
+        "chg_4w_pts": 16.0,
+        "term": "Signet Jewelers"
+      },
+      "stats": [
+        {
+          "label": "Latest interest",
+          "value": "60/100",
+          "delta": null
+        },
+        {
+          "label": "4-week change",
+          "value": "+16 pts",
+          "delta": 16.0
+        }
+      ],
+      "confidence": "illustrative",
+      "source_url": "https://trends.google.com/trends/explore?q=Signet%20Jewelers&geo=US",
+      "meta": {
+        "term": "Signet Jewelers",
+        "source": "Google Trends (pytrends)",
+        "stale": true,
+        "stale_reason": "trends provider failed: The request failed: Google returned a response with code 429"
+      },
+      "error": null
+    }
+  ],
+  "convergence": {
+    "score": 0.0,
+    "label": "Mixed",
+    "n_signals": 5,
+    "n_up": 2,
+    "n_down": 2,
+    "components": [
+      {
+        "key": "sec",
+        "label": "Revenue (SEC, quarterly)",
+        "momentum_pct": 0.7,
+        "direction": 0
+      },
+      {
+        "key": "wikipedia",
+        "label": "Wikipedia pageviews (daily)",
+        "momentum_pct": -28.0,
+        "direction": -1
+      },
+      {
+        "key": "news",
+        "label": "News volume (daily)",
+        "momentum_pct": 280.0,
+        "direction": 1
+      },
+      {
+        "key": "stock",
+        "label": "Stock price (daily close)",
+        "momentum_pct": -3.7,
+        "direction": -1
+      },
+      {
+        "key": "google_trends",
+        "label": "Google Trends (search interest)",
+        "momentum_pct": 24.7,
+        "direction": 1
+      }
+    ]
+  },
+  "insights": {
+    "headline": "Attention is outrunning the stock",
+    "read": "Reported revenue held roughly flat +0.8% year-over-year to $1,554M. Demand signals are split: news coverage is rising while Wikipedia interest is fading.",
+    "divergences": [
+      {
+        "tone": "bullish",
+        "text": "Attention is outrunning the stock: demand signals up +126% while the price is down -3.7% \u2014 interest that isn't priced in yet."
+      }
+    ],
+    "events": [
+      {
+        "date": "2026-03-19",
+        "kind": "news_spike",
+        "value": 3.0,
+        "label": "News volume 7.6\u00d7 baseline",
+        "headline": "Signet Jewelers to Buy The Clear Cut - nationaljeweler.com"
+      },
+      {
+        "date": "2026-03-20",
+        "kind": "news_spike",
+        "value": 5.0,
+        "label": "News volume 12.6\u00d7 baseline",
+        "headline": "Signet Jewelers to Buy The Clear Cut - nationaljeweler.com"
+      },
+      {
+        "date": "2026-06-02",
+        "kind": "news_spike",
+        "value": 8.0,
+        "label": "News volume 20.2\u00d7 baseline",
+        "headline": "Signet Jewelers Reports Higher Sales, Raises Guidance - WSJ"
+      },
+      {
+        "date": "2026-06-03",
+        "kind": "news_spike",
+        "value": 4.0,
+        "label": "News volume 10.1\u00d7 baseline",
+        "headline": "Signet Jewelers Reports Higher Sales, Raises Guidance - WSJ"
+      }
+    ],
+    "watch": "Google Trends is the one demand signal currently unavailable \u2014 the free tier rate-limits automated pulls. A paid Trends provider would close this gap.",
+    "attention_momentum_pct": 126.0,
+    "market_momentum_pct": -3.7
+  }
+}

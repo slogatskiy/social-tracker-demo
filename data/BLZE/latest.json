@@ -1,0 +1,2620 @@
+{
+  "ticker": "BLZE",
+  "legal_name": "Backblaze, Inc.",
+  "generated_at": "2026-06-30T10:28:53+00:00",
+  "signals": [
+    {
+      "key": "sec",
+      "label": "Revenue (SEC, quarterly)",
+      "series": [
+        {
+          "date": "2023-06-30",
+          "value": 47983000.0
+        },
+        {
+          "date": "2023-09-30",
+          "value": 73282000.0
+        },
+        {
+          "date": "2023-12-31",
+          "value": 102019000.0
+        },
+        {
+          "date": "2024-03-31",
+          "value": 29968000.0
+        },
+        {
+          "date": "2024-06-30",
+          "value": 61253000.0
+        },
+        {
+          "date": "2024-09-30",
+          "value": 93842000.0
+        },
+        {
+          "date": "2024-12-31",
+          "value": 127628000.0
+        },
+        {
+          "date": "2025-03-31",
+          "value": 34613000.0
+        },
+        {
+          "date": "2025-06-30",
+          "value": 70911000.0
+        },
+        {
+          "date": "2025-09-30",
+          "value": 108073000.0
+        },
+        {
+          "date": "2025-12-31",
+          "value": 145835000.0
+        },
+        {
+          "date": "2026-03-31",
+          "value": 38666000.0
+        }
+      ],
+      "series_label": "Revenue (USD)",
+      "headline": {
+        "latest_revenue_usd": 38666000.0,
+        "as_of": "2026-03-31",
+        "yoy_pct": 11.7
+      },
+      "stats": [
+        {
+          "label": "Revenue",
+          "value": "$39M",
+          "delta": null
+        },
+        {
+          "label": "Revenue YoY",
+          "value": "+11.7%",
+          "delta": 11.7
+        },
+        {
+          "label": "Gross margin",
+          "value": "60.9%",
+          "delta": null
+        },
+        {
+          "label": "Diluted EPS",
+          "value": "$-0.10",
+          "delta": null
+        }
+      ],
+      "confidence": "verified",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001462056&type=10-K",
+      "meta": {
+        "as_of": "2026-03-31",
+        "source": "SEC EDGAR companyfacts"
+      },
+      "error": null
+    },
+    {
+      "key": "wikipedia",
+      "label": "Wikipedia pageviews (daily)",
+      "series": [
+        {
+          "date": "2026-01-01",
+          "value": 36.0
+        },
+        {
+          "date": "2026-01-02",
+          "value": 47.0
+        },
+        {
+          "date": "2026-01-03",
+          "value": 53.0
+        },
+        {
+          "date": "2026-01-04",
+          "value": 48.0
+        },
+        {
+          "date": "2026-01-05",
+          "value": 80.0
+        },
+        {
+          "date": "2026-01-06",
+          "value": 79.0
+        },
+        {
+          "date": "2026-01-07",
+          "value": 62.0
+        },
+        {
+          "date": "2026-01-08",
+          "value": 55.0
+        },
+        {
+          "date": "2026-01-09",
+          "value": 61.0
+        },
+        {
+          "date": "2026-01-10",
+          "value": 57.0
+        },
+        {
+          "date": "2026-01-11",
+          "value": 58.0
+        },
+        {
+          "date": "2026-01-12",
+          "value": 78.0
+        },
+        {
+          "date": "2026-01-13",
+          "value": 87.0
+        },
+        {
+          "date": "2026-01-14",
+          "value": 74.0
+        },
+        {
+          "date": "2026-01-15",
+          "value": 54.0
+        },
+        {
+          "date": "2026-01-16",
+          "value": 69.0
+        },
+        {
+          "date": "2026-01-17",
+          "value": 64.0
+        },
+        {
+          "date": "2026-01-18",
+          "value": 60.0
+        },
+        {
+          "date": "2026-01-19",
+          "value": 84.0
+        },
+        {
+          "date": "2026-01-20",
+          "value": 76.0
+        },
+        {
+          "date": "2026-01-21",
+          "value": 75.0
+        },
+        {
+          "date": "2026-01-22",
+          "value": 55.0
+        },
+        {
+          "date": "2026-01-23",
+          "value": 62.0
+        },
+        {
+          "date": "2026-01-24",
+          "value": 65.0
+        },
+        {
+          "date": "2026-01-25",
+          "value": 50.0
+        },
+        {
+          "date": "2026-01-26",
+          "value": 108.0
+        },
+        {
+          "date": "2026-01-27",
+          "value": 76.0
+        },
+        {
+          "date": "2026-01-28",
+          "value": 67.0
+        },
+        {
+          "date": "2026-01-29",
+          "value": 83.0
+        },
+        {
+          "date": "2026-01-30",
+          "value": 73.0
+        },
+        {
+          "date": "2026-01-31",
+          "value": 52.0
+        },
+        {
+          "date": "2026-02-01",
+          "value": 65.0
+        },
+        {
+          "date": "2026-02-02",
+          "value": 64.0
+        },
+        {
+          "date": "2026-02-03",
+          "value": 57.0
+        },
+        {
+          "date": "2026-02-04",
+          "value": 76.0
+        },
+        {
+          "date": "2026-02-05",
+          "value": 62.0
+        },
+        {
+          "date": "2026-02-06",
+          "value": 50.0
+        },
+        {
+          "date": "2026-02-07",
+          "value": 56.0
+        },
+        {
+          "date": "2026-02-08",
+          "value": 52.0
+        },
+        {
+          "date": "2026-02-09",
+          "value": 62.0
+        },
+        {
+          "date": "2026-02-10",
+          "value": 83.0
+        },
+        {
+          "date": "2026-02-11",
+          "value": 74.0
+        },
+        {
+          "date": "2026-02-12",
+          "value": 58.0
+        },
+        {
+          "date": "2026-02-13",
+          "value": 65.0
+        },
+        {
+          "date": "2026-02-14",
+          "value": 35.0
+        },
+        {
+          "date": "2026-02-15",
+          "value": 49.0
+        },
+        {
+          "date": "2026-02-16",
+          "value": 77.0
+        },
+        {
+          "date": "2026-02-17",
+          "value": 75.0
+        },
+        {
+          "date": "2026-02-18",
+          "value": 88.0
+        },
+        {
+          "date": "2026-02-19",
+          "value": 56.0
+        },
+        {
+          "date": "2026-02-20",
+          "value": 54.0
+        },
+        {
+          "date": "2026-02-21",
+          "value": 55.0
+        },
+        {
+          "date": "2026-02-22",
+          "value": 63.0
+        },
+        {
+          "date": "2026-02-23",
+          "value": 105.0
+        },
+        {
+          "date": "2026-02-24",
+          "value": 82.0
+        },
+        {
+          "date": "2026-02-25",
+          "value": 59.0
+        },
+        {
+          "date": "2026-02-26",
+          "value": 59.0
+        },
+        {
+          "date": "2026-02-27",
+          "value": 50.0
+        },
+        {
+          "date": "2026-02-28",
+          "value": 42.0
+        },
+        {
+          "date": "2026-03-01",
+          "value": 60.0
+        },
+        {
+          "date": "2026-03-02",
+          "value": 57.0
+        },
+        {
+          "date": "2026-03-03",
+          "value": 50.0
+        },
+        {
+          "date": "2026-03-04",
+          "value": 50.0
+        },
+        {
+          "date": "2026-03-05",
+          "value": 71.0
+        },
+        {
+          "date": "2026-03-06",
+          "value": 85.0
+        },
+        {
+          "date": "2026-03-07",
+          "value": 57.0
+        },
+        {
+          "date": "2026-03-08",
+          "value": 53.0
+        },
+        {
+          "date": "2026-03-09",
+          "value": 121.0
+        },
+        {
+          "date": "2026-03-10",
+          "value": 50.0
+        },
+        {
+          "date": "2026-03-11",
+          "value": 73.0
+        },
+        {
+          "date": "2026-03-12",
+          "value": 60.0
+        },
+        {
+          "date": "2026-03-13",
+          "value": 82.0
+        },
+        {
+          "date": "2026-03-14",
+          "value": 47.0
+        },
+        {
+          "date": "2026-03-15",
+          "value": 41.0
+        },
+        {
+          "date": "2026-03-16",
+          "value": 52.0
+        },
+        {
+          "date": "2026-03-17",
+          "value": 76.0
+        },
+        {
+          "date": "2026-03-18",
+          "value": 77.0
+        },
+        {
+          "date": "2026-03-19",
+          "value": 66.0
+        },
+        {
+          "date": "2026-03-20",
+          "value": 61.0
+        },
+        {
+          "date": "2026-03-21",
+          "value": 45.0
+        },
+        {
+          "date": "2026-03-22",
+          "value": 41.0
+        },
+        {
+          "date": "2026-03-23",
+          "value": 75.0
+        },
+        {
+          "date": "2026-03-24",
+          "value": 67.0
+        },
+        {
+          "date": "2026-03-25",
+          "value": 46.0
+        },
+        {
+          "date": "2026-03-26",
+          "value": 73.0
+        },
+        {
+          "date": "2026-03-27",
+          "value": 55.0
+        },
+        {
+          "date": "2026-03-28",
+          "value": 36.0
+        },
+        {
+          "date": "2026-03-29",
+          "value": 47.0
+        },
+        {
+          "date": "2026-03-30",
+          "value": 80.0
+        },
+        {
+          "date": "2026-03-31",
+          "value": 68.0
+        },
+        {
+          "date": "2026-04-01",
+          "value": 81.0
+        },
+        {
+          "date": "2026-04-02",
+          "value": 84.0
+        },
+        {
+          "date": "2026-04-03",
+          "value": 101.0
+        },
+        {
+          "date": "2026-04-04",
+          "value": 43.0
+        },
+        {
+          "date": "2026-04-05",
+          "value": 35.0
+        },
+        {
+          "date": "2026-04-06",
+          "value": 58.0
+        },
+        {
+          "date": "2026-04-07",
+          "value": 76.0
+        },
+        {
+          "date": "2026-04-08",
+          "value": 63.0
+        },
+        {
+          "date": "2026-04-09",
+          "value": 109.0
+        },
+        {
+          "date": "2026-04-10",
+          "value": 38.0
+        },
+        {
+          "date": "2026-04-11",
+          "value": 57.0
+        },
+        {
+          "date": "2026-04-12",
+          "value": 41.0
+        },
+        {
+          "date": "2026-04-13",
+          "value": 50.0
+        },
+        {
+          "date": "2026-04-14",
+          "value": 112.0
+        },
+        {
+          "date": "2026-04-15",
+          "value": 67.0
+        },
+        {
+          "date": "2026-04-16",
+          "value": 59.0
+        },
+        {
+          "date": "2026-04-17",
+          "value": 72.0
+        },
+        {
+          "date": "2026-04-18",
+          "value": 41.0
+        },
+        {
+          "date": "2026-04-19",
+          "value": 42.0
+        },
+        {
+          "date": "2026-04-20",
+          "value": 61.0
+        },
+        {
+          "date": "2026-04-21",
+          "value": 63.0
+        },
+        {
+          "date": "2026-04-22",
+          "value": 54.0
+        },
+        {
+          "date": "2026-04-23",
+          "value": 55.0
+        },
+        {
+          "date": "2026-04-24",
+          "value": 52.0
+        },
+        {
+          "date": "2026-04-25",
+          "value": 39.0
+        },
+        {
+          "date": "2026-04-26",
+          "value": 57.0
+        },
+        {
+          "date": "2026-04-27",
+          "value": 49.0
+        },
+        {
+          "date": "2026-04-28",
+          "value": 58.0
+        },
+        {
+          "date": "2026-04-29",
+          "value": 34.0
+        },
+        {
+          "date": "2026-04-30",
+          "value": 48.0
+        },
+        {
+          "date": "2026-05-01",
+          "value": 682.0
+        },
+        {
+          "date": "2026-05-02",
+          "value": 571.0
+        },
+        {
+          "date": "2026-05-03",
+          "value": 37.0
+        },
+        {
+          "date": "2026-05-04",
+          "value": 99.0
+        },
+        {
+          "date": "2026-05-05",
+          "value": 121.0
+        },
+        {
+          "date": "2026-05-06",
+          "value": 103.0
+        },
+        {
+          "date": "2026-05-07",
+          "value": 53.0
+        },
+        {
+          "date": "2026-05-08",
+          "value": 85.0
+        },
+        {
+          "date": "2026-05-09",
+          "value": 86.0
+        },
+        {
+          "date": "2026-05-10",
+          "value": 48.0
+        },
+        {
+          "date": "2026-05-11",
+          "value": 116.0
+        },
+        {
+          "date": "2026-05-12",
+          "value": 51.0
+        },
+        {
+          "date": "2026-05-13",
+          "value": 196.0
+        },
+        {
+          "date": "2026-05-14",
+          "value": 115.0
+        },
+        {
+          "date": "2026-05-15",
+          "value": 54.0
+        },
+        {
+          "date": "2026-05-16",
+          "value": 376.0
+        },
+        {
+          "date": "2026-05-17",
+          "value": 48.0
+        },
+        {
+          "date": "2026-05-18",
+          "value": 65.0
+        },
+        {
+          "date": "2026-05-19",
+          "value": 53.0
+        },
+        {
+          "date": "2026-05-20",
+          "value": 65.0
+        },
+        {
+          "date": "2026-05-21",
+          "value": 42.0
+        },
+        {
+          "date": "2026-05-22",
+          "value": 51.0
+        },
+        {
+          "date": "2026-05-23",
+          "value": 42.0
+        },
+        {
+          "date": "2026-05-24",
+          "value": 39.0
+        },
+        {
+          "date": "2026-05-25",
+          "value": 46.0
+        },
+        {
+          "date": "2026-05-26",
+          "value": 54.0
+        },
+        {
+          "date": "2026-05-27",
+          "value": 71.0
+        },
+        {
+          "date": "2026-05-28",
+          "value": 92.0
+        },
+        {
+          "date": "2026-05-29",
+          "value": 98.0
+        },
+        {
+          "date": "2026-05-30",
+          "value": 31.0
+        },
+        {
+          "date": "2026-05-31",
+          "value": 27.0
+        },
+        {
+          "date": "2026-06-01",
+          "value": 63.0
+        },
+        {
+          "date": "2026-06-02",
+          "value": 46.0
+        },
+        {
+          "date": "2026-06-03",
+          "value": 47.0
+        },
+        {
+          "date": "2026-06-04",
+          "value": 46.0
+        },
+        {
+          "date": "2026-06-05",
+          "value": 40.0
+        },
+        {
+          "date": "2026-06-06",
+          "value": 40.0
+        },
+        {
+          "date": "2026-06-07",
+          "value": 43.0
+        },
+        {
+          "date": "2026-06-08",
+          "value": 63.0
+        },
+        {
+          "date": "2026-06-09",
+          "value": 54.0
+        },
+        {
+          "date": "2026-06-10",
+          "value": 74.0
+        },
+        {
+          "date": "2026-06-11",
+          "value": 51.0
+        },
+        {
+          "date": "2026-06-12",
+          "value": 73.0
+        },
+        {
+          "date": "2026-06-13",
+          "value": 28.0
+        },
+        {
+          "date": "2026-06-14",
+          "value": 31.0
+        },
+        {
+          "date": "2026-06-15",
+          "value": 40.0
+        },
+        {
+          "date": "2026-06-16",
+          "value": 47.0
+        },
+        {
+          "date": "2026-06-17",
+          "value": 70.0
+        },
+        {
+          "date": "2026-06-18",
+          "value": 56.0
+        },
+        {
+          "date": "2026-06-19",
+          "value": 48.0
+        },
+        {
+          "date": "2026-06-20",
+          "value": 38.0
+        },
+        {
+          "date": "2026-06-21",
+          "value": 30.0
+        },
+        {
+          "date": "2026-06-22",
+          "value": 39.0
+        },
+        {
+          "date": "2026-06-23",
+          "value": 110.0
+        },
+        {
+          "date": "2026-06-24",
+          "value": 106.0
+        },
+        {
+          "date": "2026-06-25",
+          "value": 62.0
+        },
+        {
+          "date": "2026-06-26",
+          "value": 56.0
+        },
+        {
+          "date": "2026-06-27",
+          "value": 48.0
+        },
+        {
+          "date": "2026-06-28",
+          "value": 51.0
+        },
+        {
+          "date": "2026-06-29",
+          "value": 60.0
+        }
+      ],
+      "series_label": "Daily pageviews",
+      "headline": {
+        "views_last_30d": 1587,
+        "mom_pct": -55.8
+      },
+      "stats": [
+        {
+          "label": "Views (30d)",
+          "value": "1,587",
+          "delta": null
+        },
+        {
+          "label": "MoM",
+          "value": "-55.8%",
+          "delta": -55.8
+        }
+      ],
+      "confidence": "verified",
+      "source_url": "https://en.wikipedia.org/wiki/Backblaze",
+      "meta": {
+        "article": "Backblaze",
+        "window_days": 180
+      },
+      "error": null
+    },
+    {
+      "key": "news",
+      "label": "News volume (daily)",
+      "series": [
+        {
+          "date": "2025-12-31",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-01",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-02",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-03",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-04",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-05",
+          "value": 1.0
+        },
+        {
+          "date": "2026-01-06",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-07",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-08",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-09",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-10",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-11",
+          "value": 1.0
+        },
+        {
+          "date": "2026-01-12",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-13",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-14",
+          "value": 1.0
+        },
+        {
+          "date": "2026-01-15",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-16",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-17",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-18",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-19",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-20",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-21",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-22",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-23",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-24",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-25",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-26",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-27",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-28",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-29",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-30",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-31",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-01",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-02",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-03",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-04",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-05",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-06",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-07",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-08",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-09",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-10",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-11",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-12",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-13",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-14",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-15",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-16",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-17",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-18",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-19",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-20",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-21",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-22",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-23",
+          "value": 2.0
+        },
+        {
+          "date": "2026-02-24",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-25",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-26",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-27",
+          "value": 2.0
+        },
+        {
+          "date": "2026-02-28",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-01",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-02",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-03",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-04",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-05",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-06",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-07",
+          "value": 2.0
+        },
+        {
+          "date": "2026-03-08",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-09",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-10",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-11",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-13",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-14",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-15",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-16",
+          "value": 2.0
+        },
+        {
+          "date": "2026-03-17",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-18",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-19",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-20",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-21",
+          "value": 2.0
+        },
+        {
+          "date": "2026-03-22",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-23",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-24",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-25",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-26",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-27",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-28",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-29",
+          "value": 2.0
+        },
+        {
+          "date": "2026-03-30",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-31",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-01",
+          "value": 3.0
+        },
+        {
+          "date": "2026-04-02",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-03",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-04",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-05",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-06",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-07",
+          "value": 2.0
+        },
+        {
+          "date": "2026-04-08",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-09",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-10",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-11",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-12",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-13",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-14",
+          "value": 3.0
+        },
+        {
+          "date": "2026-04-15",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-16",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-17",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-18",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-19",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-20",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-21",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-22",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-23",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-24",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-25",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-26",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-27",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-28",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-29",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-30",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-01",
+          "value": 2.0
+        },
+        {
+          "date": "2026-05-02",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-03",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-04",
+          "value": 3.0
+        },
+        {
+          "date": "2026-05-05",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-06",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-07",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-08",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-09",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-10",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-11",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-12",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-13",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-14",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-15",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-16",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-17",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-18",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-19",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-20",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-21",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-22",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-23",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-24",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-25",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-26",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-27",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-28",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-29",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-30",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-31",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-01",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-02",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-03",
+          "value": 2.0
+        },
+        {
+          "date": "2026-06-04",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-05",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-06",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-07",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-08",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-09",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-10",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-11",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-12",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-13",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-14",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-15",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-16",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-17",
+          "value": 2.0
+        },
+        {
+          "date": "2026-06-18",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-19",
+          "value": 2.0
+        },
+        {
+          "date": "2026-06-20",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-21",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-22",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-23",
+          "value": 3.0
+        },
+        {
+          "date": "2026-06-24",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-25",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-26",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-27",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-28",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-29",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-30",
+          "value": 0.0
+        }
+      ],
+      "series_label": "Articles per day (GDELT)",
+      "headline": {
+        "total_articles": 82,
+        "query": "\"Backblaze\""
+      },
+      "stats": [
+        {
+          "label": "Articles (6mo)",
+          "value": "82",
+          "delta": null
+        },
+        {
+          "label": "Busiest day",
+          "value": "3 articles",
+          "delta": null
+        }
+      ],
+      "confidence": "verified",
+      "source_url": "https://www.gdeltproject.org/",
+      "meta": {
+        "recent": [
+          {
+            "title": "BLZE Stock Rips 68% Today \u2014 What Is The AI Buzz Boosting Backblaze? - Stocktwits",
+            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcjFJUGthMTNpNzBnRGFKdmZJby1zTE92VWw1bGJiVkYtWkZQdnZOam5DM01SeUpwWEhiZ0wycmVURTFDQlNpZVY3M25xV2RvVjRpczQtRGRzR01mdjIwRVlHc0tJaHQ2cmgtY3F1YnlZM21WZ3FWUmRpUWlaYUpKVzVSeWVGdVlWSnhpX1VEUE9pM05EMGdWYnZSWmJFUzRyLWJxaGRlRWNfQUVMZ1FVV1VWTQ?oc=5",
+            "date": "2026-06-27"
+          },
+          {
+            "title": "Is Backblaze\u2019s CoreWeave AI Storage Megadeal Reshaping The Investment Case For BLZE? - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcWRCU3JOWV9LeVRKZ2REbXpKLWNseEVfaGhlQW14b2pSMDh3cTIwUTlKYVF4c2J3bHhERXdtVVU5WTJLN2lQdHJqS19IR1hyaG10RkFRdXhsVmxnWWw0ekZCaDNUUVVvTS1hVDNMalF4YVZqNWJLZERkczJWSWFaeXY3WkpNaHM4T1k4dU96VENua0JfbTVUTTlXMS1jVXVzNDJmeEJB?oc=5",
+            "date": "2026-06-25"
+          },
+          {
+            "title": "CoreWeave enlists Backblaze for massive cloud storage expansion - SDxCentral",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbW1kT1Z5NmZGSGJZNDFod1BVd2syVFlCeEtWbHpmVHYzbmswVzVOekVGeEtmejNoYUM5X2FydVQteVA4ZmZFWWEzY3VIdjVzWmQ0dURZYzRoZG13a2htWmlGNVFvUEFDR3Y5WHUtb0tWejdDMGVuS0VrbE1ITXBUWFBIaDRjaHJaQVlSYjA0dEY0N29nQkdvakZoQV8?oc=5",
+            "date": "2026-06-25"
+          },
+          {
+            "title": "Backblaze: Wall Street Is Waking Up To The Backup Company It Once Left Behind (BLZE) - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaUppMEYtQ2xnMGJodm5TUVBEdTE0SHItelVJaUUyYUlGOXg3a1ZqT2tSbzZzTUc3LU91d09zZk5adFdHT3ZKXzgzdFhHVloxcHpyTjlOWEJ4cGx6aU5sUmlkbzNRWEtNdHkwVG9JSDNOSmtESklCdzBqVGhGaGJVOGRmdHFDcjNNNVVjRkFwMktHVnI5X0ZJUzFxSUJyVTE1ZWszWDU1bkFHeEY4THl4NmEzWHVMTzB3?oc=5",
+            "date": "2026-06-26"
+          },
+          {
+            "title": "Storage and Data Protection News for the Week of June 26; Updates from Backblaze, Cohesity, NetApp & More - Solutions Review",
+            "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSXlHMlVrR0JXTDRCOEdCSHd1LUJpU1hhZ0hYNURSNV93LXJmNHZOQm40RkZaOWpvNFRkM2tPVGl0bzdwMmc4VXFQUWZfa3RJeDJsbjRZN1VsSHVxSW5hd3lDZlc1QzdQYjJNV3NRcFZtU1VwV0kySG1HMnBETnU4NUVPT3RXTEhBRVJETm5GV0xKbFJQcWxLaGlNZDY5VTY1RUh2X1BQUGp3a3R6Qkozazc5ZmJBeV9IY0tRT3FXN1VfYmU3QzdDWEhxdGszd1NXd3dTb29UWXkwYUJKQ0JMYVJlcGlENVFTRUE?oc=5",
+            "date": "2026-06-26"
+          },
+          {
+            "title": "5 expert-tested cloud backup services you can count on - PCWorld",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWjViVmlLY2w1NVhaS1cwa3plb0gwdm5kU3ZVV1haVnpIS19tUnptb0htRXVWWjZnYllzaU4tR3ByRDREb2Jya1pCSTZrNFhDODRsdHRPYm9heDkxT3QxOTktQzJhb2p6OHRpajJobUpPSHQ3ajd2WWxXa0EzdlJxN0NGTm1jdmlYdWN3Q0tVLVlSSHBZcFlhZ2RlQkZFMlZyVmxzMEpMaGVvemVlbWc?oc=5",
+            "date": "2026-06-26"
+          },
+          {
+            "title": "Backblaze (BLZE) On CoreWeave Deal Has A Pricey AI Growth Narrative - simplywall.st",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcHZHNkZvRXE4azVDamFBVzBmaGpSTm9wZWhZb2YyTUdsUGMzTDc0bkJRNlNQVUpiaGV1Rmk4YlVBNW1fR0ZHR2FRWlUtNExXZHpDTU8zTDk4aE1SM0oxMElxTXhLcU50SXR1Q0JkRkVLOTl5M2VfaFR0X0k5M1V1WUxSNUlFZXh0ZGo4UGI3SU9yUmQ0UU5xMnpRUmNpZmdaRDZaYkVRaE4za0UxUDMyQko0WXl0bjdDYWZxTnNPMUZhc3JhNWQ00gHMAUFVX3lxTE9KMEVOVlhQVV9hdXNWaFV1NXJTd3BnQ2V6MVcwMkxVM0lyNWUwLVhMMlFMUUR1dktyclVlaF8wZ08wOFhOUUNZMmdGS1NzMnRRaEgyZmtQTTZXeXprOEltZXMzUlJ0OHUySW10Z1M1RThSU19WdUJFTU1MczBQdGhfLWZ0TUIxNWRucmg3STMwallzek9NUkI0ZUF2Uzh6cWVycE5reFprVTVlOElLWEhyQi1qOExQQXJUbWtKdG5fUVBRVk0xcGZwZnV4eg?oc=5",
+            "date": "2026-06-25"
+          },
+          {
+            "title": "Backblaze signs $355m storage agreement with CoreWeave - Data Center Dynamics",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU0VTQjVjdlV6UlhZbGtGVGhHekNQLV9CSVhZbDcyYWNZRUhfY0R3R0duYk13V0tQUUxwWGZUWHJaUXdtanQ5aE1pZFhvUDhFYWUzU283cF9oTmkyWVZseGN6QWI0WmVYM0JSbVJ3Tm5RRkEzN1E3UVhTa29iaS1jY3pmYWtzTmRoUVRTcXQ3UTJCOFdvbEdiekZLa2FzZw?oc=5",
+            "date": "2026-06-24"
+          },
+          {
+            "title": "Backblaze gets $335 million CoreWeave bonanza - Blocks & Files",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVnRVaFd3cUxJTHVSNXJQaWpNell5NjFOTjBzVHg3MW5vT2pyam8tZFpFdmE0RU9XSnNBSGtXNUttVVg3TUNzdGREcEVKN1lmTXJNdXJ1RW1aN1dUYnJWay1rLTA2X2pwcUctUGV2ejJGWDFacmt5R3M4bE54UVFFZzVZMk96NnRfU0dpOWtDMUktRk9sRUxYWEZtY3EtVjhxaXlSeUh0V0RINm8?oc=5",
+            "date": "2026-06-23"
+          },
+          {
+            "title": "Backblaze Stock Jumps on Huge CoreWeave AI Deal. The Bull Case Is Getting Stronger. - Barchart.com",
+            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSGFySmRJVVlnbThjWnBMV0R0T0R6TWVxRDZKcW9wdTBNekkwMnVCSk1ZNUJtWkhndFUzOTk2ekVoWktIbzdpeUVXTnZqbm9mZm5NQm5FZE0ycjFqMFlaZVEzd0IxUVJwNkVGa1ZYd01IR2VHSnZBRG1WeGF3T2hacGVhMjRfV0k1UEpfbHZFTmxOOElpZEY3bkdUbmVlcHp2dW9FWlFQOVhPZDVId3k1VEI3V3R1N3ppRUhvZnpHdXFiNEk?oc=5",
+            "date": "2026-06-24"
+          },
+          {
+            "title": "Needham raises Backblaze stock price target on CoreWeave deal - Investing.com",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdG43dHg3Q0FCU3cyY0NTVU5iNnRmbDJ2OHlMYmJRWml6aU9fQmxNcENaV1Qwc095LXdUY2hsRmNVdkZDQmR4U1FybHQ2Tzd6VnNNby13aDlieTBZOXplZ05uUnVxWGlyVmRHY0ozcVF2M3ZUWko3dnY4QzhYUHozN25vTHlqX1JaZFk1SEZOb3dJWktwbGE1Z2hpTnRMbzZSOThfV2ZIYkVUM0RfbGVpMk9aNmRGTTJ1WjU0aE9B?oc=5",
+            "date": "2026-06-24"
+          },
+          {
+            "title": "Backblaze - Review 2026 - PCMag Middle East",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBOWHMyWm50dTFYeEhyUGNqc1dUSU9sRDIwaHpPaVExam16bFNyZjE3Vy1nS0xodHFNbVVBM3VYaFNfcFZOdTFUYUZPUXdGSUNuR2FsVzZMRWNKRkhZWm1zT24tUkJ2Xy11VmN5THZrTzRLT2N0?oc=5",
+            "date": "2026-03-13"
+          },
+          {
+            "title": "Backblaze Stock Surges 44% on CoreWeave Deal. It\u2019s a Rare AI Winner Today. - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLTZJR1ZjcWxiX2xocE1XXzVDYVZfaHdITW9pa2hEbk14bVh1cnFRRzNOUS1JYkJ1cHdfd09IalZiZXdfMjVpY253dlZzUFF5MFc3akdlR3VrVEFfdFYxbDRHM0ZIdjJyM2ktSlhtdXlwVzBSTk1iSUZQVGgzd0ZVTUFkOC0?oc=5",
+            "date": "2026-06-23"
+          },
+          {
+            "title": "Backblaze(BLZE) Stock Options Chain | Quotes & News - Moomoo",
+            "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxObDNmbnBkYmQ3NTZndElMUE1CZ0hUNHl1NjZtZUZsb0VqTzAyWUlsQk16M3g2OG1lOXFLc0ZhQy0zQmEwNm9QN3NlRGR2Y21WLUpQMVNWRmZYcGtwOXI0cmpZWi1vUmVnSmp2amtVN2VzTlBCS09PU0owZTRoWTFoX0tzMUFYYW1rNW93TU1MOUVSZElrek1wOVMwZXRnVmE0cFYyMVpKR3gyYXc3REdyYVFyV3hRM2hVbTE5NHM5bV9sZVg3MGtuRFNDOS13OHhPU05DUU9BZG4zZHlXa3lWeGVNUTNreUVOODVSZVd3TjM0eXJKa1g1T0pkT3BCRllnbGVCcUhBeFBsOGxkUXphNzc4cWZ3OWozbklUMnBXNW5ZSXFQby1PT2FYSmRvRnIzMzNLT0ZBWXVvbGF0eERkd2lyY1E3blRsYjhtMFpKUHVwcG44MmNXcWpid0ZubEhONFRjM2tpQUNELTlFbWc?oc=5",
+            "date": "2026-06-27"
+          },
+          {
+            "title": "BLZE Stock Surges After Storage Deal With CoreWeave \u2013 Retail Bulls Call Backblaze An Emerging AI Cloud Contender - Stocktwits",
+            "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQaGVFRzJjLS1zMk9qTVoxaGdWN0lwN3RaaTZtQ19BRmpfSG9ZeFYwV0pLVHFDUGIzcS1KT2NUTUF0ZU52MUV2NUdUeTZfZzVmNUZpNlY2U296Q3ZUTTVMM2t2SHlkb2J3QUczVmFPSFZOb3VjQnFDM1VqYy03RE8ydHB6VlY2ejJTak9JNlZNczVObXluVlp1ZzRpMkU5LWhrSnRZV2hCOHhMZTYxZUwwNWhvZ3FsenB4eU5WRUNiMTd2bWNxanJhZGFYbVpFTU5hS3JOWEZDUkt2WWU2VHM3b194aE9nOE5YTE9zM2pZQU1qM19QSnN6S2llRGJIcXNEbDVCN3lR?oc=5",
+            "date": "2026-06-29"
+          }
+        ],
+        "source": "GDELT DOC 2.0",
+        "query": "\"Backblaze\""
+      },
+      "error": null
+    },
+    {
+      "key": "stock",
+      "label": "Stock price (daily close)",
+      "series": [
+        {
+          "date": "2025-12-30",
+          "value": 4.75
+        },
+        {
+          "date": "2025-12-31",
+          "value": 4.66
+        },
+        {
+          "date": "2026-01-02",
+          "value": 4.74
+        },
+        {
+          "date": "2026-01-05",
+          "value": 5.0
+        },
+        {
+          "date": "2026-01-06",
+          "value": 5.17
+        },
+        {
+          "date": "2026-01-07",
+          "value": 5.15
+        },
+        {
+          "date": "2026-01-08",
+          "value": 5.12
+        },
+        {
+          "date": "2026-01-09",
+          "value": 5.0
+        },
+        {
+          "date": "2026-01-12",
+          "value": 5.15
+        },
+        {
+          "date": "2026-01-13",
+          "value": 4.94
+        },
+        {
+          "date": "2026-01-14",
+          "value": 4.89
+        },
+        {
+          "date": "2026-01-15",
+          "value": 4.89
+        },
+        {
+          "date": "2026-01-16",
+          "value": 4.86
+        },
+        {
+          "date": "2026-01-20",
+          "value": 4.7
+        },
+        {
+          "date": "2026-01-21",
+          "value": 4.68
+        },
+        {
+          "date": "2026-01-22",
+          "value": 4.86
+        },
+        {
+          "date": "2026-01-23",
+          "value": 4.85
+        },
+        {
+          "date": "2026-01-26",
+          "value": 4.81
+        },
+        {
+          "date": "2026-01-27",
+          "value": 4.95
+        },
+        {
+          "date": "2026-01-28",
+          "value": 4.8
+        },
+        {
+          "date": "2026-01-29",
+          "value": 4.64
+        },
+        {
+          "date": "2026-01-30",
+          "value": 4.55
+        },
+        {
+          "date": "2026-02-02",
+          "value": 4.49
+        },
+        {
+          "date": "2026-02-03",
+          "value": 4.26
+        },
+        {
+          "date": "2026-02-04",
+          "value": 4.2
+        },
+        {
+          "date": "2026-02-05",
+          "value": 4.0
+        },
+        {
+          "date": "2026-02-06",
+          "value": 4.1
+        },
+        {
+          "date": "2026-02-09",
+          "value": 4.13
+        },
+        {
+          "date": "2026-02-10",
+          "value": 4.06
+        },
+        {
+          "date": "2026-02-11",
+          "value": 4.0
+        },
+        {
+          "date": "2026-02-12",
+          "value": 3.98
+        },
+        {
+          "date": "2026-02-13",
+          "value": 4.29
+        },
+        {
+          "date": "2026-02-17",
+          "value": 4.03
+        },
+        {
+          "date": "2026-02-18",
+          "value": 4.31
+        },
+        {
+          "date": "2026-02-19",
+          "value": 4.35
+        },
+        {
+          "date": "2026-02-20",
+          "value": 4.4
+        },
+        {
+          "date": "2026-02-23",
+          "value": 4.37
+        },
+        {
+          "date": "2026-02-24",
+          "value": 3.76
+        },
+        {
+          "date": "2026-02-25",
+          "value": 3.93
+        },
+        {
+          "date": "2026-02-26",
+          "value": 3.84
+        },
+        {
+          "date": "2026-02-27",
+          "value": 3.76
+        },
+        {
+          "date": "2026-03-02",
+          "value": 3.88
+        },
+        {
+          "date": "2026-03-03",
+          "value": 3.89
+        },
+        {
+          "date": "2026-03-04",
+          "value": 3.83
+        },
+        {
+          "date": "2026-03-05",
+          "value": 3.75
+        },
+        {
+          "date": "2026-03-06",
+          "value": 3.79
+        },
+        {
+          "date": "2026-03-09",
+          "value": 3.84
+        },
+        {
+          "date": "2026-03-10",
+          "value": 3.81
+        },
+        {
+          "date": "2026-03-11",
+          "value": 3.77
+        },
+        {
+          "date": "2026-03-12",
+          "value": 3.76
+        },
+        {
+          "date": "2026-03-13",
+          "value": 3.64
+        },
+        {
+          "date": "2026-03-16",
+          "value": 3.64
+        },
+        {
+          "date": "2026-03-17",
+          "value": 3.69
+        },
+        {
+          "date": "2026-03-18",
+          "value": 3.61
+        },
+        {
+          "date": "2026-03-19",
+          "value": 3.65
+        },
+        {
+          "date": "2026-03-20",
+          "value": 3.66
+        },
+        {
+          "date": "2026-03-23",
+          "value": 3.65
+        },
+        {
+          "date": "2026-03-24",
+          "value": 3.56
+        },
+        {
+          "date": "2026-03-25",
+          "value": 3.63
+        },
+        {
+          "date": "2026-03-26",
+          "value": 3.51
+        },
+        {
+          "date": "2026-03-27",
+          "value": 3.4
+        },
+        {
+          "date": "2026-03-30",
+          "value": 3.31
+        },
+        {
+          "date": "2026-03-31",
+          "value": 3.45
+        },
+        {
+          "date": "2026-04-01",
+          "value": 3.57
+        },
+        {
+          "date": "2026-04-02",
+          "value": 3.64
+        },
+        {
+          "date": "2026-04-06",
+          "value": 3.7
+        },
+        {
+          "date": "2026-04-07",
+          "value": 3.62
+        },
+        {
+          "date": "2026-04-08",
+          "value": 3.6
+        },
+        {
+          "date": "2026-04-09",
+          "value": 3.48
+        },
+        {
+          "date": "2026-04-10",
+          "value": 3.43
+        },
+        {
+          "date": "2026-04-13",
+          "value": 3.51
+        },
+        {
+          "date": "2026-04-14",
+          "value": 3.58
+        },
+        {
+          "date": "2026-04-15",
+          "value": 3.82
+        },
+        {
+          "date": "2026-04-16",
+          "value": 4.0
+        },
+        {
+          "date": "2026-04-17",
+          "value": 4.1
+        },
+        {
+          "date": "2026-04-20",
+          "value": 4.13
+        },
+        {
+          "date": "2026-04-21",
+          "value": 4.16
+        },
+        {
+          "date": "2026-04-22",
+          "value": 4.18
+        },
+        {
+          "date": "2026-04-23",
+          "value": 4.03
+        },
+        {
+          "date": "2026-04-24",
+          "value": 4.21
+        },
+        {
+          "date": "2026-04-27",
+          "value": 4.2
+        },
+        {
+          "date": "2026-04-28",
+          "value": 4.29
+        },
+        {
+          "date": "2026-04-29",
+          "value": 4.18
+        },
+        {
+          "date": "2026-04-30",
+          "value": 4.28
+        },
+        {
+          "date": "2026-05-01",
+          "value": 4.45
+        },
+        {
+          "date": "2026-05-04",
+          "value": 4.64
+        },
+        {
+          "date": "2026-05-05",
+          "value": 7.59
+        },
+        {
+          "date": "2026-05-06",
+          "value": 7.4
+        },
+        {
+          "date": "2026-05-07",
+          "value": 7.5
+        },
+        {
+          "date": "2026-05-08",
+          "value": 7.48
+        },
+        {
+          "date": "2026-05-11",
+          "value": 7.15
+        },
+        {
+          "date": "2026-05-12",
+          "value": 7.03
+        },
+        {
+          "date": "2026-05-13",
+          "value": 7.37
+        },
+        {
+          "date": "2026-05-14",
+          "value": 7.27
+        },
+        {
+          "date": "2026-05-15",
+          "value": 7.03
+        },
+        {
+          "date": "2026-05-18",
+          "value": 7.41
+        },
+        {
+          "date": "2026-05-19",
+          "value": 7.51
+        },
+        {
+          "date": "2026-05-20",
+          "value": 7.43
+        },
+        {
+          "date": "2026-05-21",
+          "value": 7.37
+        },
+        {
+          "date": "2026-05-22",
+          "value": 7.67
+        },
+        {
+          "date": "2026-05-26",
+          "value": 7.77
+        },
+        {
+          "date": "2026-05-27",
+          "value": 7.64
+        },
+        {
+          "date": "2026-05-28",
+          "value": 7.65
+        },
+        {
+          "date": "2026-05-29",
+          "value": 8.28
+        },
+        {
+          "date": "2026-06-01",
+          "value": 9.11
+        },
+        {
+          "date": "2026-06-02",
+          "value": 8.9
+        },
+        {
+          "date": "2026-06-03",
+          "value": 7.95
+        },
+        {
+          "date": "2026-06-04",
+          "value": 8.38
+        },
+        {
+          "date": "2026-06-05",
+          "value": 7.76
+        },
+        {
+          "date": "2026-06-08",
+          "value": 7.6
+        },
+        {
+          "date": "2026-06-09",
+          "value": 7.38
+        },
+        {
+          "date": "2026-06-10",
+          "value": 7.4
+        },
+        {
+          "date": "2026-06-11",
+          "value": 7.65
+        },
+        {
+          "date": "2026-06-12",
+          "value": 7.92
+        },
+        {
+          "date": "2026-06-15",
+          "value": 8.11
+        },
+        {
+          "date": "2026-06-16",
+          "value": 8.29
+        },
+        {
+          "date": "2026-06-17",
+          "value": 8.27
+        },
+        {
+          "date": "2026-06-18",
+          "value": 8.19
+        },
+        {
+          "date": "2026-06-22",
+          "value": 8.12
+        },
+        {
+          "date": "2026-06-23",
+          "value": 11.66
+        },
+        {
+          "date": "2026-06-24",
+          "value": 11.97
+        },
+        {
+          "date": "2026-06-25",
+          "value": 13.42
+        },
+        {
+          "date": "2026-06-26",
+          "value": 14.56
+        },
+        {
+          "date": "2026-06-29",
+          "value": 14.97
+        }
+      ],
+      "series_label": "Close",
+      "headline": {
+        "last_close": 14.97,
+        "as_of": "2026-06-29",
+        "ret_1m_pct": 95.7
+      },
+      "stats": [
+        {
+          "label": "Last close",
+          "value": "$14.97",
+          "delta": null
+        },
+        {
+          "label": "1-month",
+          "value": "+95.7%",
+          "delta": 95.7
+        },
+        {
+          "label": "6-month range",
+          "value": "$3.31\u2013$14.97",
+          "delta": null
+        }
+      ],
+      "confidence": "verified",
+      "source_url": "https://finance.yahoo.com/quote/BLZE",
+      "meta": {
+        "symbol": "BLZE",
+        "source": "yfinance"
+      },
+      "error": null
+    },
+    {
+      "key": "reddit",
+      "label": "Reddit posts (Arctic Shift)",
+      "series": [
+        {
+          "date": "2026-04-22",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-23",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-24",
+          "value": 2.0
+        },
+        {
+          "date": "2026-04-25",
+          "value": 2.0
+        },
+        {
+          "date": "2026-04-26",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-27",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-28",
+          "value": 3.0
+        },
+        {
+          "date": "2026-04-29",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-30",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-01",
+          "value": 2.0
+        },
+        {
+          "date": "2026-05-02",
+          "value": 3.0
+        },
+        {
+          "date": "2026-05-03",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-04",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-05",
+          "value": 2.0
+        },
+        {
+          "date": "2026-05-07",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-08",
+          "value": 4.0
+        },
+        {
+          "date": "2026-05-09",
+          "value": 2.0
+        },
+        {
+          "date": "2026-05-10",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-11",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-13",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-14",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-15",
+          "value": 3.0
+        },
+        {
+          "date": "2026-05-17",
+          "value": 3.0
+        },
+        {
+          "date": "2026-05-18",
+          "value": 3.0
+        },
+        {
+          "date": "2026-05-19",
+          "value": 2.0
+        },
+        {
+          "date": "2026-05-20",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-21",
+          "value": 2.0
+        },
+        {
+          "date": "2026-05-23",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-24",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-25",
+          "value": 4.0
+        },
+        {
+          "date": "2026-05-26",
+          "value": 2.0
+        },
+        {
+          "date": "2026-05-28",
+          "value": 3.0
+        },
+        {
+          "date": "2026-05-31",
+          "value": 3.0
+        },
+        {
+          "date": "2026-06-01",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-02",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-03",
+          "value": 2.0
+        },
+        {
+          "date": "2026-06-05",
+          "value": 2.0
+        },
+        {
+          "date": "2026-06-06",
+          "value": 2.0
+        },
+        {
+          "date": "2026-06-07",
+          "value": 2.0
+        },
+        {
+          "date": "2026-06-08",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-11",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-13",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-14",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-15",
+          "value": 3.0
+        },
+        {
+          "date": "2026-06-16",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-17",
+          "value": 3.0
+        },
+        {
+          "date": "2026-06-18",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-19",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-20",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-21",
+          "value": 2.0
+        },
+        {
+          "date": "2026-06-23",
+          "value": 4.0
+        },
+        {
+          "date": "2026-06-24",
+          "value": 2.0
+        },
+        {
+          "date": "2026-06-26",
+          "value": 2.0
+        },
+        {
+          "date": "2026-06-27",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-28",
+          "value": 4.0
+        }
+      ],
+      "series_label": "Posts per day",
+      "headline": {
+        "posts_sampled": 100,
+        "avg_score": 6.5,
+        "sentiment_tilt": -0.5
+      },
+      "stats": [
+        {
+          "label": "Posts sampled",
+          "value": "100",
+          "delta": null
+        },
+        {
+          "label": "Avg score",
+          "value": "6.5",
+          "delta": null
+        },
+        {
+          "label": "Sentiment (heuristic)",
+          "value": "-0.50",
+          "delta": -0.5
+        }
+      ],
+      "confidence": "verified",
+      "source_url": "https://www.reddit.com/r/backblaze/",
+      "meta": {
+        "subreddit": "backblaze",
+        "recent": [
+          {
+            "title": "Thinking of starting backup doing Swork",
+            "score": 0,
+            "comments": 1
+          },
+          {
+            "title": "Implement Charge Now for those of us that dont like leaving our cards wide open",
+            "score": 3,
+            "comments": 49
+          },
+          {
+            "title": "Storage Management",
+            "score": 2,
+            "comments": 0
+          },
+          {
+            "title": "Backblaze says 11 files remaining to back up but shows \"NONE\" under scheduled files. Why?",
+            "score": 2,
+            "comments": 2
+          },
+          {
+            "title": "Cloud Storage for massive video data storage 24/7, no hiccups/deleting",
+            "score": 0,
+            "comments": 33
+          },
+          {
+            "title": "Free egress calculation for new upload near the end of billing cycle",
+            "score": 6,
+            "comments": 1
+          },
+          {
+            "title": "Why haven't I been charged yet?",
+            "score": 5,
+            "comments": 11
+          },
+          {
+            "title": "Simply move on. The app is not stable.",
+            "score": 40,
+            "comments": 51
+          },
+          {
+            "title": "Photos library on Mac not backed up",
+            "score": 7,
+            "comments": 14
+          },
+          {
+            "title": "Transferring Data from Mac to PC",
+            "score": 0,
+            "comments": 3
+          },
+          {
+            "title": "Backblaze with Core Weave",
+            "score": 0,
+            "comments": 26
+          },
+          {
+            "title": "Backblaze Announces Five-Year Multi-Exabyte Data Storage Agreement with CoreWeave",
+            "score": 56,
+            "comments": 29
+          }
+        ],
+        "source": "Arctic Shift"
+      },
+      "error": null
+    },
+    {
+      "key": "google_trends",
+      "label": "Google Trends (search interest)",
+      "series": [],
+      "series_label": "value",
+      "headline": {},
+      "stats": [],
+      "confidence": "illustrative",
+      "source_url": null,
+      "meta": {},
+      "error": "trends provider failed: The request failed: Google returned a response with code 429"
+    }
+  ],
+  "convergence": {
+    "score": 0.6,
+    "label": "Accelerating",
+    "n_signals": 5,
+    "n_up": 4,
+    "n_down": 1,
+    "components": [
+      {
+        "key": "sec",
+        "label": "Revenue (SEC, quarterly)",
+        "momentum_pct": 28.7,
+        "direction": 1
+      },
+      {
+        "key": "wikipedia",
+        "label": "Wikipedia pageviews (daily)",
+        "momentum_pct": -55.8,
+        "direction": -1
+      },
+      {
+        "key": "news",
+        "label": "News volume (daily)",
+        "momentum_pct": 41.7,
+        "direction": 1
+      },
+      {
+        "key": "stock",
+        "label": "Stock price (daily close)",
+        "momentum_pct": 80.4,
+        "direction": 1
+      },
+      {
+        "key": "reddit",
+        "label": "Reddit posts (Arctic Shift)",
+        "momentum_pct": 10.6,
+        "direction": 1
+      }
+    ]
+  },
+  "insights": {
+    "headline": "Broad-based acceleration across signals",
+    "read": "Reported revenue grew +11.7% year-over-year to $39M. Demand signals are split: Reddit chatter and news coverage are rising while Wikipedia interest is fading.",
+    "divergences": [],
+    "events": [
+      {
+        "date": "2026-04-01",
+        "kind": "news_spike",
+        "value": 3.0,
+        "label": "News volume 6.7\u00d7 baseline",
+        "headline": "Backblaze - Review 2026 - PCMag Middle East"
+      },
+      {
+        "date": "2026-04-14",
+        "kind": "news_spike",
+        "value": 3.0,
+        "label": "News volume 6.7\u00d7 baseline",
+        "headline": "Backblaze - Review 2026 - PCMag Middle East"
+      },
+      {
+        "date": "2026-05-04",
+        "kind": "news_spike",
+        "value": 3.0,
+        "label": "News volume 6.7\u00d7 baseline",
+        "headline": "Backblaze gets $335 million CoreWeave bonanza - Blocks & Files"
+      },
+      {
+        "date": "2026-06-23",
+        "kind": "news_spike",
+        "value": 3.0,
+        "label": "News volume 6.7\u00d7 baseline",
+        "headline": "Backblaze gets $335 million CoreWeave bonanza - Blocks & Files"
+      }
+    ],
+    "watch": "Google Trends is the one demand signal currently unavailable \u2014 the free tier rate-limits automated pulls. A paid Trends provider would close this gap.",
+    "attention_momentum_pct": -1.2,
+    "market_momentum_pct": 80.4
+  }
+}

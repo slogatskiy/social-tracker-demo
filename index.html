@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Social Demand Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --bg:#fbf8ef; --surface:#ffffff; --surface2:#f7f3e6;
+      --border:#e4dccd; --border-strong:#d4c8ad;
+      --text:#2b2f25; --text-soft:#4a4f3f; --muted:#8b8b78;
+      --accent:#2E5A3C; --accent2:#F4C430; --accent3:#A8C49B;
+      --pos:#2E5A3C; --neg:#C95D4A; --warn:#b8862b;
+    }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body { background:var(--bg); color:var(--text);
+           font-family:'Inter','Segoe UI',system-ui,sans-serif; font-size:14px; line-height:1.6; }
+    a { color:var(--accent); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+
+    /* ---- top bar ---- */
+    .topbar { background:var(--surface); border-bottom:1px solid var(--border);
+              padding:12px 32px; display:flex; align-items:center; gap:20px; flex-wrap:wrap;
+              position:sticky; top:0; z-index:100; box-shadow:0 1px 0 rgba(45,47,37,.03); }
+    .brand { display:flex; align-items:baseline; gap:10px; }
+    .brand h1 { font-size:16px; font-weight:700; letter-spacing:-.3px; }
+    .brand .sub { font-size:11px; color:var(--muted); }
+    .search { position:relative; margin-left:auto; display:flex; align-items:center; gap:10px; }
+    #ticker { background:var(--surface2); color:var(--text); border:1px solid var(--border-strong);
+              border-radius:8px; padding:8px 12px; font-size:13px; width:230px; font-family:inherit; }
+    #ticker:focus { outline:none; border-color:var(--accent); background:#fff; }
+    .hint { color:var(--muted); font-size:11px; white-space:nowrap; }
+
+    /* ---- section nav ---- */
+    .subnav { background:var(--surface2); border-bottom:1px solid var(--border);
+              padding:8px 32px; display:flex; gap:4px; flex-wrap:wrap;
+              position:sticky; top:53px; z-index:99; }
+    .nav-btn { font-size:11px; font-weight:600; letter-spacing:.02em; text-transform:uppercase;
+               color:var(--text-soft); padding:5px 11px; border-radius:20px; border:1px solid transparent; }
+    .nav-btn:hover { background:#fff; border-color:var(--border); text-decoration:none; }
+
+    main { padding:28px 32px 10px; max-width:1080px; margin:0 auto; }
+
+    /* ---- company header ---- */
+    .company { margin-bottom:20px; }
+    .company .nm { font-size:26px; font-weight:700; letter-spacing:-.5px; }
+    .company .tk { font-size:15px; color:var(--muted); font-weight:600; }
+    .company .as { color:var(--muted); font-size:12.5px; margin-top:4px; }
+
+    .notice { background:var(--surface); border:1px solid var(--border); border-radius:14px;
+              padding:34px; text-align:center; color:var(--muted); }
+
+    /* ---- The Read (synthesis hero) ---- */
+    .read { background:var(--surface); border:1px solid var(--border-strong);
+            border-left:4px solid var(--accent); border-radius:14px;
+            padding:20px 24px; margin-bottom:16px; }
+    .read .eyebrow { font-size:10.5px; font-weight:700; letter-spacing:.12em; text-transform:uppercase;
+                     color:var(--accent); }
+    .read h2 { font-size:20px; font-weight:700; letter-spacing:-.4px; margin:6px 0 10px; line-height:1.3; }
+    .read .body { font-size:14px; color:var(--text-soft); max-width:820px; }
+    .divs { display:flex; flex-direction:column; gap:8px; margin:14px 0 2px; }
+    .div { font-size:13px; padding:9px 13px; border-radius:9px; border:1px solid var(--border);
+           display:flex; gap:9px; align-items:flex-start; }
+    .div .tag { font-size:9.5px; font-weight:700; letter-spacing:.06em; text-transform:uppercase;
+                padding:2px 8px; border-radius:5px; white-space:nowrap; margin-top:1px; }
+    .div.bullish { background:#f1f7f1; border-color:#bcd4bf; }
+    .div.bullish .tag { background:var(--pos); color:#fff; }
+    .div.bearish { background:#faeeea; border-color:#e3c4bd; }
+    .div.bearish .tag { background:var(--neg); color:#fff; }
+    .div.confirming { background:var(--surface2); }
+    .div.confirming .tag { background:var(--muted); color:#fff; }
+    .watch { font-size:13px; color:var(--text-soft); margin-top:12px;
+             padding-top:12px; border-top:1px solid var(--border); }
+    .watch b { color:var(--accent); }
+
+    /* ---- convergence hero ---- */
+    .conv { background:linear-gradient(135deg,#ffffff,#f2f6ee);
+            border:1px solid var(--border-strong); border-radius:16px;
+            padding:22px 24px; margin-bottom:24px; }
+    .conv .top { display:flex; align-items:baseline; gap:14px; flex-wrap:wrap; }
+    .conv .score { font-size:30px; font-weight:700; letter-spacing:-.5px; }
+    .conv .lbl { font-size:12.5px; color:var(--muted); }
+    .conv .take { font-size:13.5px; color:var(--text-soft); margin-top:8px; max-width:760px; }
+    .bars { display:flex; gap:7px; flex-wrap:wrap; margin-top:14px; }
+    .chip { font-size:11.5px; font-weight:600; padding:4px 11px; border-radius:20px;
+            border:1px solid var(--border); background:#fff; color:var(--muted); }
+    .chip.up { color:var(--pos); border-color:#bcd4bf; }
+    .chip.down { color:var(--neg); border-color:#e3c4bd; }
+
+    /* ---- KPI cards ---- */
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+             gap:13px; margin-bottom:28px; }
+    .card { background:var(--surface); border:1px solid var(--border); border-radius:13px; padding:15px 16px; }
+    .card .k { color:var(--muted); font-size:10.5px; text-transform:uppercase; letter-spacing:.06em; font-weight:600; }
+    .card .v { font-size:24px; font-weight:700; margin-top:6px; letter-spacing:-.5px; }
+    .card .d { font-size:12.5px; margin-top:3px; color:var(--muted); }
+
+    /* ---- signal panels ---- */
+    .panel { background:var(--surface); border:1px solid var(--border); border-radius:14px;
+             padding:20px 22px; margin-bottom:18px; scroll-margin-top:110px; }
+    .phead { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+    .phead h3 { font-size:15px; font-weight:700; letter-spacing:-.2px; }
+    .badge { font-size:10px; font-weight:600; padding:2px 9px; border-radius:20px;
+             border:1px solid var(--border); color:var(--muted); text-transform:uppercase; letter-spacing:.05em; }
+    .verified   { color:var(--pos);  border-color:#bcd4bf; background:#f1f7f1; }
+    .estimated  { color:var(--warn); border-color:#e6d3a6; background:#faf4e4; }
+    .illustrative { color:var(--neg); border-color:#e3c4bd; background:#faeeea; }
+    .src { margin-left:auto; font-size:12px; }
+    .take { font-size:13.5px; color:var(--text-soft); margin:12px 0 2px; }
+    .statrow { display:flex; gap:26px; flex-wrap:wrap; margin:14px 0 4px; }
+    .statrow .s .l { color:var(--muted); font-size:10.5px; text-transform:uppercase; letter-spacing:.05em; font-weight:600; }
+    .statrow .s .x { font-size:19px; font-weight:700; margin-top:2px; letter-spacing:-.3px; }
+    .up { color:var(--pos); } .down { color:var(--neg); } .flat { color:var(--muted); }
+    canvas { margin-top:14px; }
+    ul.feed { list-style:none; margin:14px 0 0; }
+    ul.feed li { padding:8px 0; border-top:1px solid var(--border); font-size:13px; color:var(--text-soft); }
+    .err { color:var(--neg); font-size:13px; margin-top:10px; }
+
+    footer { color:var(--muted); font-size:12px; padding:16px 32px 48px; max-width:1080px; margin:0 auto; line-height:1.7; }
+    footer b { color:var(--text-soft); }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand">
+      <h1>Social Demand Tracker</h1>
+      <span class="sub">universal signal core · free-tier data</span>
+    </div>
+    <div class="search">
+      <input id="ticker" list="tickerlist" autocomplete="off" placeholder="Type a ticker, e.g. BBW" />
+      <datalist id="tickerlist"></datalist>
+      <span class="hint" id="hint"></span>
+    </div>
+  </div>
+  <div class="subnav" id="subnav"></div>
+
+  <main>
+    <div class="company" id="company"></div>
+    <div id="read"></div>
+    <div id="convergence"></div>
+    <div id="body"></div>
+  </main>
+
+  <footer>
+    <b>Confidence tiers:</b> <b>verified</b> — from primary sources (SEC, GDELT news census,
+    Google Trends index, Reddit archive, market data). <b>estimated</b> — sampled or relative.
+    <b>illustrative</b> — source temporarily unavailable on the free tier (e.g. Google Trends
+    rate-limits automated pulls); last-known value shown or omitted. Every panel links to its
+    source. <b>Convergence</b> measures how many independent signals move the same direction.
+    The same universal signal set applies to any ticker — no per-company hand-building.
+  </footer>
+
+  <script>
+    let INDEX = [];
+    const charts = [];
+    const cls = v => v==null ? "flat" : (v>0?"up":v<0?"down":"flat");
+    const arrow = v => v==null||v===0 ? "" : (v>0?"▲":"▼");
+    const pct = v => v==null ? "" : (v>=0?"+":"") + v + "%";
+    const mag = v => v==null ? "flat" : Math.abs(v)<3 ? "roughly flat" : v>0 ? "rising" : "falling";
+
+    function ago(iso) {
+      if (!iso) return "";
+      const days = Math.floor((Date.now() - new Date(iso)) / 86400000);
+      return days<=0 ? "today" : days===1 ? "1 day ago" : `${days} days ago`;
+    }
+
+    async function init() {
+      INDEX = await (await fetch(`data/index.json?_=${Date.now()}`)).json();
+      document.getElementById("tickerlist").innerHTML =
+        INDEX.map(r => `<option value="${r.ticker}">${r.name}</option>`).join("");
+      document.getElementById("hint").textContent = `${INDEX.length} tickers tracked`;
+      const start = INDEX[0] && INDEX[0].ticker;
+      if (start) { document.getElementById("ticker").value = start; load(start); }
+    }
+
+    const input = document.getElementById("ticker");
+    function tryLoad() {
+      const t = input.value.trim().toUpperCase();
+      if (!t) return;
+      INDEX.some(r => r.ticker === t) ? load(t) : showNotice(t);
+    }
+    input.addEventListener("change", tryLoad);
+    input.addEventListener("keydown", e => { if (e.key === "Enter") tryLoad(); });
+
+    function showNotice(t) {
+      document.getElementById("subnav").innerHTML = "";
+      document.getElementById("company").innerHTML = "";
+      document.getElementById("convergence").innerHTML = "";
+      document.getElementById("body").innerHTML =
+        `<div class="notice"><b>${t}</b> isn't tracked yet.<br>Tracked: ${INDEX.map(r=>r.ticker).join(", ")}</div>`;
+    }
+
+    async function load(ticker) {
+      charts.forEach(c => c.destroy()); charts.length = 0;
+      const d = await (await fetch(`data/${ticker}/latest.json?_=${Date.now()}`)).json();
+
+      document.getElementById("company").innerHTML =
+        `<div class="nm">${d.legal_name||d.ticker} <span class="tk">${d.ticker}</span></div>
+         <div class="as">Data as of ${ago(d.generated_at)} · ${(d.generated_at||"").slice(0,10)}</div>`;
+
+      // momentum lookup from convergence components, keyed by signal
+      const mom = {};
+      (d.convergence && d.convergence.components || []).forEach(c => mom[c.key] = c.momentum_pct);
+
+      renderRead(document.getElementById("read"), d.insights);
+      renderConvergence(document.getElementById("convergence"), d.convergence);
+
+      const events = (d.insights && d.insights.events) || [];
+      const body = document.getElementById("body");
+      body.innerHTML = `<div class="cards" id="cards"></div><div id="panels"></div>`;
+      const cards = document.getElementById("cards");
+      const panels = document.getElementById("panels");
+      for (const s of d.signals) { renderCard(cards, s); renderPanel(panels, s, mom[s.key], events); }
+
+      // section nav
+      const nav = [`<a class="nav-btn" href="#convergence">Convergence</a>`]
+        .concat(d.signals.map(s => `<a class="nav-btn" href="#sig-${s.key}">${shortLabel(s.label)}</a>`));
+      document.getElementById("subnav").innerHTML = nav.join("");
+    }
+
+    const shortLabel = l => l.split(" (")[0];
+
+    function renderRead(root, ins) {
+      if (!ins || (!ins.read && !ins.headline)) { root.innerHTML = ""; return; }
+      const divs = (ins.divergences||[]).map(x =>
+        `<div class="div ${x.tone}"><span class="tag">${x.tone}</span><span>${x.text}</span></div>`).join("");
+      root.innerHTML =
+        `<div class="read">
+           <div class="eyebrow">The Read · auto-synthesized</div>
+           <h2>${ins.headline||""}</h2>
+           ${ins.read?`<div class="body">${ins.read}</div>`:""}
+           ${divs?`<div class="divs">${divs}</div>`:""}
+           ${ins.watch?`<div class="watch"><b>What to watch →</b> ${ins.watch}</div>`:""}
+         </div>`;
+    }
+
+    function renderConvergence(root, c) {
+      if (!c || c.score == null) { root.innerHTML = ""; return; }
+      const dc = d => d>0?"up":d<0?"down":"";
+      const chips = (c.components||[]).map(x =>
+        `<span class="chip ${dc(x.direction)}">${shortLabel(x.label)} ${arrow(x.direction)} ${pct(x.momentum_pct)}</span>`).join("");
+      let take;
+      if (c.score > 0) take = `Signals broadly agree demand is <b>strengthening</b> — ${c.n_up} of ${c.n_signals} independent signals are rising.`;
+      else if (c.score < 0) take = `Signals broadly agree demand is <b>softening</b> — ${c.n_down} of ${c.n_signals} independent signals are falling.`;
+      else take = `Signals <b>disagree</b> — ${c.n_up} up vs ${c.n_down} down. No clean demand trend right now; watch which side resolves.`;
+      root.innerHTML =
+        `<div class="conv" id="convergence-anchor">
+           <div class="top">
+             <span class="score ${cls(c.score)}">${c.label} · ${c.score>=0?"+":""}${c.score}</span>
+             <span class="lbl">${c.n_up} up · ${c.n_down} down · ${c.n_signals} independent signals</span>
+           </div>
+           <div class="take">${take}</div>
+           <div class="bars">${chips}</div>
+         </div>`;
+    }
+
+    function renderCard(root, s) {
+      const st = (s.stats && s.stats[0]) || null;
+      let v = "—", d = "", dcls = "flat";
+      if (s.error) { v = "n/a"; d = "unavailable"; }
+      else if (st) { v = st.value; const d2 = s.stats[1];
+        if (d2) { d = `${d2.label}: ${d2.value}`; dcls = cls(d2.delta); } }
+      root.insertAdjacentHTML("beforeend",
+        `<div class="card"><div class="k">${shortLabel(s.label)}</div>
+         <div class="v">${v}</div><div class="d ${dcls}">${d}</div></div>`);
+    }
+
+    // ---- auto-generated analyst "take" per signal ----
+    function makeTake(s, m) {
+      if (s.error) return "Source did not return data this run.";
+      const stale = s.meta && s.meta.stale;
+      const stat = lbl => { const x=(s.stats||[]).find(y=>y.label.toLowerCase().includes(lbl)); return x&&x.value; };
+      switch (s.key) {
+        case "sec": {
+          const yoy = s.headline && s.headline.yoy_pct;
+          const dir = yoy==null ? "held steady" : yoy>1 ? "grew" : yoy<-1 ? "declined" : "was flat";
+          return `Latest reported revenue ${stat("revenue")||""}, which ${dir} ${yoy!=null?pct(yoy):""} year-over-year — the fundamental anchor the softer signals are read against.`;
+        }
+        case "wikipedia":
+          return `Public attention is ${mag(m)} (${pct(m)} recent momentum) — a free, real-time proxy for how many people are actively looking the company up.`;
+        case "news":
+          return `Media coverage is ${mag(m)} (${pct(m)} recent). ${stat("articles")||"?"} articles over six months from GDELT's full article census — verified volume, not a sample.`;
+        case "stock":
+          return `The stock is ${mag(m)} (${pct(m)} recently) — the market's own read on the same demand picture, shown alongside the softer signals rather than instead of them.`;
+        case "reddit":
+          return `Community chatter is ${mag(m)} (${pct(m)} recent), ${stat("posts")||"?"} posts sampled from the Reddit archive; sentiment ${stat("sentiment")||"n/a"} (keyword heuristic).`;
+        case "google_trends":
+          if (stale || s.confidence==="illustrative")
+            return `Search interest is unavailable on the free tier — Google rate-limits automated Trends pulls. Shown as last-known / omitted. A paid Trends provider (SerpApi/Glimpse) would close this reliably; it's the one signal that needs budget.`;
+          return `Search demand is ${mag(m)} (${pct(m)} recent) — Google's own 0–100 interest index, the canonical measure of query volume.`;
+        case "youtube":
+          return `YouTube activity is ${mag(m)} (${pct(m)} recent) — video uploads and views mentioning the company.`;
+        default:
+          return `Recent momentum ${pct(m)}.`;
+      }
+    }
+
+    function renderPanel(root, s, m, events) {
+      const id = "c_"+s.key;
+      const src = s.source_url ? `<span class="src"><a href="${s.source_url}" target="_blank">source ↗</a></span>` : "";
+      const stats = (s.stats||[]).map(x =>
+        `<div class="s"><div class="l">${x.label}</div><div class="x ${cls(x.delta)}">${x.value}</div></div>`).join("");
+      let extra = "";
+      if (s.error) extra = `<div class="err">⚠ ${s.error}</div>`;
+      const rec = s.meta && s.meta.recent;
+      if (rec && s.key==="news") extra = feed(rec.map(r=>`<a href="${r.link}" target="_blank">${r.title}</a> <span class="hint">${r.date||""}</span>`));
+      else if (rec && s.key==="reddit") extra = feed(rec.map(r=>`${r.title} <span class="hint">▲${r.score} · 💬${r.comments}</span>`));
+      else if (rec && s.key==="youtube") extra = feed(rec.map(r=>`${r.title} <span class="hint">${r.channel} · ${r.date||""}</span>`));
+
+      root.insertAdjacentHTML("beforeend",
+        `<div class="panel" id="sig-${s.key}"><div class="phead"><h3>${s.label}</h3>
+           <span class="badge ${s.confidence}">${s.confidence}</span>${src}</div>
+         <div class="take">${makeTake(s, m)}</div>
+         ${stats?`<div class="statrow">${stats}</div>`:""}
+         ${s.series.length?`<canvas id="${id}" height="78"></canvas>`:""}${extra}</div>`);
+      // News-spike events are overlaid only on the price chart (the "reaction" view).
+      if (s.series.length) drawChart(id, s, s.key==="stock" ? events : null);
+    }
+
+    const feed = items => '<ul class="feed">'+items.slice(0,6).map(h=>`<li>${h}</li>`).join("")+"</ul>";
+
+    // Map each event date to the nearest point on the series so it sits on the line.
+    function eventOverlay(series, events) {
+      if (!events || !events.length) return null;
+      const dn = iso => { const [y,m,d]=iso.slice(0,10).split("-").map(Number); return y*372+m*31+d; };
+      const pts = series.map(p => ({x:p.date, y:p.value}));
+      const marks = [];
+      for (const e of events) {
+        let bi=0, bd=1e9;
+        series.forEach((p,i)=>{ const dd=Math.abs(dn(p.date)-dn(e.date)); if(dd<bd){bd=dd;bi=i;} });
+        marks.push({ x:series[bi].date, y:series[bi].value,
+                     _label:`${e.date} · ${e.label}`, _head:e.headline||"" });
+      }
+      return marks;
+    }
+
+    function drawChart(id, s, events) {
+      const ctx = document.getElementById(id);
+      const grad = ctx.getContext("2d").createLinearGradient(0,0,0,120);
+      grad.addColorStop(0,"rgba(46,90,60,.16)"); grad.addColorStop(1,"rgba(46,90,60,0)");
+      const datasets = [{ label:s.series_label||"value", data:s.series.map(p=>p.value),
+            borderColor:"#2E5A3C", backgroundColor:grad,
+            fill:true, tension:.28, pointRadius:0, borderWidth:2,
+            pointHoverRadius:4, pointHoverBackgroundColor:"#F4C430", order:2 }];
+      const marks = eventOverlay(s.series, events);
+      if (marks) datasets.push({ label:"News event", data:marks,
+            parsing:false, showLine:false, order:1,
+            pointStyle:"rectRot", pointRadius:6, pointHoverRadius:8,
+            pointBackgroundColor:"#F4C430", pointBorderColor:"#b8862b", pointBorderWidth:1.5 });
+      charts.push(new Chart(ctx, {
+        type:"line",
+        data:{ labels:s.series.map(p=>p.date), datasets },
+        options:{ plugins:{legend:{display:false},
+            tooltip:{ backgroundColor:"#2b2f25", padding:9, displayColors:false,
+              callbacks:{ label:c => {
+                const m = c.dataset.label==="News event" && c.raw;
+                if (m) return [m._label, m._head].filter(Boolean);
+                return `${c.formattedValue}`;
+              } } }},
+          scales:{ x:{ticks:{color:"#8b8b78",maxTicksLimit:8,font:{size:10}},grid:{display:false},border:{color:"#e4dccd"}},
+                   y:{ticks:{color:"#8b8b78",font:{size:10}},grid:{color:"#efe9db"},border:{display:false}} } }
+      }));
+    }
+
+    init();
+  </script>
+</body>
+</html>

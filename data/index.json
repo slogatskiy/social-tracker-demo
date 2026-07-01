@@ -1,0 +1,32 @@
+[
+  {
+    "ticker": "BBW",
+    "name": "BUILD-A-BEAR WORKSHOP INC",
+    "generated_at": "2026-06-30T10:26:19+00:00",
+    "signals_ok": 6
+  },
+  {
+    "ticker": "BLZE",
+    "name": "Backblaze, Inc.",
+    "generated_at": "2026-06-30T10:28:53+00:00",
+    "signals_ok": 5
+  },
+  {
+    "ticker": "ARCO",
+    "name": "Arcos Dorados Holdings Inc.",
+    "generated_at": "2026-06-30T10:26:55+00:00",
+    "signals_ok": 5
+  },
+  {
+    "ticker": "MTH",
+    "name": "Meritage Homes CORP",
+    "generated_at": "2026-06-30T10:29:27+00:00",
+    "signals_ok": 4
+  },
+  {
+    "ticker": "SIG",
+    "name": "SIGNET JEWELERS LTD",
+    "generated_at": "2026-06-30T10:27:43+00:00",
+    "signals_ok": 5
+  }
+]

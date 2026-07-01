@@ -1,0 +1,2355 @@
+{
+  "ticker": "ARCO",
+  "legal_name": "Arcos Dorados Holdings Inc.",
+  "generated_at": "2026-06-30T10:26:55+00:00",
+  "signals": [
+    {
+      "key": "sec",
+      "label": "Revenue (SEC, quarterly)",
+      "series": [
+        {
+          "date": "2016-12-31",
+          "value": 2928630000.0
+        },
+        {
+          "date": "2017-12-31",
+          "value": 3319525000.0
+        },
+        {
+          "date": "2018-12-31",
+          "value": 3081571000.0
+        },
+        {
+          "date": "2019-12-31",
+          "value": 2959077000.0
+        },
+        {
+          "date": "2020-12-31",
+          "value": 1984219000.0
+        },
+        {
+          "date": "2021-12-31",
+          "value": 2659941000.0
+        },
+        {
+          "date": "2022-12-31",
+          "value": 3618902000.0
+        },
+        {
+          "date": "2023-12-31",
+          "value": 4331878000.0
+        },
+        {
+          "date": "2024-12-31",
+          "value": 4470162000.0
+        },
+        {
+          "date": "2025-12-31",
+          "value": 4678259000.0
+        }
+      ],
+      "series_label": "Revenue (USD)",
+      "headline": {
+        "latest_revenue_usd": 4678259000.0,
+        "as_of": "2025-12-31",
+        "yoy_pct": 75.9
+      },
+      "stats": [
+        {
+          "label": "Revenue",
+          "value": "$4,678M",
+          "delta": null
+        },
+        {
+          "label": "Revenue YoY",
+          "value": "+75.9%",
+          "delta": 75.9
+        },
+        {
+          "label": "Diluted EPS",
+          "value": "$1.01",
+          "delta": null
+        }
+      ],
+      "confidence": "verified",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001508478&type=10-K",
+      "meta": {
+        "as_of": "2025-12-31",
+        "source": "SEC EDGAR companyfacts"
+      },
+      "error": null
+    },
+    {
+      "key": "wikipedia",
+      "label": "Wikipedia pageviews (daily)",
+      "series": [
+        {
+          "date": "2026-01-01",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-02",
+          "value": 1.0
+        },
+        {
+          "date": "2026-01-04",
+          "value": 1.0
+        },
+        {
+          "date": "2026-01-05",
+          "value": 1.0
+        },
+        {
+          "date": "2026-01-06",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-10",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-11",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-12",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-13",
+          "value": 1.0
+        },
+        {
+          "date": "2026-01-14",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-20",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-21",
+          "value": 1.0
+        },
+        {
+          "date": "2026-01-26",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-27",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-29",
+          "value": 1.0
+        },
+        {
+          "date": "2026-01-30",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-02",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-03",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-04",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-07",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-10",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-11",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-12",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-13",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-14",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-15",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-17",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-19",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-20",
+          "value": 10.0
+        },
+        {
+          "date": "2026-02-21",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-22",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-23",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-25",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-26",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-28",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-04",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-05",
+          "value": 2.0
+        },
+        {
+          "date": "2026-03-08",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-09",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-10",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-13",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-15",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-17",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-20",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-21",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-22",
+          "value": 6.0
+        },
+        {
+          "date": "2026-03-23",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-24",
+          "value": 2.0
+        },
+        {
+          "date": "2026-03-25",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-26",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-27",
+          "value": 2.0
+        },
+        {
+          "date": "2026-03-28",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-29",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-30",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-31",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-02",
+          "value": 7.0
+        },
+        {
+          "date": "2026-04-03",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-04",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-05",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-06",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-07",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-09",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-10",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-12",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-13",
+          "value": 2.0
+        },
+        {
+          "date": "2026-04-14",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-15",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-16",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-17",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-18",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-19",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-20",
+          "value": 2.0
+        },
+        {
+          "date": "2026-04-21",
+          "value": 2.0
+        },
+        {
+          "date": "2026-04-22",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-23",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-24",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-25",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-26",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-27",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-28",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-29",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-01",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-02",
+          "value": 2.0
+        },
+        {
+          "date": "2026-05-03",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-04",
+          "value": 2.0
+        },
+        {
+          "date": "2026-05-05",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-06",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-07",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-08",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-10",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-12",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-13",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-14",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-15",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-16",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-17",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-18",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-19",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-21",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-22",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-23",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-24",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-25",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-26",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-27",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-28",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-29",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-30",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-31",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-01",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-02",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-03",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-04",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-05",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-07",
+          "value": 3.0
+        },
+        {
+          "date": "2026-06-08",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-10",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-11",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-12",
+          "value": 2.0
+        },
+        {
+          "date": "2026-06-13",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-14",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-15",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-16",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-17",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-18",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-19",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-20",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-21",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-22",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-23",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-24",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-25",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-26",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-27",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-28",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-29",
+          "value": 0.0
+        }
+      ],
+      "series_label": "Daily pageviews",
+      "headline": {
+        "views_last_30d": 11,
+        "mom_pct": 10.0
+      },
+      "stats": [
+        {
+          "label": "Views (30d)",
+          "value": "11",
+          "delta": null
+        },
+        {
+          "label": "MoM",
+          "value": "+10.0%",
+          "delta": 10.0
+        }
+      ],
+      "confidence": "verified",
+      "source_url": "https://en.wikipedia.org/wiki/Arcos_Dorados",
+      "meta": {
+        "article": "Arcos Dorados",
+        "window_days": 180
+      },
+      "error": null
+    },
+    {
+      "key": "news",
+      "label": "News volume (daily)",
+      "series": [
+        {
+          "date": "2025-12-31",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-01",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-02",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-03",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-04",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-05",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-06",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-07",
+          "value": 1.0
+        },
+        {
+          "date": "2026-01-08",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-09",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-10",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-11",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-12",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-13",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-14",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-15",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-16",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-17",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-18",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-19",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-20",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-21",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-22",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-23",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-24",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-25",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-26",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-27",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-28",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-29",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-30",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-31",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-01",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-02",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-03",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-04",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-05",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-06",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-07",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-08",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-09",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-10",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-11",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-12",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-13",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-14",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-15",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-16",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-17",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-18",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-19",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-20",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-21",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-22",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-23",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-24",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-25",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-26",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-27",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-28",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-01",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-02",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-03",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-04",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-05",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-06",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-07",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-08",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-09",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-10",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-11",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-12",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-13",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-14",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-15",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-16",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-17",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-18",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-19",
+          "value": 3.0
+        },
+        {
+          "date": "2026-03-20",
+          "value": 5.0
+        },
+        {
+          "date": "2026-03-21",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-22",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-23",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-24",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-25",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-26",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-27",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-28",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-29",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-30",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-31",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-01",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-02",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-03",
+          "value": 2.0
+        },
+        {
+          "date": "2026-04-04",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-05",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-06",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-07",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-08",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-09",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-10",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-11",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-12",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-13",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-14",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-15",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-16",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-17",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-18",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-19",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-20",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-21",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-22",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-23",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-24",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-25",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-26",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-27",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-28",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-29",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-30",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-01",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-02",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-03",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-04",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-05",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-06",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-07",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-08",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-09",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-10",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-11",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-12",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-13",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-14",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-15",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-16",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-17",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-18",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-19",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-20",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-21",
+          "value": 2.0
+        },
+        {
+          "date": "2026-05-22",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-23",
+          "value": 2.0
+        },
+        {
+          "date": "2026-05-24",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-25",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-26",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-27",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-28",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-29",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-30",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-31",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-01",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-02",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-03",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-04",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-05",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-06",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-07",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-08",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-09",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-10",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-11",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-12",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-13",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-14",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-15",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-16",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-17",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-18",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-19",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-20",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-21",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-22",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-23",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-24",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-25",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-26",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-27",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-28",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-29",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-30",
+          "value": 0.0
+        }
+      ],
+      "series_label": "Articles per day (GDELT)",
+      "headline": {
+        "total_articles": 27,
+        "query": "\"Arcos Dorados\""
+      },
+      "stats": [
+        {
+          "label": "Articles (6mo)",
+          "value": "27",
+          "delta": null
+        },
+        {
+          "label": "Busiest day",
+          "value": "5 articles",
+          "delta": null
+        }
+      ],
+      "confidence": "verified",
+      "source_url": "https://www.gdeltproject.org/",
+      "meta": {
+        "recent": [
+          {
+            "title": "ETFs Investing in Arcos Dorados Holdings, Inc. Class A Stocks - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzdHV4ZC03LWRkRG0yQlR4c0ZYcWxvZ2FjdEJ6MHhISENROGEzbEdJZXZXeVN4d0xpMGRwa1d5RjBWNDl0TGYwQThNVlFaWFVPSG1BOTIyRHBMeWxXTEd1Qmtn?oc=5",
+            "date": "2026-06-28"
+          },
+          {
+            "title": "What Arcos Dorados Holdings (ARCO)'s Improving Earnings Outlook and Value Metrics Means For Shareholders - simplywall.st",
+            "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbW51ZEtwalB1QXBPMHpuODV4RElkXzA2djlmOTBWQlhYcGdHejZ3WElXczBvb2hLVGJZTkM4TTVXa3NhTUZMXy1IZHdRUU9vbVMtb3NqejBkaHVpRHhtYU0tU0lnUHhnRWtnbGxPTGhTTkY1enFYR19QYnZPejlJd1Z6RThJczJZUzU3U0lxQkt1ZWlGdGI1UWFLZVQ5U3B5QnZCM0NlLVFPa24zcmJ5YVRnSGFVUkRqQTJCa0Q1b0VRdHlhOW5LaTRaTE0yVnBYOGh4U2VrZXhxVVBPSGVVakVn0gHnAUFVX3lxTE9EQjJsRG9aRmhpMVJkcVdRVGg1SGJlOWtGb0Y4TXprVUlOYUdXeDlNYXhQekVkb3ZzczUySWVnRDY5eG5RZGpMTktEQ0lPYkpDN3d5YlNQNFdMXzNqZ2ZVWlFvWkV5U1VqMklRRk42d0NRVVllazI2UUtENDctSnN4cWRBWl8xbl9VWjJudUhyeFNaVmxKSUlDQ3Y3d0NtTlpSNlE2ZnloZjcza2l1ckJOay1YejRPenRPRXhfSGlCNk1mU0pwN1pQSjJPSHU2M0xRdl9HSkE4ZW16ckxqTGFVMWxLSXRBOA?oc=5",
+            "date": "2026-06-25"
+          },
+          {
+            "title": "Is Arcos Dorados (ARCO) Stock Undervalued Right Now? - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbFM0Snd2UXV3YTZWQmhIZWpwR0hPSVBNb3g2cWJVT1cyN0F3OXB5VElFNVpXR3NkMV9JRGZZVTZRYVItMWdYY2hwWkU5bndwblo2ZU1CUnpWNkN5SE8xUm1QM04wdnphRkdkM3FzVHJqSHpSVklCVkZlVnBEck1SdE9jMzBqUU0xaWNNY2YwdS04UFloQVU4VmlmM1BRbTZKNkdj?oc=5",
+            "date": "2026-06-23"
+          },
+          {
+            "title": "Powering digital growth for Arcos Dorados - DXC Technology",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcWdBb2VXRjdHRXVRVERIdlMxcFYzLV9kS3pUYlBZZFNTOWplc1dIMkpxQlpOX25VOFFNRWhpNlV5VVZpM3lOMUI1SjBMbDQzVGEtQ3pYVmVHQnEyaWR4WjctZ0VIQVNHUGhsZlFPbGRaVjdaS1hST3ZQLXV1M0xhbVhxRmw1aWJYTVRn?oc=5",
+            "date": "2026-05-07"
+          },
+          {
+            "title": "Arcos Dorados Reports Fourth Quarter and Full Year 2025 Financial Results - Business Wire",
+            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZnE2ZmlFMEFLaUt3TU5wU3dHbGY0ODVZbUtlMWRlTVlQNE5qT3dfcXp6QnpvcFZROF8xWUVKSnMwbkhkZFhycU0yRHh1eThUeW9OYkVKTjhZRlFjRTRLQzRQSG8wMTNtc0FobWZrVzEyU19iWTdXVTgtbW5rQVAzdnVFd0RyVWx5NFpMeGhpYjFVQ0NQVmlGRGxUdXZ4UmpqMWdMRTRlZWdhX3JHZGdZU1lLcUlXMkhobzMwdnZGem5IMjZESnBjV2xR?oc=5",
+            "date": "2026-03-19"
+          },
+          {
+            "title": "Arcos Dorados completes transition to cage-free shell egg sourcing in Mexico - Humane World for Animals",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQjhLWl9VVUdRRW4yVDcwSDVZSnN0R0JsSldnNW9aMW9fM2MwVDQ5dXVmVmc3SXRCT0wyckdjQ3RfSndSc3FXR2FqSmJxR3duRElMRGIxQmV2bGo0bkZlaWkwanBoczVXYVQ0ZU40ekhGbDllMDd5UzVFei1ZQjYycmhhUVMzdTYxLTBGRURRSzVpbjZfU08w?oc=5",
+            "date": "2026-06-04"
+          },
+          {
+            "title": "ARCOS DORADOS HOLDINGS ($ARCO) Releases Q1 2026 Earnings - Quiver Quantitative",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR0R4ak51SnlQTWJ5NzM1RlFwS2d2OXF6VjBWTnRHX3NfckF1SlViUzMwMzg5bm9BOHRZVnhYRTRsWmRfdFpBSDRnekhncTJ1ZXVsb2lSN1VvcW5DXzJlX2pOdUFUYVQyTVpuSTRhZ0laMTBCa3h1eVlCNWVKbVFuNWRBWlRVQXQtbzV0cXNiVWsyUlBQSHRJQUlwRQ?oc=5",
+            "date": "2026-05-20"
+          },
+          {
+            "title": "Price to earnings forward of Arcos Dorados Holdings Inc. \u2013 NYSE:ARCO - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQjVCRnluUDJoWm1GblZ0SllyUmU1RVBUb0Y1ekRNaXVRejFaaDhIa2Jza0VKYzRtdW9HYmFmb1RPeFNndXE3ZFlBU2UtM2hvY0tLYTF5TlZsYUNKbHozakxYMmJ4S2xfMEFacTg1NGFoVFgyY1M1YUNhQ0ozcjdkYnZMQ0xYMldBUUtFQzVkTlNseVFkeFFuRGdpWEZINzg?oc=5",
+            "date": "2026-06-26"
+          },
+          {
+            "title": "Are Retail-Wholesale Stocks Lagging Arcos Dorados (ARCO) This Year? - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZHJWTmhTT0tSd1IzcVRkVzVqTUFha1RoUDZyUjlRLXRCVW81N3hQYTJQVlRyVldEZnRRYTFiMmtKYmF6TkU2aUs4cFhqbTN5UVBPcC0yM3lwcFRDejRWMFNXLXktckxOdFFPQVRNM3dRUHlITnkxb3lHNVZJWWNEbGU3bUlhZDRQMjRtOUkxSGFCbFlUMkYzUDQ0TlB5b3N1YXlVVg?oc=5",
+            "date": "2026-06-23"
+          },
+          {
+            "title": "Arcos Dorados Holdings (ARCO) Stock Could Be 13.7% Undervalued on Its Digital Growth Narrative - simplywall.st",
+            "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQenE2TGhUQjdXTlpENy1iWWtOQWRUUXhneTNPVENZYnJ4eW5rTVFTQTlyTktyaU5zX3NwU2FTQ1dQSlVncnBWN3RycVlSRl9jLTJwRDBWR2ljR2JjMjNDWGg2V3RaMUdVVGhodmZMXzdGZDRiWVlHZDlGeElVd2o5cTNFZDlSQ2IyWmxPVEZPdGN6RGpjdjdtVjhuWUpINUNYSWpLZXN3WWNjS3lVMlNRMWV2TE56OGJNVG12M1VCNWM5NTdiU0YwdEV1Tnk3X2NKbTZFa044WHpLbDRZbVFJM0p30gHnAUFVX3lxTE1VbGJoYVVCc1Axa0J2OHRXaE12NV9oa0ZPanRLQXl5aDBwNVZGbW10WEpMQVJOZk9tdmo5cjhLTEJ0eVo5SzdyWmZ2RTZYZl84V2dlSERQLXBUUVoyck1VeDJ0Nl9QRjRjLUxvRXRVWndGdld2OGhvM09adGlfUGdNNTZWdmJ2NTJCeTlrTkktbkFhWDZqczhydjZnak85bjVrUDdKcFYtdkhrN0Q5VW5TY1RCMUp5MEp1c19ONXBwTGVzdC0zdzZoaWVGbFgxNzBYd1MyZVNZMHpnekxMVVlyR29XQ0pnaw?oc=5",
+            "date": "2026-06-22"
+          },
+          {
+            "title": "Arcos Dorados Holdings Inc. Stock 12\u2011Month Price Target Raised to $11.15, Implies 26% Upside - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS3UyTUs3UExrbXJwcWxKUzFnc3h2RjF3dkpaTlgyVkFYMnBVTHBTSlYybjNkVldlanlKc09CNEk5bFZXT3ZMazkxSmw1RElLNUMxLTAtQVNMYVZWbW43WXZYUmQ3cVRjZl9mc2pwVVNpLURDZHBnaEhVRzdCNlJOZXhfNzRCZGVneHZaSXJQNTV6akhUQlUweW5HVlZzY181bjVoa055dnhPVjZ4UVNzdEZPR0lXT1FhVFJwWVhUdFAtekJXMVZfRmZrbmlYYkozM3ZEb1JtNGZIMWRrcjMxZjdpVG4?oc=5",
+            "date": "2026-06-15"
+          },
+          {
+            "title": "Arcos Dorados Holdings Inc. Announces the Filing of Its Annual Report on Form 20-F for Fiscal Year 2025 - Business Wire",
+            "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYXBjV1NVZ1JzcnBueVJKVzNLcEItUm5BbWRDLUd6dmNHNnNMaUIzQWkxb01wZDNmeDgwamwyWHd6dGtqTnBMdmpWc2dkSm92YThIZ3FNMmNTUEp5d1RuUFN1cVl1WWJ1YVBZNWFwRmJFdjJfMW9NR2RFTnY2eTBxNkhmZ1pMMkVBM3FVYVhYN0w1b285a2hDeWp3djdERGRwSTF3S1pxUkx5cTZlX2NVY0dVVUhLVUlCN1l1NDB3UWY5RTk3bUhIOXBRTHlkczREYXRPaFpldmtITjI4RGZrN1N3ZTR2a1FhbW4yZkVZdmwtdw?oc=5",
+            "date": "2026-04-30"
+          },
+          {
+            "title": "Arcos Dorados (NYSE:ARCO) Stock Looks Undervalued After Strong Q1 2026 Growth And Record EBITDA - simplywall.st",
+            "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPd3djOVRPMzBtT0JKdXd3Wkg4dm1wSGp6Y09uMXFjUjlQZ01NOWFia1ZCMGFiZUI2ajlXelhvSlFOTEF0UUNaMTRJcy1iU1FKVXprTG9sNnVSTDl1djJPay1UNVZrcE5PQVRQdFliU0V2dkppQTZqRXFqc0NYY3UtT2FYVDBPNnpsUVBfa3NHVDB5aG5YWVV2WkRtNkVmWXJMZmRnNzBtWXJPM0lMTlAxX0RTUUJWaW15UGk0M3JYSDV6aWVUOUJGSFhCb3B6RnktNUdUT2QwdElQRDZPaXJ1R9IB5gFBVV95cUxPSXJlTEJRZmYzcG9zTGtKUGFCMEJoZWh3bG5rQm1rM0NYMVowSEl1M1dYSUUzUWZfTV83QUllNnVSd1M4TmZ1ZEM0YUhva1RPamwxMGdkVEo1Q1NPMnNFOEQxSndTaHpjTFpRVElBSUM1ZnZ4eld2WlVEVXJuQzdhSXM3aVNoWXZrX1E5SUx6c095S0F5UGFKZ0VxMl9nSTdUUFRfNXh5T0JybmEzR3BxSkFneHI1RWtGLTBPRHNabTBWbjFQd1VIM3lJQ01VVzZXQTFRS3MxMml0SW54NTk4Yy1Md290UQ?oc=5",
+            "date": "2026-06-14"
+          },
+          {
+            "title": "Arcos Dorados Increases the Efficiency of Its Capital Structure - Business Wire",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX1UxSUJkYWxKNDgtd2ZtaG5FTTFIMEdtcEVKUjlfVmREVjZTT1NMSG1DRU5GU3QwUEpJLWVCNE1WUFdpVXlTRmRWQmZtS08tclA5Uy1aTXdBT2gwcDZld2Q4eGRBUW01Q2hhdTRiZkZxZEd4d3RoM011bDF2amhMZkNGNW50a2J6aWVoUEFEb0xzWG9VWnNQX0RtOGhhY01nYUUwMnNlWjd2OENZUjJoTXRVYkZvVFhRWFFtVw?oc=5",
+            "date": "2026-02-02"
+          },
+          {
+            "title": "Morgan Stanley Warns Arcos Dorados Holdings Inc. (ARCO) Earnings Miss Could Weigh on Stock Performance - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZF8tYndHQ2l6YS10UTl2Q3lTSjk3N0RzRDZJQWxvblVteEx1R1ZWQlBjZ0NkQnU3RG00SWVJVElkWmxoMDh6ZkJmMU1Rb0lhN3BXT3FJRnpINlAwRkd1dGZSbHJKSlh3cm9odmlLQ0o4djVsdUwtZDlucUVucVktaDY2SXFpeWIyODR6cjNIaWNaMmk2RlBCaUU1MVlBMjRt?oc=5",
+            "date": "2026-04-02"
+          }
+        ],
+        "source": "GDELT DOC 2.0",
+        "query": "\"Arcos Dorados\""
+      },
+      "error": null
+    },
+    {
+      "key": "stock",
+      "label": "Stock price (daily close)",
+      "series": [
+        {
+          "date": "2025-12-30",
+          "value": 7.17
+        },
+        {
+          "date": "2025-12-31",
+          "value": 7.22
+        },
+        {
+          "date": "2026-01-02",
+          "value": 7.17
+        },
+        {
+          "date": "2026-01-05",
+          "value": 7.59
+        },
+        {
+          "date": "2026-01-06",
+          "value": 7.62
+        },
+        {
+          "date": "2026-01-07",
+          "value": 7.59
+        },
+        {
+          "date": "2026-01-08",
+          "value": 7.78
+        },
+        {
+          "date": "2026-01-09",
+          "value": 7.75
+        },
+        {
+          "date": "2026-01-12",
+          "value": 7.75
+        },
+        {
+          "date": "2026-01-13",
+          "value": 7.67
+        },
+        {
+          "date": "2026-01-14",
+          "value": 7.51
+        },
+        {
+          "date": "2026-01-15",
+          "value": 7.46
+        },
+        {
+          "date": "2026-01-16",
+          "value": 7.4
+        },
+        {
+          "date": "2026-01-20",
+          "value": 7.29
+        },
+        {
+          "date": "2026-01-21",
+          "value": 7.49
+        },
+        {
+          "date": "2026-01-22",
+          "value": 7.75
+        },
+        {
+          "date": "2026-01-23",
+          "value": 7.65
+        },
+        {
+          "date": "2026-01-26",
+          "value": 7.65
+        },
+        {
+          "date": "2026-01-27",
+          "value": 7.64
+        },
+        {
+          "date": "2026-01-28",
+          "value": 7.67
+        },
+        {
+          "date": "2026-01-29",
+          "value": 8.0
+        },
+        {
+          "date": "2026-01-30",
+          "value": 8.04
+        },
+        {
+          "date": "2026-02-02",
+          "value": 8.1
+        },
+        {
+          "date": "2026-02-03",
+          "value": 8.27
+        },
+        {
+          "date": "2026-02-04",
+          "value": 8.75
+        },
+        {
+          "date": "2026-02-05",
+          "value": 8.41
+        },
+        {
+          "date": "2026-02-06",
+          "value": 8.41
+        },
+        {
+          "date": "2026-02-09",
+          "value": 8.42
+        },
+        {
+          "date": "2026-02-10",
+          "value": 8.45
+        },
+        {
+          "date": "2026-02-11",
+          "value": 8.27
+        },
+        {
+          "date": "2026-02-12",
+          "value": 7.89
+        },
+        {
+          "date": "2026-02-13",
+          "value": 8.22
+        },
+        {
+          "date": "2026-02-17",
+          "value": 8.22
+        },
+        {
+          "date": "2026-02-18",
+          "value": 8.31
+        },
+        {
+          "date": "2026-02-19",
+          "value": 8.73
+        },
+        {
+          "date": "2026-02-20",
+          "value": 8.79
+        },
+        {
+          "date": "2026-02-23",
+          "value": 8.58
+        },
+        {
+          "date": "2026-02-24",
+          "value": 8.54
+        },
+        {
+          "date": "2026-02-25",
+          "value": 8.65
+        },
+        {
+          "date": "2026-02-26",
+          "value": 8.74
+        },
+        {
+          "date": "2026-02-27",
+          "value": 8.65
+        },
+        {
+          "date": "2026-03-02",
+          "value": 8.68
+        },
+        {
+          "date": "2026-03-03",
+          "value": 8.38
+        },
+        {
+          "date": "2026-03-04",
+          "value": 8.25
+        },
+        {
+          "date": "2026-03-05",
+          "value": 7.87
+        },
+        {
+          "date": "2026-03-06",
+          "value": 7.81
+        },
+        {
+          "date": "2026-03-09",
+          "value": 7.87
+        },
+        {
+          "date": "2026-03-10",
+          "value": 7.91
+        },
+        {
+          "date": "2026-03-11",
+          "value": 7.88
+        },
+        {
+          "date": "2026-03-12",
+          "value": 7.61
+        },
+        {
+          "date": "2026-03-13",
+          "value": 7.58
+        },
+        {
+          "date": "2026-03-16",
+          "value": 7.66
+        },
+        {
+          "date": "2026-03-17",
+          "value": 7.74
+        },
+        {
+          "date": "2026-03-18",
+          "value": 7.57
+        },
+        {
+          "date": "2026-03-19",
+          "value": 7.54
+        },
+        {
+          "date": "2026-03-20",
+          "value": 7.55
+        },
+        {
+          "date": "2026-03-23",
+          "value": 7.89
+        },
+        {
+          "date": "2026-03-24",
+          "value": 7.95
+        },
+        {
+          "date": "2026-03-25",
+          "value": 8.23
+        },
+        {
+          "date": "2026-03-26",
+          "value": 8.13
+        },
+        {
+          "date": "2026-03-27",
+          "value": 7.93
+        },
+        {
+          "date": "2026-03-30",
+          "value": 7.87
+        },
+        {
+          "date": "2026-03-31",
+          "value": 8.18
+        },
+        {
+          "date": "2026-04-01",
+          "value": 8.28
+        },
+        {
+          "date": "2026-04-02",
+          "value": 8.28
+        },
+        {
+          "date": "2026-04-06",
+          "value": 8.28
+        },
+        {
+          "date": "2026-04-07",
+          "value": 8.12
+        },
+        {
+          "date": "2026-04-08",
+          "value": 8.33
+        },
+        {
+          "date": "2026-04-09",
+          "value": 8.47
+        },
+        {
+          "date": "2026-04-10",
+          "value": 8.43
+        },
+        {
+          "date": "2026-04-13",
+          "value": 8.56
+        },
+        {
+          "date": "2026-04-14",
+          "value": 8.65
+        },
+        {
+          "date": "2026-04-15",
+          "value": 8.49
+        },
+        {
+          "date": "2026-04-16",
+          "value": 8.6
+        },
+        {
+          "date": "2026-04-17",
+          "value": 8.89
+        },
+        {
+          "date": "2026-04-20",
+          "value": 9.42
+        },
+        {
+          "date": "2026-04-21",
+          "value": 9.39
+        },
+        {
+          "date": "2026-04-22",
+          "value": 9.38
+        },
+        {
+          "date": "2026-04-23",
+          "value": 9.21
+        },
+        {
+          "date": "2026-04-24",
+          "value": 9.15
+        },
+        {
+          "date": "2026-04-27",
+          "value": 8.87
+        },
+        {
+          "date": "2026-04-28",
+          "value": 9.02
+        },
+        {
+          "date": "2026-04-29",
+          "value": 8.59
+        },
+        {
+          "date": "2026-04-30",
+          "value": 8.85
+        },
+        {
+          "date": "2026-05-01",
+          "value": 8.71
+        },
+        {
+          "date": "2026-05-04",
+          "value": 8.58
+        },
+        {
+          "date": "2026-05-05",
+          "value": 8.73
+        },
+        {
+          "date": "2026-05-06",
+          "value": 8.97
+        },
+        {
+          "date": "2026-05-07",
+          "value": 8.88
+        },
+        {
+          "date": "2026-05-08",
+          "value": 8.95
+        },
+        {
+          "date": "2026-05-11",
+          "value": 8.57
+        },
+        {
+          "date": "2026-05-12",
+          "value": 8.57
+        },
+        {
+          "date": "2026-05-13",
+          "value": 8.44
+        },
+        {
+          "date": "2026-05-14",
+          "value": 8.26
+        },
+        {
+          "date": "2026-05-15",
+          "value": 8.06
+        },
+        {
+          "date": "2026-05-18",
+          "value": 8.23
+        },
+        {
+          "date": "2026-05-19",
+          "value": 8.0
+        },
+        {
+          "date": "2026-05-20",
+          "value": 9.01
+        },
+        {
+          "date": "2026-05-21",
+          "value": 9.08
+        },
+        {
+          "date": "2026-05-22",
+          "value": 8.68
+        },
+        {
+          "date": "2026-05-26",
+          "value": 8.67
+        },
+        {
+          "date": "2026-05-27",
+          "value": 8.83
+        },
+        {
+          "date": "2026-05-28",
+          "value": 8.8
+        },
+        {
+          "date": "2026-05-29",
+          "value": 8.63
+        },
+        {
+          "date": "2026-06-01",
+          "value": 8.71
+        },
+        {
+          "date": "2026-06-02",
+          "value": 8.69
+        },
+        {
+          "date": "2026-06-03",
+          "value": 8.26
+        },
+        {
+          "date": "2026-06-04",
+          "value": 8.19
+        },
+        {
+          "date": "2026-06-05",
+          "value": 8.13
+        },
+        {
+          "date": "2026-06-08",
+          "value": 8.14
+        },
+        {
+          "date": "2026-06-09",
+          "value": 8.22
+        },
+        {
+          "date": "2026-06-10",
+          "value": 8.31
+        },
+        {
+          "date": "2026-06-11",
+          "value": 8.69
+        },
+        {
+          "date": "2026-06-12",
+          "value": 8.76
+        },
+        {
+          "date": "2026-06-15",
+          "value": 8.71
+        },
+        {
+          "date": "2026-06-16",
+          "value": 8.62
+        },
+        {
+          "date": "2026-06-17",
+          "value": 8.49
+        },
+        {
+          "date": "2026-06-18",
+          "value": 8.48
+        },
+        {
+          "date": "2026-06-22",
+          "value": 8.3
+        },
+        {
+          "date": "2026-06-23",
+          "value": 8.11
+        },
+        {
+          "date": "2026-06-24",
+          "value": 8.19
+        },
+        {
+          "date": "2026-06-25",
+          "value": 8.13
+        },
+        {
+          "date": "2026-06-26",
+          "value": 8.33
+        },
+        {
+          "date": "2026-06-29",
+          "value": 8.12
+        }
+      ],
+      "series_label": "Close",
+      "headline": {
+        "last_close": 8.12,
+        "as_of": "2026-06-29",
+        "ret_1m_pct": -7.7
+      },
+      "stats": [
+        {
+          "label": "Last close",
+          "value": "$8.12",
+          "delta": null
+        },
+        {
+          "label": "1-month",
+          "value": "-7.7%",
+          "delta": -7.7
+        },
+        {
+          "label": "6-month range",
+          "value": "$7.17\u2013$9.42",
+          "delta": null
+        }
+      ],
+      "confidence": "verified",
+      "source_url": "https://finance.yahoo.com/quote/ARCO",
+      "meta": {
+        "symbol": "ARCO",
+        "source": "yfinance"
+      },
+      "error": null
+    },
+    {
+      "key": "google_trends",
+      "label": "Google Trends (search interest)",
+      "series": [
+        {
+          "date": "2025-06-29",
+          "value": 0.0
+        },
+        {
+          "date": "2025-07-06",
+          "value": 0.0
+        },
+        {
+          "date": "2025-07-13",
+          "value": 100.0
+        },
+        {
+          "date": "2025-07-20",
+          "value": 0.0
+        },
+        {
+          "date": "2025-07-27",
+          "value": 0.0
+        },
+        {
+          "date": "2025-08-03",
+          "value": 0.0
+        },
+        {
+          "date": "2025-08-10",
+          "value": 0.0
+        },
+        {
+          "date": "2025-08-17",
+          "value": 0.0
+        },
+        {
+          "date": "2025-08-24",
+          "value": 0.0
+        },
+        {
+          "date": "2025-08-31",
+          "value": 0.0
+        },
+        {
+          "date": "2025-09-07",
+          "value": 0.0
+        },
+        {
+          "date": "2025-09-14",
+          "value": 0.0
+        },
+        {
+          "date": "2025-09-21",
+          "value": 0.0
+        },
+        {
+          "date": "2025-09-28",
+          "value": 0.0
+        },
+        {
+          "date": "2025-10-05",
+          "value": 0.0
+        },
+        {
+          "date": "2025-10-12",
+          "value": 0.0
+        },
+        {
+          "date": "2025-10-19",
+          "value": 0.0
+        },
+        {
+          "date": "2025-10-26",
+          "value": 72.0
+        },
+        {
+          "date": "2025-11-02",
+          "value": 88.0
+        },
+        {
+          "date": "2025-11-09",
+          "value": 73.0
+        },
+        {
+          "date": "2025-11-16",
+          "value": 80.0
+        },
+        {
+          "date": "2025-11-23",
+          "value": 0.0
+        },
+        {
+          "date": "2025-11-30",
+          "value": 58.0
+        },
+        {
+          "date": "2025-12-07",
+          "value": 0.0
+        },
+        {
+          "date": "2025-12-14",
+          "value": 0.0
+        },
+        {
+          "date": "2025-12-21",
+          "value": 0.0
+        },
+        {
+          "date": "2025-12-28",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-04",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-11",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-18",
+          "value": 79.0
+        },
+        {
+          "date": "2026-01-25",
+          "value": 95.0
+        },
+        {
+          "date": "2026-02-01",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-08",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-15",
+          "value": 69.0
+        },
+        {
+          "date": "2026-02-22",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-01",
+          "value": 67.0
+        },
+        {
+          "date": "2026-03-08",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-15",
+          "value": 81.0
+        },
+        {
+          "date": "2026-03-22",
+          "value": 62.0
+        },
+        {
+          "date": "2026-03-29",
+          "value": 71.0
+        },
+        {
+          "date": "2026-04-05",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-12",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-19",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-26",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-03",
+          "value": 58.0
+        },
+        {
+          "date": "2026-05-10",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-17",
+          "value": 58.0
+        },
+        {
+          "date": "2026-05-24",
+          "value": 79.0
+        },
+        {
+          "date": "2026-05-31",
+          "value": 74.0
+        },
+        {
+          "date": "2026-06-07",
+          "value": 64.0
+        },
+        {
+          "date": "2026-06-14",
+          "value": 22.0
+        },
+        {
+          "date": "2026-06-21",
+          "value": 32.0
+        }
+      ],
+      "series_label": "Search interest (0-100)",
+      "headline": {
+        "latest_interest": 32.0,
+        "chg_4w_pts": -47.0,
+        "term": "Arcos Dorados"
+      },
+      "stats": [
+        {
+          "label": "Latest interest",
+          "value": "32/100",
+          "delta": null
+        },
+        {
+          "label": "4-week change",
+          "value": "-47 pts",
+          "delta": -47.0
+        }
+      ],
+      "confidence": "illustrative",
+      "source_url": "https://trends.google.com/trends/explore?q=Arcos%20Dorados&geo=US",
+      "meta": {
+        "term": "Arcos Dorados",
+        "source": "Google Trends (pytrends)",
+        "stale": true,
+        "stale_reason": "trends provider failed: The request failed: Google returned a response with code 429"
+      },
+      "error": null
+    }
+  ],
+  "convergence": {
+    "score": 0.2,
+    "label": "Mixed",
+    "n_signals": 5,
+    "n_up": 3,
+    "n_down": 2,
+    "components": [
+      {
+        "key": "sec",
+        "label": "Revenue (SEC, quarterly)",
+        "momentum_pct": 38.4,
+        "direction": 1
+      },
+      {
+        "key": "wikipedia",
+        "label": "Wikipedia pageviews (daily)",
+        "momentum_pct": 10.0,
+        "direction": 1
+      },
+      {
+        "key": "news",
+        "label": "News volume (daily)",
+        "momentum_pct": -85.7,
+        "direction": -1
+      },
+      {
+        "key": "stock",
+        "label": "Stock price (daily close)",
+        "momentum_pct": -3.1,
+        "direction": -1
+      },
+      {
+        "key": "google_trends",
+        "label": "Google Trends (search interest)",
+        "momentum_pct": 93.4,
+        "direction": 1
+      }
+    ]
+  },
+  "insights": {
+    "headline": "Attention is softening even as revenue still reads positive",
+    "read": "Reported revenue grew +75.9% year-over-year to $4,678M. Demand signals are split: Wikipedia interest is rising while news coverage is fading.",
+    "divergences": [
+      {
+        "tone": "bearish",
+        "text": "Attention is softening even as revenue still reads positive \u2014 a possible early crack ahead of the next print."
+      },
+      {
+        "tone": "confirming",
+        "text": "Price and demand are moving together (lower) \u2014 a consistent, mutually confirming read."
+      }
+    ],
+    "events": [
+      {
+        "date": "2026-03-19",
+        "kind": "news_spike",
+        "value": 3.0,
+        "label": "News volume 20.2\u00d7 baseline",
+        "headline": "Arcos Dorados Reports Fourth Quarter and Full Year 2025 Financial Results - Business Wire"
+      },
+      {
+        "date": "2026-03-20",
+        "kind": "news_spike",
+        "value": 5.0,
+        "label": "News volume 33.7\u00d7 baseline",
+        "headline": "Arcos Dorados Reports Fourth Quarter and Full Year 2025 Financial Results - Business Wire"
+      },
+      {
+        "date": "2026-04-03",
+        "kind": "news_spike",
+        "value": 2.0,
+        "label": "News volume 13.5\u00d7 baseline",
+        "headline": "Morgan Stanley Warns Arcos Dorados Holdings Inc. (ARCO) Earnings Miss Could Weigh on Stock Performance - Yahoo Finance"
+      },
+      {
+        "date": "2026-05-21",
+        "kind": "news_spike",
+        "value": 2.0,
+        "label": "News volume 13.5\u00d7 baseline",
+        "headline": "ARCOS DORADOS HOLDINGS ($ARCO) Releases Q1 2026 Earnings - Quiver Quantitative"
+      }
+    ],
+    "watch": "Google Trends is the one demand signal currently unavailable \u2014 the free tier rate-limits automated pulls. A paid Trends provider would close this gap.",
+    "attention_momentum_pct": -37.9,
+    "market_momentum_pct": -3.1
+  }
+}

@@ -1,0 +1,2646 @@
+{
+  "ticker": "BBW",
+  "legal_name": "BUILD-A-BEAR WORKSHOP INC",
+  "generated_at": "2026-06-30T10:26:19+00:00",
+  "signals": [
+    {
+      "key": "sec",
+      "label": "Revenue (SEC, quarterly)",
+      "series": [
+        {
+          "date": "2023-07-29",
+          "value": 229275000.0
+        },
+        {
+          "date": "2023-10-28",
+          "value": 336837000.0
+        },
+        {
+          "date": "2024-02-03",
+          "value": 486114000.0
+        },
+        {
+          "date": "2024-05-04",
+          "value": 114730000.0
+        },
+        {
+          "date": "2024-08-03",
+          "value": 226528000.0
+        },
+        {
+          "date": "2024-11-02",
+          "value": 345958000.0
+        },
+        {
+          "date": "2025-02-01",
+          "value": 496404000.0
+        },
+        {
+          "date": "2025-05-03",
+          "value": 128395000.0
+        },
+        {
+          "date": "2025-08-02",
+          "value": 252642000.0
+        },
+        {
+          "date": "2025-11-01",
+          "value": 375321000.0
+        },
+        {
+          "date": "2026-01-31",
+          "value": 529832000.0
+        },
+        {
+          "date": "2026-05-02",
+          "value": 125270000.0
+        }
+      ],
+      "series_label": "Revenue (USD)",
+      "headline": {
+        "latest_revenue_usd": 125270000.0,
+        "as_of": "2026-05-02",
+        "yoy_pct": -2.4
+      },
+      "stats": [
+        {
+          "label": "Revenue",
+          "value": "$125M",
+          "delta": null
+        },
+        {
+          "label": "Revenue YoY",
+          "value": "-2.4%",
+          "delta": -2.4
+        },
+        {
+          "label": "Gross margin",
+          "value": "63.8%",
+          "delta": null
+        },
+        {
+          "label": "Diluted EPS",
+          "value": "$1.45",
+          "delta": null
+        }
+      ],
+      "confidence": "verified",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001113809&type=10-K",
+      "meta": {
+        "as_of": "2026-05-02",
+        "source": "SEC EDGAR companyfacts"
+      },
+      "error": null
+    },
+    {
+      "key": "wikipedia",
+      "label": "Wikipedia pageviews (daily)",
+      "series": [
+        {
+          "date": "2026-01-01",
+          "value": 215.0
+        },
+        {
+          "date": "2026-01-02",
+          "value": 244.0
+        },
+        {
+          "date": "2026-01-03",
+          "value": 300.0
+        },
+        {
+          "date": "2026-01-04",
+          "value": 258.0
+        },
+        {
+          "date": "2026-01-05",
+          "value": 228.0
+        },
+        {
+          "date": "2026-01-06",
+          "value": 226.0
+        },
+        {
+          "date": "2026-01-07",
+          "value": 198.0
+        },
+        {
+          "date": "2026-01-08",
+          "value": 222.0
+        },
+        {
+          "date": "2026-01-09",
+          "value": 204.0
+        },
+        {
+          "date": "2026-01-10",
+          "value": 243.0
+        },
+        {
+          "date": "2026-01-11",
+          "value": 246.0
+        },
+        {
+          "date": "2026-01-12",
+          "value": 221.0
+        },
+        {
+          "date": "2026-01-13",
+          "value": 220.0
+        },
+        {
+          "date": "2026-01-14",
+          "value": 232.0
+        },
+        {
+          "date": "2026-01-15",
+          "value": 191.0
+        },
+        {
+          "date": "2026-01-16",
+          "value": 181.0
+        },
+        {
+          "date": "2026-01-17",
+          "value": 220.0
+        },
+        {
+          "date": "2026-01-18",
+          "value": 231.0
+        },
+        {
+          "date": "2026-01-19",
+          "value": 238.0
+        },
+        {
+          "date": "2026-01-20",
+          "value": 209.0
+        },
+        {
+          "date": "2026-01-21",
+          "value": 289.0
+        },
+        {
+          "date": "2026-01-22",
+          "value": 183.0
+        },
+        {
+          "date": "2026-01-23",
+          "value": 163.0
+        },
+        {
+          "date": "2026-01-24",
+          "value": 215.0
+        },
+        {
+          "date": "2026-01-25",
+          "value": 190.0
+        },
+        {
+          "date": "2026-01-26",
+          "value": 190.0
+        },
+        {
+          "date": "2026-01-27",
+          "value": 206.0
+        },
+        {
+          "date": "2026-01-28",
+          "value": 278.0
+        },
+        {
+          "date": "2026-01-29",
+          "value": 222.0
+        },
+        {
+          "date": "2026-01-30",
+          "value": 227.0
+        },
+        {
+          "date": "2026-01-31",
+          "value": 204.0
+        },
+        {
+          "date": "2026-02-01",
+          "value": 233.0
+        },
+        {
+          "date": "2026-02-02",
+          "value": 207.0
+        },
+        {
+          "date": "2026-02-03",
+          "value": 186.0
+        },
+        {
+          "date": "2026-02-04",
+          "value": 198.0
+        },
+        {
+          "date": "2026-02-05",
+          "value": 199.0
+        },
+        {
+          "date": "2026-02-06",
+          "value": 192.0
+        },
+        {
+          "date": "2026-02-07",
+          "value": 169.0
+        },
+        {
+          "date": "2026-02-08",
+          "value": 208.0
+        },
+        {
+          "date": "2026-02-09",
+          "value": 180.0
+        },
+        {
+          "date": "2026-02-10",
+          "value": 187.0
+        },
+        {
+          "date": "2026-02-11",
+          "value": 274.0
+        },
+        {
+          "date": "2026-02-12",
+          "value": 233.0
+        },
+        {
+          "date": "2026-02-13",
+          "value": 226.0
+        },
+        {
+          "date": "2026-02-14",
+          "value": 214.0
+        },
+        {
+          "date": "2026-02-15",
+          "value": 247.0
+        },
+        {
+          "date": "2026-02-16",
+          "value": 247.0
+        },
+        {
+          "date": "2026-02-17",
+          "value": 203.0
+        },
+        {
+          "date": "2026-02-18",
+          "value": 180.0
+        },
+        {
+          "date": "2026-02-19",
+          "value": 166.0
+        },
+        {
+          "date": "2026-02-20",
+          "value": 232.0
+        },
+        {
+          "date": "2026-02-21",
+          "value": 247.0
+        },
+        {
+          "date": "2026-02-22",
+          "value": 222.0
+        },
+        {
+          "date": "2026-02-23",
+          "value": 189.0
+        },
+        {
+          "date": "2026-02-24",
+          "value": 167.0
+        },
+        {
+          "date": "2026-02-25",
+          "value": 153.0
+        },
+        {
+          "date": "2026-02-26",
+          "value": 155.0
+        },
+        {
+          "date": "2026-02-27",
+          "value": 166.0
+        },
+        {
+          "date": "2026-02-28",
+          "value": 203.0
+        },
+        {
+          "date": "2026-03-01",
+          "value": 203.0
+        },
+        {
+          "date": "2026-03-02",
+          "value": 198.0
+        },
+        {
+          "date": "2026-03-03",
+          "value": 176.0
+        },
+        {
+          "date": "2026-03-04",
+          "value": 190.0
+        },
+        {
+          "date": "2026-03-05",
+          "value": 178.0
+        },
+        {
+          "date": "2026-03-06",
+          "value": 217.0
+        },
+        {
+          "date": "2026-03-07",
+          "value": 207.0
+        },
+        {
+          "date": "2026-03-08",
+          "value": 221.0
+        },
+        {
+          "date": "2026-03-09",
+          "value": 164.0
+        },
+        {
+          "date": "2026-03-10",
+          "value": 177.0
+        },
+        {
+          "date": "2026-03-11",
+          "value": 196.0
+        },
+        {
+          "date": "2026-03-12",
+          "value": 212.0
+        },
+        {
+          "date": "2026-03-13",
+          "value": 192.0
+        },
+        {
+          "date": "2026-03-14",
+          "value": 170.0
+        },
+        {
+          "date": "2026-03-15",
+          "value": 192.0
+        },
+        {
+          "date": "2026-03-16",
+          "value": 176.0
+        },
+        {
+          "date": "2026-03-17",
+          "value": 179.0
+        },
+        {
+          "date": "2026-03-18",
+          "value": 197.0
+        },
+        {
+          "date": "2026-03-19",
+          "value": 219.0
+        },
+        {
+          "date": "2026-03-20",
+          "value": 183.0
+        },
+        {
+          "date": "2026-03-21",
+          "value": 171.0
+        },
+        {
+          "date": "2026-03-22",
+          "value": 173.0
+        },
+        {
+          "date": "2026-03-23",
+          "value": 162.0
+        },
+        {
+          "date": "2026-03-24",
+          "value": 155.0
+        },
+        {
+          "date": "2026-03-25",
+          "value": 176.0
+        },
+        {
+          "date": "2026-03-26",
+          "value": 183.0
+        },
+        {
+          "date": "2026-03-27",
+          "value": 144.0
+        },
+        {
+          "date": "2026-03-28",
+          "value": 166.0
+        },
+        {
+          "date": "2026-03-29",
+          "value": 179.0
+        },
+        {
+          "date": "2026-03-30",
+          "value": 174.0
+        },
+        {
+          "date": "2026-03-31",
+          "value": 167.0
+        },
+        {
+          "date": "2026-04-01",
+          "value": 204.0
+        },
+        {
+          "date": "2026-04-02",
+          "value": 202.0
+        },
+        {
+          "date": "2026-04-03",
+          "value": 169.0
+        },
+        {
+          "date": "2026-04-04",
+          "value": 198.0
+        },
+        {
+          "date": "2026-04-05",
+          "value": 189.0
+        },
+        {
+          "date": "2026-04-06",
+          "value": 162.0
+        },
+        {
+          "date": "2026-04-07",
+          "value": 165.0
+        },
+        {
+          "date": "2026-04-08",
+          "value": 173.0
+        },
+        {
+          "date": "2026-04-09",
+          "value": 160.0
+        },
+        {
+          "date": "2026-04-10",
+          "value": 161.0
+        },
+        {
+          "date": "2026-04-11",
+          "value": 194.0
+        },
+        {
+          "date": "2026-04-12",
+          "value": 219.0
+        },
+        {
+          "date": "2026-04-13",
+          "value": 209.0
+        },
+        {
+          "date": "2026-04-14",
+          "value": 174.0
+        },
+        {
+          "date": "2026-04-15",
+          "value": 335.0
+        },
+        {
+          "date": "2026-04-16",
+          "value": 177.0
+        },
+        {
+          "date": "2026-04-17",
+          "value": 176.0
+        },
+        {
+          "date": "2026-04-18",
+          "value": 142.0
+        },
+        {
+          "date": "2026-04-19",
+          "value": 168.0
+        },
+        {
+          "date": "2026-04-20",
+          "value": 218.0
+        },
+        {
+          "date": "2026-04-21",
+          "value": 175.0
+        },
+        {
+          "date": "2026-04-22",
+          "value": 201.0
+        },
+        {
+          "date": "2026-04-23",
+          "value": 187.0
+        },
+        {
+          "date": "2026-04-24",
+          "value": 167.0
+        },
+        {
+          "date": "2026-04-25",
+          "value": 173.0
+        },
+        {
+          "date": "2026-04-26",
+          "value": 153.0
+        },
+        {
+          "date": "2026-04-27",
+          "value": 144.0
+        },
+        {
+          "date": "2026-04-28",
+          "value": 165.0
+        },
+        {
+          "date": "2026-04-29",
+          "value": 162.0
+        },
+        {
+          "date": "2026-04-30",
+          "value": 169.0
+        },
+        {
+          "date": "2026-05-01",
+          "value": 243.0
+        },
+        {
+          "date": "2026-05-02",
+          "value": 207.0
+        },
+        {
+          "date": "2026-05-03",
+          "value": 188.0
+        },
+        {
+          "date": "2026-05-04",
+          "value": 210.0
+        },
+        {
+          "date": "2026-05-05",
+          "value": 179.0
+        },
+        {
+          "date": "2026-05-06",
+          "value": 196.0
+        },
+        {
+          "date": "2026-05-07",
+          "value": 199.0
+        },
+        {
+          "date": "2026-05-08",
+          "value": 181.0
+        },
+        {
+          "date": "2026-05-09",
+          "value": 200.0
+        },
+        {
+          "date": "2026-05-10",
+          "value": 183.0
+        },
+        {
+          "date": "2026-05-11",
+          "value": 145.0
+        },
+        {
+          "date": "2026-05-12",
+          "value": 183.0
+        },
+        {
+          "date": "2026-05-13",
+          "value": 158.0
+        },
+        {
+          "date": "2026-05-14",
+          "value": 170.0
+        },
+        {
+          "date": "2026-05-15",
+          "value": 188.0
+        },
+        {
+          "date": "2026-05-16",
+          "value": 147.0
+        },
+        {
+          "date": "2026-05-17",
+          "value": 175.0
+        },
+        {
+          "date": "2026-05-18",
+          "value": 197.0
+        },
+        {
+          "date": "2026-05-19",
+          "value": 174.0
+        },
+        {
+          "date": "2026-05-20",
+          "value": 168.0
+        },
+        {
+          "date": "2026-05-21",
+          "value": 171.0
+        },
+        {
+          "date": "2026-05-22",
+          "value": 162.0
+        },
+        {
+          "date": "2026-05-23",
+          "value": 177.0
+        },
+        {
+          "date": "2026-05-24",
+          "value": 171.0
+        },
+        {
+          "date": "2026-05-25",
+          "value": 168.0
+        },
+        {
+          "date": "2026-05-26",
+          "value": 155.0
+        },
+        {
+          "date": "2026-05-27",
+          "value": 144.0
+        },
+        {
+          "date": "2026-05-28",
+          "value": 192.0
+        },
+        {
+          "date": "2026-05-29",
+          "value": 186.0
+        },
+        {
+          "date": "2026-05-30",
+          "value": 152.0
+        },
+        {
+          "date": "2026-05-31",
+          "value": 172.0
+        },
+        {
+          "date": "2026-06-01",
+          "value": 142.0
+        },
+        {
+          "date": "2026-06-02",
+          "value": 148.0
+        },
+        {
+          "date": "2026-06-03",
+          "value": 149.0
+        },
+        {
+          "date": "2026-06-04",
+          "value": 135.0
+        },
+        {
+          "date": "2026-06-05",
+          "value": 150.0
+        },
+        {
+          "date": "2026-06-06",
+          "value": 167.0
+        },
+        {
+          "date": "2026-06-07",
+          "value": 159.0
+        },
+        {
+          "date": "2026-06-08",
+          "value": 213.0
+        },
+        {
+          "date": "2026-06-09",
+          "value": 201.0
+        },
+        {
+          "date": "2026-06-10",
+          "value": 149.0
+        },
+        {
+          "date": "2026-06-11",
+          "value": 160.0
+        },
+        {
+          "date": "2026-06-12",
+          "value": 138.0
+        },
+        {
+          "date": "2026-06-13",
+          "value": 174.0
+        },
+        {
+          "date": "2026-06-14",
+          "value": 170.0
+        },
+        {
+          "date": "2026-06-15",
+          "value": 242.0
+        },
+        {
+          "date": "2026-06-16",
+          "value": 220.0
+        },
+        {
+          "date": "2026-06-17",
+          "value": 206.0
+        },
+        {
+          "date": "2026-06-18",
+          "value": 223.0
+        },
+        {
+          "date": "2026-06-19",
+          "value": 178.0
+        },
+        {
+          "date": "2026-06-20",
+          "value": 176.0
+        },
+        {
+          "date": "2026-06-21",
+          "value": 160.0
+        },
+        {
+          "date": "2026-06-22",
+          "value": 195.0
+        },
+        {
+          "date": "2026-06-23",
+          "value": 172.0
+        },
+        {
+          "date": "2026-06-24",
+          "value": 146.0
+        },
+        {
+          "date": "2026-06-25",
+          "value": 162.0
+        },
+        {
+          "date": "2026-06-26",
+          "value": 173.0
+        },
+        {
+          "date": "2026-06-27",
+          "value": 156.0
+        },
+        {
+          "date": "2026-06-28",
+          "value": 195.0
+        },
+        {
+          "date": "2026-06-29",
+          "value": 185.0
+        }
+      ],
+      "series_label": "Daily pageviews",
+      "headline": {
+        "views_last_30d": 5216,
+        "mom_pct": -2.8
+      },
+      "stats": [
+        {
+          "label": "Views (30d)",
+          "value": "5,216",
+          "delta": null
+        },
+        {
+          "label": "MoM",
+          "value": "-2.8%",
+          "delta": -2.8
+        }
+      ],
+      "confidence": "verified",
+      "source_url": "https://en.wikipedia.org/wiki/Build-A-Bear_Workshop",
+      "meta": {
+        "article": "Build-A-Bear Workshop",
+        "window_days": 180
+      },
+      "error": null
+    },
+    {
+      "key": "news",
+      "label": "News volume (daily)",
+      "series": [
+        {
+          "date": "2025-12-31",
+          "value": 1.0
+        },
+        {
+          "date": "2026-01-01",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-02",
+          "value": 2.0
+        },
+        {
+          "date": "2026-01-03",
+          "value": 1.0
+        },
+        {
+          "date": "2026-01-04",
+          "value": 5.0
+        },
+        {
+          "date": "2026-01-05",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-06",
+          "value": 3.0
+        },
+        {
+          "date": "2026-01-07",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-08",
+          "value": 1.0
+        },
+        {
+          "date": "2026-01-09",
+          "value": 5.0
+        },
+        {
+          "date": "2026-01-10",
+          "value": 2.0
+        },
+        {
+          "date": "2026-01-11",
+          "value": 1.0
+        },
+        {
+          "date": "2026-01-12",
+          "value": 1.0
+        },
+        {
+          "date": "2026-01-13",
+          "value": 1.0
+        },
+        {
+          "date": "2026-01-14",
+          "value": 1.0
+        },
+        {
+          "date": "2026-01-15",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-16",
+          "value": 1.0
+        },
+        {
+          "date": "2026-01-17",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-18",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-19",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-20",
+          "value": 8.0
+        },
+        {
+          "date": "2026-01-21",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-22",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-23",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-24",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-25",
+          "value": 2.0
+        },
+        {
+          "date": "2026-01-26",
+          "value": 1.0
+        },
+        {
+          "date": "2026-01-27",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-28",
+          "value": 3.0
+        },
+        {
+          "date": "2026-01-29",
+          "value": 1.0
+        },
+        {
+          "date": "2026-01-30",
+          "value": 0.0
+        },
+        {
+          "date": "2026-01-31",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-01",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-02",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-03",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-04",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-05",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-06",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-07",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-08",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-09",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-10",
+          "value": 2.0
+        },
+        {
+          "date": "2026-02-11",
+          "value": 3.0
+        },
+        {
+          "date": "2026-02-12",
+          "value": 3.0
+        },
+        {
+          "date": "2026-02-13",
+          "value": 3.0
+        },
+        {
+          "date": "2026-02-14",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-15",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-16",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-17",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-18",
+          "value": 1.0
+        },
+        {
+          "date": "2026-02-19",
+          "value": 3.0
+        },
+        {
+          "date": "2026-02-20",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-21",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-22",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-23",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-24",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-25",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-26",
+          "value": 4.0
+        },
+        {
+          "date": "2026-02-27",
+          "value": 0.0
+        },
+        {
+          "date": "2026-02-28",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-01",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-02",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-03",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-04",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-05",
+          "value": 4.0
+        },
+        {
+          "date": "2026-03-06",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-07",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-08",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-09",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-10",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-11",
+          "value": 4.0
+        },
+        {
+          "date": "2026-03-12",
+          "value": 4.0
+        },
+        {
+          "date": "2026-03-13",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-14",
+          "value": 3.0
+        },
+        {
+          "date": "2026-03-15",
+          "value": 3.0
+        },
+        {
+          "date": "2026-03-16",
+          "value": 2.0
+        },
+        {
+          "date": "2026-03-17",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-18",
+          "value": 2.0
+        },
+        {
+          "date": "2026-03-19",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-20",
+          "value": 2.0
+        },
+        {
+          "date": "2026-03-21",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-22",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-23",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-24",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-25",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-26",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-27",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-28",
+          "value": 2.0
+        },
+        {
+          "date": "2026-03-29",
+          "value": 0.0
+        },
+        {
+          "date": "2026-03-30",
+          "value": 1.0
+        },
+        {
+          "date": "2026-03-31",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-01",
+          "value": 2.0
+        },
+        {
+          "date": "2026-04-02",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-03",
+          "value": 3.0
+        },
+        {
+          "date": "2026-04-04",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-05",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-06",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-07",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-08",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-09",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-10",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-11",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-12",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-13",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-14",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-15",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-16",
+          "value": 2.0
+        },
+        {
+          "date": "2026-04-17",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-18",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-19",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-20",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-21",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-22",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-23",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-24",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-25",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-26",
+          "value": 1.0
+        },
+        {
+          "date": "2026-04-27",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-28",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-29",
+          "value": 0.0
+        },
+        {
+          "date": "2026-04-30",
+          "value": 4.0
+        },
+        {
+          "date": "2026-05-01",
+          "value": 263.0
+        },
+        {
+          "date": "2026-05-02",
+          "value": 124.0
+        },
+        {
+          "date": "2026-05-03",
+          "value": 6.0
+        },
+        {
+          "date": "2026-05-04",
+          "value": 9.0
+        },
+        {
+          "date": "2026-05-05",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-06",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-07",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-08",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-09",
+          "value": 8.0
+        },
+        {
+          "date": "2026-05-10",
+          "value": 7.0
+        },
+        {
+          "date": "2026-05-11",
+          "value": 6.0
+        },
+        {
+          "date": "2026-05-12",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-13",
+          "value": 2.0
+        },
+        {
+          "date": "2026-05-14",
+          "value": 2.0
+        },
+        {
+          "date": "2026-05-15",
+          "value": 2.0
+        },
+        {
+          "date": "2026-05-16",
+          "value": 4.0
+        },
+        {
+          "date": "2026-05-17",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-18",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-19",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-20",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-21",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-22",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-23",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-24",
+          "value": 1.0
+        },
+        {
+          "date": "2026-05-25",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-26",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-27",
+          "value": 10.0
+        },
+        {
+          "date": "2026-05-28",
+          "value": 3.0
+        },
+        {
+          "date": "2026-05-29",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-30",
+          "value": 0.0
+        },
+        {
+          "date": "2026-05-31",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-01",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-02",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-03",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-04",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-05",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-06",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-07",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-08",
+          "value": 2.0
+        },
+        {
+          "date": "2026-06-09",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-10",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-11",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-12",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-13",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-14",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-15",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-16",
+          "value": 2.0
+        },
+        {
+          "date": "2026-06-17",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-18",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-19",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-20",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-21",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-22",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-23",
+          "value": 2.0
+        },
+        {
+          "date": "2026-06-24",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-25",
+          "value": 1.0
+        },
+        {
+          "date": "2026-06-26",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-27",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-28",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-29",
+          "value": 0.0
+        },
+        {
+          "date": "2026-06-30",
+          "value": 0.0
+        }
+      ],
+      "series_label": "Articles per day (GDELT)",
+      "headline": {
+        "total_articles": 588,
+        "query": "\"Build-A-Bear\""
+      },
+      "stats": [
+        {
+          "label": "Articles (6mo)",
+          "value": "588",
+          "delta": null
+        },
+        {
+          "label": "Busiest day",
+          "value": "263 articles",
+          "delta": null
+        }
+      ],
+      "confidence": "verified",
+      "source_url": "https://www.gdeltproject.org/",
+      "meta": {
+        "recent": [
+          {
+            "title": "World\u2019s biggest Build-A-Bear Workshop coming to Orlando in summer 2026 - Attractions Magazine",
+            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdjZKSzRZMnJIRl9DUlkxQTFWdTB6a3dfbnk2b01ySjdKdzd3b3ZMSFhmMkRFTHRqdGM0WmtxT29UWXU5YzhCb1Q5Y24wMENhUUxUOWZjSENCaERicU9zNUppZnVtaC0yZTVFb1o1T0xCRTFGVW1SZk81cS1vQU53UTdjU3VFZU0?oc=5",
+            "date": "2026-06-26"
+          },
+          {
+            "title": "Pet of the Week: Let's find Build-A-Bear a home - wtsp.com",
+            "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUWtpMzNzX05FVnY1SVNlb005b1Uxc3ZaX3BpQ2xOVEd1NWV4NXhkRjlxeUVSQXZWWmgwQzVzM2VWZzVncENhNG1yOUkwaVhoYTh2M0dSWXlVU2lWcDVsanhXQzFmaVBaYlNKLTZ6NTNoVTBKQW9UT3pYUjIwTWs2Mml2S0NlOUQ5b1JzVnFsSjlyYXdfR3JtNmhsVnlzYWd3VEFpLXRmVVlXWGFpallNdHhuODYyOVZxY1BkdGtZckdKZldfcWE1b0ZXak5rbmgwclE?oc=5",
+            "date": "2026-06-29"
+          },
+          {
+            "title": "BUILD-A-BEAR WORKSHOP UNWRAPS A SUMMER OF MYSTERY DEALS - PR Newswire",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV09sMnEtVzI0QzB6VzBoMndZd2UtcVVpRFEyaVFSSEtGQVRhSjVxbDhTbkhjZHVlZ3NrLTlCcVRGQzF1ZzhtLUhIT1JMSFZqY3N2WlBiN0h6TXZBQ3hydV9vQlZPTXBMd0tZS2hOS1I3Z3pBdk1ta194U1NnNU9CdGNGLVo2U0lLOFhlUG9iZ196eVBoTGhvbmx6RE44ZjJtVFplZVd0Qk83OUxidkZ1aA?oc=5",
+            "date": "2026-06-15"
+          },
+          {
+            "title": "Briefs: Lincoln Theatre to close for construction, BoxLunch and Build-A-Bear coming to Bellis Fair - Cascadia Daily News",
+            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNN0pidWpSSmFiZ3l1ZWx4X2JMR21KdFQ0WGJ5cXphTzIwc3pkTXY3LXgzblJKZFhtaU5rQlA3QkNfYXAxSkdrWEJBSnB4VDJwQVQ2aXU4TU9BeGgteW1WcWZ1eTQ4dFF0UWlGOHVyVTJ1bTBzUXJfaUJ3UDRrMmdJeDJNeVJhbUNxQnVHNDNoYjdIdXNFVkpfSVZHaVhIWEc5eDFyN2cySDRTbGZUMGV3Z1QyU0lUY2F6cm9VajJKVnFUX1NXblV5dVhMRjlLNUxqU1pYcXd3?oc=5",
+            "date": "2026-06-26"
+          },
+          {
+            "title": "Build-A-Bear reconfigures top leadership - Retail Dive",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUVdtYlp2Vmh0elY2aEdydE1GNDBZSW9jVFFDOEdqeERyZVNvNUgwVDlxa2t1ZGZNdnhpWG5mMjR6UGtqZEpPWDR1NDJBUmtJM2ZZRGFEYnVWSHVxNWJGM3JDbEkxcUloUG5XdlNmRkZka1JMVURFWGdaSC1pOU1NalJzYzNoT1Ji?oc=5",
+            "date": "2026-06-12"
+          },
+          {
+            "title": "Build-A-Bear's one-day sale is live! Save 20% on Lovable Legands now - USA Today",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM2xJS25FTVlMVWRRZGpfZjlnS1NtSDFqb0U2WTVUX0xHUnpWY1FsWjMyOC03azBkWENpZ1l1TU9Wc0kzczVxMTRsdkpEQ0FEd3JudmRPVFd1b0lZUjF6MVpra29DdjR1dWZ4eHFOUjdLRHZXS1RzUm1tVXNsalc0U1lzMnA1UTVmbkxzLTQ4YWxxS2Q5bnhQWEVVWQ?oc=5",
+            "date": "2026-06-18"
+          },
+          {
+            "title": "The Founder of Build-A-Bear Opens Up About Her Next Act - Katie Couric Media",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOVFybFc3V2gyYjFkZ0xBQm5McWlWcURnUDQ1MGVlYTY2VTZrMmJqYkdlSXpoaXd2Z2g2b2hMWExCYnMxWkc1Mnl3b0hhLXdFbFlJeEdkclBIem9wUWJjdnpqZk9YZGpJNVJEX2RmdHFTZkhyTXZEX2tBR1RNRUNTSjdCUnZrZDgzWGphclpFclRDQQ?oc=5",
+            "date": "2026-04-24"
+          },
+          {
+            "title": "Build-A-Bear Workshop Completes Planned CEO Succession - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR3pnVm9vWHhYTDdnSHZwUXozZFgzaFQ1TXhrOVFfMlRWUmJTNDV4VW4tNFRMeDBSaDhEdTIwOWtQOTNhVEpJcEtfOWR0Wmp2Qm9ySzdTaFU0Um5BdXRQWHMtV0pMYktZWm5KMVI4clJrT29jaTZPSm9PRnZyUzA0Y0Rld0VRaE5GR3ZLX0lUNlZMSWRYemFwNnF6QmJoT0J5Ym5ncQ?oc=5",
+            "date": "2026-06-12"
+          },
+          {
+            "title": "Build-A-Bear Workshop Workers in Missouri Vote Unanimously to Join Local 655 - The United Food & Commercial Workers International Union",
+            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNVg4QnlycDlpN3Jlc3dfNm5MUl9QQTh3QlBQR0tjdFpKNDR6M0N1b21ZdExzeDBJdmVzR3VpMEdpRkdveHJkaDVDc2VfT3ZZM2pqYVo2SWV4NFRPZEdEUlVldmFyRm56VG9ZYlZRNVFLV25hUk9fTFdwUk9nM1hIcEo3d3BNSVItTXBveWU0enNUTlJEZklqVlNnSC1HM2xRN2JJaDk2MUdDOU9MYk9VbFNBZFZYUzQ?oc=5",
+            "date": "2026-03-03"
+          },
+          {
+            "title": "Build-A-Bear weighted teddy bear recalled over choking hazard - WRAL",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUVNXOWJmSGptWV9GdUNoSDFCNllMVm8ydUg1WHJTZGk5ZFJPVzBHQ1VVWGM3TG9QdzByUGlBWEtJaVZkZTRQUW9vbXRYMDlIU2tZNDllTmdzcXlVeF9MM1VBbzJsVmx6ZmFpTDVNeUp4dHVsUVd1SlhFaVdSN09EcThuaDNiTFFMcTdzQTNiZFdTVjZDSmZNLTdkalBJU3A4R1NlXzd4c3pURjh0?oc=5",
+            "date": "2026-05-05"
+          },
+          {
+            "title": "Build-A-Bear Workshop unit alleges LA producers breached animated series deal - The Business Journals",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU0xQNGczZWI4bXNaQ0lLcW9MNEZITnZ1eVhyZG1vYzJPQ0lxLXM2eU00eE1rbVc1WEpuZDJZa0xGeHBsQ2pTdlA3RGl6TkRzM0tSV1NuSTd3dkZhSk5NWS1kOWRIM0ZiSEI0MUY5WFRNOWM0SE9vUV9TS1AxNFpMVkszQkFRV3J6TW5yVkc0b2dKZmR5ZU5vdmE3ZzBKVGw3?oc=5",
+            "date": "2026-06-16"
+          },
+          {
+            "title": "Build-A-Bear\u2019s Mystery Sale Is Available for One Day Only\u2014Here\u2019s How to Shop It - Good Housekeeping",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdjQzZUVEcVVBbjBjYWd3QVcxejdaQzJVVWgxR19sTGNkbkNkRS1iRDE0ODFsM1hCbzEtUDZKX3cyM3dvWm5tdmlnbW9nbmlGUnREeGY2Mk96S0g5dDg1ZFA1M2FhR2x1d0pKX2dtblh3cC1Cb3RURUVZUDJwS1hFR1FaTDdHQ1E1XzZtNWZoUXZneEw2U0JQZHBSM2VBRG9vbS1yOXlYR3FhSm0teExEZw?oc=5",
+            "date": "2026-06-23"
+          },
+          {
+            "title": "Build-a-Bear Workshop coming to Warwick Mall - WPRI.com",
+            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFVzbHU5VFJZbVZsYW5FNDdaM1VJemkzUlpodFFud0N5ZDktX2xQVnpjd01nS1lOdzQ3Mlp1YUI0eldVbW1jMTd5dUt0aWp2Z2t6YXJiNnNPWFFaU0NTb2tpaE9OQVRWcnd2UzZ4X0NGZVhOTTNsdWtxOFlVTmVMLVFlRGZuTlXSAYwBQVVfeXFMUHlnQjFFcll1WlZQUFg0eU0za2FVNkxxcl9CdWJxNVdTVW01WTR0OUtpbkxZUDZVQlVQanYzRTJyNjRweTFNdjdORUhtYkFRaVNiZUFBU3dlRGR2VmFGUzF4TGFBd1M5dURBTEdubENVdTRMV29ON1Fhc1g3YTBFZW00Ui1uZ213bWRZZlE?oc=5",
+            "date": "2026-05-21"
+          },
+          {
+            "title": "Build-A-Bear Takes Center Ice as the Official Stuffed Animal of the 2026 Prevagen U.S. Figure Skating Championships - U.S. Figure Skating",
+            "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPbnl6aWt3UXd6eUpEa3pvQi1FeFZ0YlgwdFUtNTFrYXZZM1o2U2JBc0MxWl9mVHdMUzlqdVc0dVEtSnhUOFU4VXNiY0Y0N1JCWVlYeVN6NXdxSXYzdlpsWmZuX2tjTUlUelZRV2Z4ODBEdUdvZkdyNjVFN2QwOGU3TW9JeGZfQ1diVnUxbG1FUHZlSURGMW5EQTVRVW1zSC1PTjNfRkJyYWdJTzhyYjJkQzNvUWZ4cXMyYjRwVFFtQnROSFVHTENOSlB4ek9OMk0zSEI2YnhYaFFveWFtckhWTjh6aGJyay1rQndqemM0R2VmY0pOUS12ZHFCUDJiU1ExbVhmWlQtM2k?oc=5",
+            "date": "2025-12-22"
+          },
+          {
+            "title": "One-day $15 furry friends as Build-A-Bear hides summer deals - Stock Titan",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYUZpU3hCQjl2dUFVcEVLNVRkMXY5dU5OZ1ZPUTFsV1IyNVBydG9XQktWclloWnNIVmQ1RXNMaWNOdXRGa1VnZXoybUNBRjJkeE1sbDBNM0tuVUFteXktX0Rhb05CVW00SnptM0ZvY0VfSzRONmdqRzZlY1lSSXVzbF9HRWtXdnZoVGJwaUp1LUFzNk96SzUxSzBKN3o3S1RHd3ZVSk5B?oc=5",
+            "date": "2026-06-15"
+          }
+        ],
+        "source": "GDELT DOC 2.0",
+        "query": "\"Build-A-Bear\""
+      },
+      "error": null
+    },
+    {
+      "key": "stock",
+      "label": "Stock price (daily close)",
+      "series": [
+        {
+          "date": "2025-12-30",
+          "value": 59.31
+        },
+        {
+          "date": "2025-12-31",
+          "value": 60.48
+        },
+        {
+          "date": "2026-01-02",
+          "value": 60.22
+        },
+        {
+          "date": "2026-01-05",
+          "value": 62.2
+        },
+        {
+          "date": "2026-01-06",
+          "value": 62.81
+        },
+        {
+          "date": "2026-01-07",
+          "value": 63.73
+        },
+        {
+          "date": "2026-01-08",
+          "value": 64.49
+        },
+        {
+          "date": "2026-01-09",
+          "value": 66.3
+        },
+        {
+          "date": "2026-01-12",
+          "value": 67.85
+        },
+        {
+          "date": "2026-01-13",
+          "value": 68.08
+        },
+        {
+          "date": "2026-01-14",
+          "value": 69.65
+        },
+        {
+          "date": "2026-01-15",
+          "value": 70.12
+        },
+        {
+          "date": "2026-01-16",
+          "value": 69.71
+        },
+        {
+          "date": "2026-01-20",
+          "value": 64.17
+        },
+        {
+          "date": "2026-01-21",
+          "value": 64.52
+        },
+        {
+          "date": "2026-01-22",
+          "value": 62.89
+        },
+        {
+          "date": "2026-01-23",
+          "value": 62.54
+        },
+        {
+          "date": "2026-01-26",
+          "value": 60.02
+        },
+        {
+          "date": "2026-01-27",
+          "value": 60.13
+        },
+        {
+          "date": "2026-01-28",
+          "value": 60.6
+        },
+        {
+          "date": "2026-01-29",
+          "value": 59.22
+        },
+        {
+          "date": "2026-01-30",
+          "value": 58.91
+        },
+        {
+          "date": "2026-02-02",
+          "value": 59.19
+        },
+        {
+          "date": "2026-02-03",
+          "value": 59.62
+        },
+        {
+          "date": "2026-02-04",
+          "value": 58.57
+        },
+        {
+          "date": "2026-02-05",
+          "value": 53.66
+        },
+        {
+          "date": "2026-02-06",
+          "value": 54.72
+        },
+        {
+          "date": "2026-02-09",
+          "value": 53.45
+        },
+        {
+          "date": "2026-02-10",
+          "value": 51.47
+        },
+        {
+          "date": "2026-02-11",
+          "value": 49.55
+        },
+        {
+          "date": "2026-02-12",
+          "value": 48.54
+        },
+        {
+          "date": "2026-02-13",
+          "value": 49.5
+        },
+        {
+          "date": "2026-02-17",
+          "value": 50.58
+        },
+        {
+          "date": "2026-02-18",
+          "value": 52.31
+        },
+        {
+          "date": "2026-02-19",
+          "value": 52.35
+        },
+        {
+          "date": "2026-02-20",
+          "value": 51.86
+        },
+        {
+          "date": "2026-02-23",
+          "value": 48.51
+        },
+        {
+          "date": "2026-02-24",
+          "value": 49.8
+        },
+        {
+          "date": "2026-02-25",
+          "value": 49.28
+        },
+        {
+          "date": "2026-02-26",
+          "value": 49.45
+        },
+        {
+          "date": "2026-02-27",
+          "value": 48.04
+        },
+        {
+          "date": "2026-03-02",
+          "value": 46.14
+        },
+        {
+          "date": "2026-03-03",
+          "value": 45.9
+        },
+        {
+          "date": "2026-03-04",
+          "value": 45.11
+        },
+        {
+          "date": "2026-03-05",
+          "value": 44.66
+        },
+        {
+          "date": "2026-03-06",
+          "value": 41.81
+        },
+        {
+          "date": "2026-03-09",
+          "value": 43.48
+        },
+        {
+          "date": "2026-03-10",
+          "value": 45.12
+        },
+        {
+          "date": "2026-03-11",
+          "value": 42.93
+        },
+        {
+          "date": "2026-03-12",
+          "value": 41.04
+        },
+        {
+          "date": "2026-03-13",
+          "value": 40.39
+        },
+        {
+          "date": "2026-03-16",
+          "value": 38.01
+        },
+        {
+          "date": "2026-03-17",
+          "value": 39.45
+        },
+        {
+          "date": "2026-03-18",
+          "value": 38.95
+        },
+        {
+          "date": "2026-03-19",
+          "value": 40.3
+        },
+        {
+          "date": "2026-03-20",
+          "value": 40.4
+        },
+        {
+          "date": "2026-03-23",
+          "value": 41.08
+        },
+        {
+          "date": "2026-03-24",
+          "value": 40.53
+        },
+        {
+          "date": "2026-03-25",
+          "value": 39.13
+        },
+        {
+          "date": "2026-03-26",
+          "value": 38.46
+        },
+        {
+          "date": "2026-03-27",
+          "value": 37.02
+        },
+        {
+          "date": "2026-03-30",
+          "value": 36.61
+        },
+        {
+          "date": "2026-03-31",
+          "value": 37.19
+        },
+        {
+          "date": "2026-04-01",
+          "value": 36.83
+        },
+        {
+          "date": "2026-04-02",
+          "value": 37.8
+        },
+        {
+          "date": "2026-04-06",
+          "value": 37.02
+        },
+        {
+          "date": "2026-04-07",
+          "value": 36.93
+        },
+        {
+          "date": "2026-04-08",
+          "value": 37.77
+        },
+        {
+          "date": "2026-04-09",
+          "value": 37.58
+        },
+        {
+          "date": "2026-04-10",
+          "value": 37.0
+        },
+        {
+          "date": "2026-04-13",
+          "value": 36.96
+        },
+        {
+          "date": "2026-04-14",
+          "value": 37.77
+        },
+        {
+          "date": "2026-04-15",
+          "value": 36.76
+        },
+        {
+          "date": "2026-04-16",
+          "value": 37.17
+        },
+        {
+          "date": "2026-04-17",
+          "value": 38.77
+        },
+        {
+          "date": "2026-04-20",
+          "value": 39.15
+        },
+        {
+          "date": "2026-04-21",
+          "value": 38.77
+        },
+        {
+          "date": "2026-04-22",
+          "value": 39.3
+        },
+        {
+          "date": "2026-04-23",
+          "value": 37.54
+        },
+        {
+          "date": "2026-04-24",
+          "value": 38.29
+        },
+        {
+          "date": "2026-04-27",
+          "value": 38.27
+        },
+        {
+          "date": "2026-04-28",
+          "value": 37.64
+        },
+        {
+          "date": "2026-04-29",
+          "value": 36.45
+        },
+        {
+          "date": "2026-04-30",
+          "value": 36.68
+        },
+        {
+          "date": "2026-05-01",
+          "value": 35.77
+        },
+        {
+          "date": "2026-05-04",
+          "value": 36.0
+        },
+        {
+          "date": "2026-05-05",
+          "value": 36.38
+        },
+        {
+          "date": "2026-05-06",
+          "value": 36.91
+        },
+        {
+          "date": "2026-05-07",
+          "value": 37.16
+        },
+        {
+          "date": "2026-05-08",
+          "value": 38.1
+        },
+        {
+          "date": "2026-05-11",
+          "value": 36.82
+        },
+        {
+          "date": "2026-05-12",
+          "value": 35.87
+        },
+        {
+          "date": "2026-05-13",
+          "value": 35.49
+        },
+        {
+          "date": "2026-05-14",
+          "value": 35.96
+        },
+        {
+          "date": "2026-05-15",
+          "value": 35.07
+        },
+        {
+          "date": "2026-05-18",
+          "value": 34.63
+        },
+        {
+          "date": "2026-05-19",
+          "value": 37.22
+        },
+        {
+          "date": "2026-05-20",
+          "value": 36.24
+        },
+        {
+          "date": "2026-05-21",
+          "value": 36.9
+        },
+        {
+          "date": "2026-05-22",
+          "value": 36.71
+        },
+        {
+          "date": "2026-05-26",
+          "value": 37.4
+        },
+        {
+          "date": "2026-05-27",
+          "value": 37.53
+        },
+        {
+          "date": "2026-05-28",
+          "value": 38.63
+        },
+        {
+          "date": "2026-05-29",
+          "value": 36.95
+        },
+        {
+          "date": "2026-06-01",
+          "value": 36.12
+        },
+        {
+          "date": "2026-06-02",
+          "value": 35.67
+        },
+        {
+          "date": "2026-06-03",
+          "value": 35.02
+        },
+        {
+          "date": "2026-06-04",
+          "value": 35.47
+        },
+        {
+          "date": "2026-06-05",
+          "value": 33.73
+        },
+        {
+          "date": "2026-06-08",
+          "value": 32.75
+        },
+        {
+          "date": "2026-06-09",
+          "value": 32.8
+        },
+        {
+          "date": "2026-06-10",
+          "value": 33.56
+        },
+        {
+          "date": "2026-06-11",
+          "value": 33.65
+        },
+        {
+          "date": "2026-06-12",
+          "value": 31.9
+        },
+        {
+          "date": "2026-06-15",
+          "value": 32.28
+        },
+        {
+          "date": "2026-06-16",
+          "value": 32.31
+        },
+        {
+          "date": "2026-06-17",
+          "value": 31.38
+        },
+        {
+          "date": "2026-06-18",
+          "value": 32.14
+        },
+        {
+          "date": "2026-06-22",
+          "value": 31.59
+        },
+        {
+          "date": "2026-06-23",
+          "value": 30.54
+        },
+        {
+          "date": "2026-06-24",
+          "value": 32.35
+        },
+        {
+          "date": "2026-06-25",
+          "value": 32.0
+        },
+        {
+          "date": "2026-06-26",
+          "value": 31.34
+        },
+        {
+          "date": "2026-06-29",
+          "value": 30.31
+        }
+      ],
+      "series_label": "Close",
+      "headline": {
+        "last_close": 30.31,
+        "as_of": "2026-06-29",
+        "ret_1m_pct": -21.5
+      },
+      "stats": [
+        {
+          "label": "Last close",
+          "value": "$30.31",
+          "delta": null
+        },
+        {
+          "label": "1-month",
+          "value": "-21.5%",
+          "delta": -21.5
+        },
+        {
+          "label": "6-month range",
+          "value": "$30.31\u2013$70.12",
+          "delta": null
+        }
+      ],
+      "confidence": "verified",
+      "source_url": "https://finance.yahoo.com/quote/BBW",
+      "meta": {
+        "symbol": "BBW",
+        "source": "yfinance"
+      },
+      "error": null
+    },
+    {
+      "key": "reddit",
+      "label": "Reddit posts (Arctic Shift)",
+      "series": [
+        {
+          "date": "2026-06-27",
+          "value": 19.0
+        },
+        {
+          "date": "2026-06-28",
+          "value": 23.0
+        },
+        {
+          "date": "2026-06-29",
+          "value": 43.0
+        },
+        {
+          "date": "2026-06-30",
+          "value": 15.0
+        }
+      ],
+      "series_label": "Posts per day",
+      "headline": {
+        "posts_sampled": 100,
+        "avg_score": 28.0,
+        "sentiment_tilt": 0.83
+      },
+      "stats": [
+        {
+          "label": "Posts sampled",
+          "value": "100",
+          "delta": null
+        },
+        {
+          "label": "Avg score",
+          "value": "28.0",
+          "delta": null
+        },
+        {
+          "label": "Sentiment (heuristic)",
+          "value": "+0.83",
+          "delta": 0.83
+        }
+      ],
+      "confidence": "verified",
+      "source_url": "https://www.reddit.com/r/buildabear/",
+      "meta": {
+        "subreddit": "buildabear",
+        "recent": [
+          {
+            "title": "Fangs day out",
+            "score": 1,
+            "comments": 1
+          },
+          {
+            "title": "My Three Musketeers :3",
+            "score": 1,
+            "comments": 1
+          },
+          {
+            "title": "Pink Giraffe",
+            "score": 1,
+            "comments": 1
+          },
+          {
+            "title": "Reef went to the Drive in \ud83c\udfa5 \ud83c\udf7f",
+            "score": 1,
+            "comments": 1
+          },
+          {
+            "title": "\ud83e\udd2d\ud83e\udd2d",
+            "score": 1,
+            "comments": 1
+          },
+          {
+            "title": "Gargolye bear in store restock?",
+            "score": 1,
+            "comments": 1
+          },
+          {
+            "title": "where to look for clothes ?",
+            "score": 1,
+            "comments": 1
+          },
+          {
+            "title": "Do they stuff the face in store? Even if it has a nose compartment within the head compartment?",
+            "score": 1,
+            "comments": 1
+          },
+          {
+            "title": "They\u2019re here!",
+            "score": 1,
+            "comments": 1
+          },
+          {
+            "title": "Waffles is so pretty\ud83e\udd79\ud83d\udc99",
+            "score": 1,
+            "comments": 1
+          },
+          {
+            "title": "Second BAB!! (A dreamie too!)",
+            "score": 1,
+            "comments": 1
+          },
+          {
+            "title": "Will store stuff a bear missing paw patch?",
+            "score": 1,
+            "comments": 1
+          }
+        ],
+        "source": "Arctic Shift"
+      },
+      "error": null
+    },
+    {
+      "key": "google_trends",
+      "label": "Google Trends (search interest)",
+      "series": [
+        {
+          "date": "2025-06-29",
+          "value": 18.0
+        },
+        {
+          "date": "2025-07-06",
+          "value": 19.0
+        },
+        {
+          "date": "2025-07-13",
+          "value": 27.0
+        },
+        {
+          "date": "2025-07-20",
+          "value": 22.0
+        },
+        {
+          "date": "2025-07-27",
+          "value": 38.0
+        },
+        {
+          "date": "2025-08-03",
+          "value": 19.0
+        },
+        {
+          "date": "2025-08-10",
+          "value": 25.0
+        },
+        {
+          "date": "2025-08-17",
+          "value": 21.0
+        },
+        {
+          "date": "2025-08-24",
+          "value": 26.0
+        },
+        {
+          "date": "2025-08-31",
+          "value": 20.0
+        },
+        {
+          "date": "2025-09-07",
+          "value": 23.0
+        },
+        {
+          "date": "2025-09-14",
+          "value": 19.0
+        },
+        {
+          "date": "2025-09-21",
+          "value": 24.0
+        },
+        {
+          "date": "2025-09-28",
+          "value": 19.0
+        },
+        {
+          "date": "2025-10-05",
+          "value": 20.0
+        },
+        {
+          "date": "2025-10-12",
+          "value": 17.0
+        },
+        {
+          "date": "2025-10-19",
+          "value": 18.0
+        },
+        {
+          "date": "2025-10-26",
+          "value": 17.0
+        },
+        {
+          "date": "2025-11-02",
+          "value": 24.0
+        },
+        {
+          "date": "2025-11-09",
+          "value": 26.0
+        },
+        {
+          "date": "2025-11-16",
+          "value": 27.0
+        },
+        {
+          "date": "2025-11-23",
+          "value": 34.0
+        },
+        {
+          "date": "2025-11-30",
+          "value": 28.0
+        },
+        {
+          "date": "2025-12-07",
+          "value": 32.0
+        },
+        {
+          "date": "2025-12-14",
+          "value": 33.0
+        },
+        {
+          "date": "2025-12-21",
+          "value": 36.0
+        },
+        {
+          "date": "2025-12-28",
+          "value": 27.0
+        },
+        {
+          "date": "2026-01-04",
+          "value": 26.0
+        },
+        {
+          "date": "2026-01-11",
+          "value": 30.0
+        },
+        {
+          "date": "2026-01-18",
+          "value": 25.0
+        },
+        {
+          "date": "2026-01-25",
+          "value": 25.0
+        },
+        {
+          "date": "2026-02-01",
+          "value": 26.0
+        },
+        {
+          "date": "2026-02-08",
+          "value": 41.0
+        },
+        {
+          "date": "2026-02-15",
+          "value": 37.0
+        },
+        {
+          "date": "2026-02-22",
+          "value": 33.0
+        },
+        {
+          "date": "2026-03-01",
+          "value": 20.0
+        },
+        {
+          "date": "2026-03-08",
+          "value": 30.0
+        },
+        {
+          "date": "2026-03-15",
+          "value": 43.0
+        },
+        {
+          "date": "2026-03-22",
+          "value": 33.0
+        },
+        {
+          "date": "2026-03-29",
+          "value": 53.0
+        },
+        {
+          "date": "2026-04-05",
+          "value": 73.0
+        },
+        {
+          "date": "2026-04-12",
+          "value": 70.0
+        },
+        {
+          "date": "2026-04-19",
+          "value": 59.0
+        },
+        {
+          "date": "2026-04-26",
+          "value": 83.0
+        },
+        {
+          "date": "2026-05-03",
+          "value": 47.0
+        },
+        {
+          "date": "2026-05-10",
+          "value": 100.0
+        },
+        {
+          "date": "2026-05-17",
+          "value": 88.0
+        },
+        {
+          "date": "2026-05-24",
+          "value": 48.0
+        },
+        {
+          "date": "2026-05-31",
+          "value": 48.0
+        },
+        {
+          "date": "2026-06-07",
+          "value": 59.0
+        },
+        {
+          "date": "2026-06-14",
+          "value": 45.0
+        },
+        {
+          "date": "2026-06-21",
+          "value": 32.0
+        }
+      ],
+      "series_label": "Search interest (0-100)",
+      "headline": {
+        "latest_interest": 32.0,
+        "chg_4w_pts": -16.0,
+        "term": "Build-A-Bear"
+      },
+      "stats": [
+        {
+          "label": "Latest interest",
+          "value": "32/100",
+          "delta": null
+        },
+        {
+          "label": "4-week change",
+          "value": "-16 pts",
+          "delta": -16.0
+        }
+      ],
+      "confidence": "illustrative",
+      "source_url": "https://trends.google.com/trends/explore?q=Build-A-Bear&geo=US",
+      "meta": {
+        "term": "Build-A-Bear",
+        "source": "Google Trends (pytrends)",
+        "stale": true,
+        "stale_reason": "trends provider failed: The request failed: Google returned a response with code 429"
+      },
+      "error": null
+    }
+  ],
+  "convergence": {
+    "score": 0.0,
+    "label": "Mixed",
+    "n_signals": 6,
+    "n_up": 3,
+    "n_down": 3,
+    "components": [
+      {
+        "key": "sec",
+        "label": "Revenue (SEC, quarterly)",
+        "momentum_pct": 9.7,
+        "direction": 1
+      },
+      {
+        "key": "wikipedia",
+        "label": "Wikipedia pageviews (daily)",
+        "momentum_pct": -2.8,
+        "direction": -1
+      },
+      {
+        "key": "news",
+        "label": "News volume (daily)",
+        "momentum_pct": -92.6,
+        "direction": -1
+      },
+      {
+        "key": "stock",
+        "label": "Stock price (daily close)",
+        "momentum_pct": -8.4,
+        "direction": -1
+      },
+      {
+        "key": "reddit",
+        "label": "Reddit posts (Arctic Shift)",
+        "momentum_pct": 38.1,
+        "direction": 1
+      },
+      {
+        "key": "google_trends",
+        "label": "Google Trends (search interest)",
+        "momentum_pct": 90.0,
+        "direction": 1
+      }
+    ]
+  },
+  "insights": {
+    "headline": "Attention is softening even as revenue still reads positive",
+    "read": "Reported revenue declined -2.4% year-over-year to $125M. Demand signals are split: Reddit chatter is rising while news coverage and Wikipedia interest are fading.",
+    "divergences": [
+      {
+        "tone": "bearish",
+        "text": "Attention is softening even as revenue still reads positive \u2014 a possible early crack ahead of the next print."
+      },
+      {
+        "tone": "confirming",
+        "text": "Price and demand are moving together (lower) \u2014 a consistent, mutually confirming read."
+      }
+    ],
+    "events": [
+      {
+        "date": "2026-05-01",
+        "kind": "news_spike",
+        "value": 263.0,
+        "label": "News volume 81.4\u00d7 baseline",
+        "headline": "Build-A-Bear weighted teddy bear recalled over choking hazard - WRAL"
+      },
+      {
+        "date": "2026-05-02",
+        "kind": "news_spike",
+        "value": 124.0,
+        "label": "News volume 38.4\u00d7 baseline",
+        "headline": "Build-A-Bear weighted teddy bear recalled over choking hazard - WRAL"
+      }
+    ],
+    "watch": "Google Trends is the one demand signal currently unavailable \u2014 the free tier rate-limits automated pulls. A paid Trends provider would close this gap.",
+    "attention_momentum_pct": -19.1,
+    "market_momentum_pct": -8.4
+  }
+}
